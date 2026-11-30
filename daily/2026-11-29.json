@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-29",
+  "questions": [
+    {
+      "id": "dd-2026-11-29-01",
+      "subject": "physics",
+      "chapter": "Moving Charges and Magnetism",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with its velocity perpendicular to the field. Which of the following quantities remains constant as the particle moves through the field?",
+        "hi": "एक आवेशित कण एकसमान चुंबकीय क्षेत्र में क्षेत्र के लंबवत वेग से प्रवेश करता है। क्षेत्र में गति करते समय निम्नलिखित में से कौन-सी राशि नियत रहती है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Velocity", "hi": "वेग"}},
+        {"id": "B", "text": {"en": "Momentum", "hi": "संवेग"}},
+        {"id": "C", "text": {"en": "Direction of acceleration", "hi": "त्वरण की दिशा"}},
+        {"id": "D", "text": {"en": "Kinetic energy", "hi": "गतिज ऊर्जा"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "The magnetic force $\\vec F = q\\vec v \\times \\vec B$ is always perpendicular to $\\vec v$, so it does no work. Hence kinetic energy (and speed) stay constant. The particle moves in a circle of radius $r = \\frac{mv}{qB}$, so the direction of velocity (and therefore velocity and momentum) and the direction of acceleration keep changing. A magnetic field can change a charge's direction, never its speed.",
+        "hi": "चुंबकीय बल $\\vec F = q\\vec v \\times \\vec B$ सदैव $\\vec v$ के लंबवत होता है, अतः कोई कार्य नहीं करता। इसलिए गतिज ऊर्जा (और चाल) नियत रहती है। कण $r = \\frac{mv}{qB}$ त्रिज्या के वृत्त में गति करता है, इसलिए वेग की दिशा (अतः वेग और संवेग) तथा त्वरण की दिशा लगातार बदलती रहती है। चुंबकीय क्षेत्र आवेश की दिशा बदल सकता है, चाल कभी नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-02",
+      "subject": "physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Light of wavelength 200 nm falls on a metal surface whose work function is 4.2 eV. The stopping potential is: (Use $hc = 1240$ eV·nm)",
+        "hi": "200 nm तरंगदैर्घ्य का प्रकाश कार्य-फलन 4.2 eV वाली धात्विक सतह पर पड़ता है। निरोधी विभव है: ($hc = 1240$ eV·nm लें)"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "6.2 V", "hi": "6.2 V"}},
+        {"id": "B", "text": {"en": "2.0 V", "hi": "2.0 V"}},
+        {"id": "C", "text": {"en": "4.2 V", "hi": "4.2 V"}},
+        {"id": "D", "text": {"en": "1.0 V", "hi": "1.0 V"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Photon energy $E = \\frac{1240}{200} = 6.2$ eV. Einstein's equation: $K_{\\max} = E - \\phi = 6.2 - 4.2 = 2.0$ eV, so $eV_0 = 2.0$ eV and $V_0 = 2.0$ V. Check: threshold wavelength $= \\frac{1240}{4.2} \\approx 295$ nm, and 200 nm is shorter, so emission does occur. Stopping potential depends on frequency and work function — not on intensity.",
+        "hi": "फोटॉन ऊर्जा $E = \\frac{1240}{200} = 6.2$ eV। आइंस्टाइन समीकरण: $K_{\\max} = E - \\phi = 6.2 - 4.2 = 2.0$ eV, अतः $eV_0 = 2.0$ eV और $V_0 = 2.0$ V। जाँच: देहली तरंगदैर्घ्य $= \\frac{1240}{4.2} \\approx 295$ nm है और 200 nm इससे छोटा है, इसलिए उत्सर्जन होता है। निरोधी विभव आवृत्ति और कार्य-फलन पर निर्भर करता है — तीव्रता पर नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-03",
+      "subject": "physics",
+      "chapter": "Wave Optics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "In Young's double slit experiment, a thin glass sheet of refractive index 1.5 and thickness 6 μm is placed in front of one of the slits. If the wavelength of light is 600 nm, by how many fringe widths does the central bright fringe shift?",
+        "hi": "यंग के द्विझिरी प्रयोग में, अपवर्तनांक 1.5 और मोटाई 6 μm की एक पतली काँच की पट्टिका एक झिरी के सामने रखी जाती है। यदि प्रकाश का तरंगदैर्घ्य 600 nm है, तो केंद्रीय दीप्त फ्रिंज कितनी फ्रिंज-चौड़ाइयों से विस्थापित होती है?"
+      },
+      "options": [],
+      "correctAnswer": 5,
+      "solution": {
+        "en": "The sheet adds an extra optical path of $(\\mu - 1)t = 0.5 \\times 6\\,\\mu\\text{m} = 3\\,\\mu\\text{m} = 3000$ nm. A shift of one fringe corresponds to a path difference of one wavelength, so the number of fringes shifted $= \\frac{(\\mu-1)t}{\\lambda} = \\frac{3000}{600} = 5$. In distance, shift $= \\frac{(\\mu-1)tD}{d} = 5\\beta$. The central fringe moves toward the slit covered by the sheet. Insight: the whole pattern shifts, but the fringe width stays unchanged.",
+        "hi": "पट्टिका के कारण अतिरिक्त प्रकाशिक पथ $(\\mu - 1)t = 0.5 \\times 6\\,\\mu\\text{m} = 3\\,\\mu\\text{m} = 3000$ nm जुड़ जाता है। एक फ्रिंज का विस्थापन एक तरंगदैर्घ्य के पथांतर के संगत है, अतः विस्थापित फ्रिंजों की संख्या $= \\frac{(\\mu-1)t}{\\lambda} = \\frac{3000}{600} = 5$। दूरी में, विस्थापन $= \\frac{(\\mu-1)tD}{d} = 5\\beta$। केंद्रीय फ्रिंज उस झिरी की ओर खिसकती है जिस पर पट्टिका रखी है। मुख्य विचार: पूरा पैटर्न खिसकता है, फ्रिंज-चौड़ाई अपरिवर्तित रहती है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-04",
+      "subject": "chemistry",
+      "chapter": "General Organic Chemistry",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following carbocations is the most stable?",
+        "hi": "निम्नलिखित में से कौन-सा कार्बधनायन सबसे अधिक स्थायी है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(CH₃)₃C⁺", "hi": "(CH₃)₃C⁺"}},
+        {"id": "B", "text": {"en": "(CH₃)₂CH⁺", "hi": "(CH₃)₂CH⁺"}},
+        {"id": "C", "text": {"en": "CH₃CH₂⁺", "hi": "CH₃CH₂⁺"}},
+        {"id": "D", "text": {"en": "CH₃⁺", "hi": "CH₃⁺"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Alkyl groups stabilise a positive charge in two ways: the +I (electron-releasing) effect and hyperconjugation. The tert-butyl cation has three methyl groups and 9 α C–H bonds available for hyperconjugation, isopropyl has 6, ethyl has 3, and methyl has none. So the stability order is $3° > 2° > 1° >$ methyl. For carbanions the order is exactly reversed. Benzyl and allyl cations are far more stable than simple primary ones because of resonance.",
+        "hi": "ऐल्किल समूह धनावेश को दो प्रकार से स्थायित्व देते हैं: +I (इलेक्ट्रॉन-मुक्तकारी) प्रभाव और अतिसंयुग्मन। तृतीयक-ब्यूटिल धनायन में तीन मेथिल समूह और अतिसंयुग्मन के लिए 9 α C–H आबंध होते हैं, आइसोप्रोपिल में 6, एथिल में 3, और मेथिल में कोई नहीं। अतः स्थायित्व क्रम: $3° > 2° > 1° >$ मेथिल। कार्बऋणायनों के लिए क्रम ठीक उल्टा होता है। बेन्ज़िल और ऐलिल धनायन अनुनाद के कारण साधारण प्राथमिक धनायनों से कहीं अधिक स्थायी होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-05",
+      "subject": "chemistry",
+      "chapter": "p-Block Elements",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which oxoacid of phosphorus is monobasic and also a strong reducing agent?",
+        "hi": "फ़ॉस्फोरस का कौन-सा ऑक्सोअम्ल एकक्षारकीय है और प्रबल अपचायक भी है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "H₃PO₄", "hi": "H₃PO₄"}},
+        {"id": "B", "text": {"en": "H₃PO₃", "hi": "H₃PO₃"}},
+        {"id": "C", "text": {"en": "H₃PO₂", "hi": "H₃PO₂"}},
+        {"id": "D", "text": {"en": "H₄P₂O₇", "hi": "H₄P₂O₇"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Basicity equals the number of P–OH groups. H₃PO₂ (hypophosphorous acid) has one P–OH and two P–H bonds, so only one H is ionisable: it is monobasic. The P–H bonds are easily oxidised, making it a strong reducing agent — it reduces AgNO₃ to silver. H₃PO₃ has two P–OH (dibasic), H₃PO₄ has three (tribasic), and H₄P₂O₇ has four (tetrabasic).",
+        "hi": "क्षारकता P–OH समूहों की संख्या के बराबर होती है। H₃PO₂ (हाइपोफ़ॉस्फ़ोरस अम्ल) में एक P–OH और दो P–H आबंध हैं, अतः केवल एक H आयनित होता है: यह एकक्षारकीय है। P–H आबंध आसानी से ऑक्सीकृत होते हैं, जिससे यह प्रबल अपचायक है — यह AgNO₃ को सिल्वर में अपचयित कर देता है। H₃PO₃ में दो P–OH (द्विक्षारकीय), H₃PO₄ में तीन (त्रिक्षारकीय) और H₄P₂O₇ में चार (चतुःक्षारकीय) हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-06",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "In a second-order reaction (rate $= k[A]^2$), 25% of the reactant is consumed in 10 minutes. How long (in minutes, from the start) will it take for 50% of the reactant to be consumed?",
+        "hi": "एक द्वितीय कोटि अभिक्रिया (दर $= k[A]^2$) में 10 मिनट में 25% अभिकारक खर्च हो जाता है। प्रारंभ से कितने समय (मिनट में) में 50% अभिकारक खर्च होगा?"
+      },
+      "options": [],
+      "correctAnswer": 30,
+      "solution": {
+        "en": "For second order, $\\frac{1}{[A]} - \\frac{1}{[A]_0} = kt$. With fraction $x$ consumed: $kt = \\frac{1}{[A]_0}\\cdot\\frac{x}{1-x}$. For $x = 0.25$: $\\frac{x}{1-x} = \\frac{1}{3}$, and this takes 10 min. For $x = 0.5$: $\\frac{x}{1-x} = 1$, which is 3 times as large, so $t = 30$ min. A first-order reaction would need only about 24 min (since $t \\propto \\ln\\frac{1}{1-x}$), so a second-order reaction slows down much more as the reactant is used up.",
+        "hi": "द्वितीय कोटि के लिए $\\frac{1}{[A]} - \\frac{1}{[A]_0} = kt$। भिन्न $x$ खर्च होने पर: $kt = \\frac{1}{[A]_0}\\cdot\\frac{x}{1-x}$। $x = 0.25$ के लिए $\\frac{x}{1-x} = \\frac{1}{3}$, जो 10 मिनट में होता है। $x = 0.5$ के लिए $\\frac{x}{1-x} = 1$, जो 3 गुना है, अतः $t = 30$ मिनट। प्रथम कोटि अभिक्रिया में केवल लगभग 24 मिनट लगते ($t \\propto \\ln\\frac{1}{1-x}$ के कारण), अर्थात् अभिकारक घटने पर द्वितीय कोटि अभिक्रिया कहीं अधिक धीमी हो जाती है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-07",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If $f(x) = |x|$, then $f'(0)$ is:",
+        "hi": "यदि $f(x) = |x|$ हो, तो $f'(0)$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Does not exist", "hi": "विद्यमान नहीं है"}},
+        {"id": "B", "text": {"en": "0", "hi": "0"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "−1", "hi": "−1"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "For $x > 0$, $f(x) = x$, so the right-hand derivative is $+1$; for $x < 0$, $f(x) = -x$, so the left-hand derivative is $-1$. They differ, so $f'(0)$ does not exist — the graph has a sharp corner at the origin. Yet $f$ is continuous at 0: continuity does not imply differentiability (but differentiability always implies continuity).",
+        "hi": "$x > 0$ के लिए $f(x) = x$, अतः दायाँ अवकलज $+1$ है; $x < 0$ के लिए $f(x) = -x$, अतः बायाँ अवकलज $-1$ है। दोनों भिन्न हैं, इसलिए $f'(0)$ विद्यमान नहीं है — मूल बिंदु पर ग्राफ़ में तीक्ष्ण कोना है। फिर भी $f$, 0 पर संतत है: संततता से अवकलनीयता नहीं निकलती (परंतु अवकलनीयता से संततता सदैव निकलती है)।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-08",
+      "subject": "maths",
+      "chapter": "Definite Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$ is equal to:",
+        "hi": "$\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "π/2", "hi": "π/2"}},
+        {"id": "B", "text": {"en": "π/4", "hi": "π/4"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "π/8", "hi": "π/8"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Use $\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx$. With $I = \\int_0^{\\pi/2}\\frac{\\sin x}{\\sin x+\\cos x}dx$, replacing $x$ by $\\frac{\\pi}{2}-x$ gives $I = \\int_0^{\\pi/2}\\frac{\\cos x}{\\sin x+\\cos x}dx$. Adding the two: $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, so $I = \\frac{\\pi}{4}$. No antiderivative needed — a favourite JEE trick.",
+        "hi": "सूत्र $\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx$ प्रयोग करें। $I = \\int_0^{\\pi/2}\\frac{\\sin x}{\\sin x+\\cos x}dx$ में $x$ को $\\frac{\\pi}{2}-x$ से बदलने पर $I = \\int_0^{\\pi/2}\\frac{\\cos x}{\\sin x+\\cos x}dx$ मिलता है। दोनों को जोड़ने पर: $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, अतः $I = \\frac{\\pi}{4}$। किसी प्रतिअवकलज की आवश्यकता नहीं — JEE की एक पसंदीदा तरकीब।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-09",
+      "subject": "maths",
+      "chapter": "Three Dimensional Geometry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The distance of the point $(1, 2, 3)$ from the plane $2x - 2y + z = 5$ is:",
+        "hi": "बिंदु $(1, 2, 3)$ की समतल $2x - 2y + z = 5$ से दूरी है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4", "hi": "4"}},
+        {"id": "B", "text": {"en": "1/3", "hi": "1/3"}},
+        {"id": "C", "text": {"en": "4/3", "hi": "4/3"}},
+        {"id": "D", "text": {"en": "2", "hi": "2"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Write the plane as $2x - 2y + z - 5 = 0$. Distance $= \\frac{|2(1) - 2(2) + 1(3) - 5|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{|-4|}{3} = \\frac{4}{3}$. Common slips: forgetting the $-5$ gives $\\frac{1}{3}$, and forgetting to divide by $\\sqrt{a^2+b^2+c^2}$ gives 4.",
+        "hi": "समतल को $2x - 2y + z - 5 = 0$ लिखें। दूरी $= \\frac{|2(1) - 2(2) + 1(3) - 5|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{|-4|}{3} = \\frac{4}{3}$। सामान्य भूलें: $-5$ छोड़ देने पर $\\frac{1}{3}$ आता है, और $\\sqrt{a^2+b^2+c^2}$ से भाग देना भूलने पर 4 आता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-29-10",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "$A$ is a $3 \\times 3$ matrix with $|A| = 4$. Find the value of $|\\text{adj}(2A)|$.",
+        "hi": "$A$ एक $3 \\times 3$ आव्यूह है जिसके लिए $|A| = 4$ है। $|\\text{adj}(2A)|$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 1024,
+      "solution": {
+        "en": "Use $|\\text{adj}(B)| = |B|^{n-1}$ for an $n \\times n$ matrix; here $n = 3$. First, $|2A| = 2^3|A| = 8 \\times 4 = 32$. Then $|\\text{adj}(2A)| = 32^2 = 1024$. Check another way: $\\text{adj}(kA) = k^{n-1}\\text{adj}(A) = 4\\,\\text{adj}(A)$, so $|4\\,\\text{adj}(A)| = 4^3 \\times |A|^2 = 64 \\times 16 = 1024$. Common error: forgetting that $|kA| = k^n|A|$, not $k|A|$.",
+        "hi": "$n \\times n$ आव्यूह के लिए $|\\text{adj}(B)| = |B|^{n-1}$ का प्रयोग करें; यहाँ $n = 3$। पहले $|2A| = 2^3|A| = 8 \\times 4 = 32$। तब $|\\text{adj}(2A)| = 32^2 = 1024$। दूसरी विधि से जाँच: $\\text{adj}(kA) = k^{n-1}\\text{adj}(A) = 4\\,\\text{adj}(A)$, अतः $|4\\,\\text{adj}(A)| = 4^3 \\times |A|^2 = 64 \\times 16 = 1024$। सामान्य भूल: यह भूल जाना कि $|kA| = k^n|A|$ है, $k|A|$ नहीं।"
+      }
+    }
+  ]
+}
