@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "dd-2026-11-30-01",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A body is taken to the centre of the Earth. Which of the following statements is correct?",
+        "hi": "एक वस्तु को पृथ्वी के केंद्र पर ले जाया जाता है। निम्नलिखित में से कौन-सा कथन सही है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Its mass becomes zero and its weight becomes zero", "hi": "इसका द्रव्यमान शून्य और भार शून्य हो जाता है"}},
+        {"id": "B", "text": {"en": "Its mass becomes zero but its weight is unchanged", "hi": "इसका द्रव्यमान शून्य हो जाता है पर भार अपरिवर्तित रहता है"}},
+        {"id": "C", "text": {"en": "Its mass is unchanged but its weight becomes zero", "hi": "इसका द्रव्यमान अपरिवर्तित रहता है पर भार शून्य हो जाता है"}},
+        {"id": "D", "text": {"en": "Both its mass and weight are unchanged", "hi": "इसका द्रव्यमान और भार दोनों अपरिवर्तित रहते हैं"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Mass is the amount of matter and never changes with location. Weight is $mg'$, and inside the Earth (assuming uniform density) $g' = g\\left(1 - \\frac{d}{R}\\right)$. At the centre $d = R$, so $g' = 0$ and the weight is zero — the pulls from all sides cancel. Contrast this with the region outside the Earth, where $g$ falls as $1/r^2$.",
+        "hi": "द्रव्यमान पदार्थ की मात्रा है और स्थान बदलने पर कभी नहीं बदलता। भार $mg'$ होता है, और पृथ्वी के भीतर (एकसमान घनत्व मानने पर) $g' = g\\left(1 - \\frac{d}{R}\\right)$। केंद्र पर $d = R$, अतः $g' = 0$ और भार शून्य है — सभी ओर के आकर्षण बल एक-दूसरे को निरस्त कर देते हैं। इसके विपरीत, पृथ्वी के बाहर $g$, $1/r^2$ के अनुसार घटता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-02",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A Carnot engine has an efficiency of 25% when its sink is at 300 K. By how much must the source temperature be raised to make the efficiency 50%, keeping the sink at 300 K?",
+        "hi": "एक कार्नो इंजन की दक्षता 25% है जब उसका सिंक 300 K पर है। सिंक को 300 K पर ही रखते हुए दक्षता 50% करने के लिए स्रोत का ताप कितना बढ़ाना होगा?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "100 K", "hi": "100 K"}},
+        {"id": "B", "text": {"en": "150 K", "hi": "150 K"}},
+        {"id": "C", "text": {"en": "300 K", "hi": "300 K"}},
+        {"id": "D", "text": {"en": "200 K", "hi": "200 K"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Carnot efficiency is $\\eta = 1 - \\frac{T_2}{T_1}$. For 25%: $0.25 = 1 - \\frac{300}{T_1} \\Rightarrow T_1 = 400$ K. For 50%: $0.5 = 1 - \\frac{300}{T_1'} \\Rightarrow T_1' = 600$ K. The rise is $600 - 400 = 200$ K. Notice that doubling the efficiency needed only a 50% rise in source temperature, and no engine can reach 100% efficiency because that needs $T_2 = 0$ K or $T_1 = \\infty$. Always use kelvin.",
+        "hi": "कार्नो दक्षता $\\eta = 1 - \\frac{T_2}{T_1}$। 25% के लिए: $0.25 = 1 - \\frac{300}{T_1} \\Rightarrow T_1 = 400$ K। 50% के लिए: $0.5 = 1 - \\frac{300}{T_1'} \\Rightarrow T_1' = 600$ K। वृद्धि $= 600 - 400 = 200$ K। ध्यान दें कि दक्षता दोगुनी करने के लिए स्रोत का ताप केवल 50% बढ़ाना पड़ा, और कोई भी इंजन 100% दक्षता नहीं पा सकता क्योंकि इसके लिए $T_2 = 0$ K या $T_1 = \\infty$ चाहिए। ताप सदैव केल्विन में लें।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-03",
+      "subject": "physics",
+      "chapter": "Circular Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A stone of mass 0.5 kg tied to a string of length 1 m is whirled in a vertical circle. If it just completes the circle, find the tension in the string (in N) at the lowest point. (Take $g = 10$ m/s²)",
+        "hi": "0.5 kg द्रव्यमान का एक पत्थर 1 m लंबी डोरी से बँधा है और ऊर्ध्वाधर वृत्त में घुमाया जाता है। यदि वह ठीक-ठीक वृत्त पूरा करता है, तो निम्नतम बिंदु पर डोरी में तनाव (N में) ज्ञात कीजिए। ($g = 10$ m/s² लें)"
+      },
+      "options": [],
+      "correctAnswer": 30,
+      "solution": {
+        "en": "'Just completes the circle' means the tension at the top is zero, so gravity alone provides the centripetal force: $mg = \\frac{mv_t^2}{L} \\Rightarrow v_t^2 = gL$. Energy conservation from top to bottom: $v_b^2 = v_t^2 + 4gL = 5gL$. At the bottom: $T - mg = \\frac{mv_b^2}{L} = 5mg$, so $T = 6mg = 6 \\times 0.5 \\times 10 = 30$ N. In this limiting case the bottom tension is always 6 times the weight, independent of mass and length — and the difference between the bottom and top tensions is always $6mg$.",
+        "hi": "'ठीक-ठीक वृत्त पूरा करना' का अर्थ है कि शीर्ष पर तनाव शून्य है, अतः अकेला गुरुत्व अभिकेंद्र बल देता है: $mg = \\frac{mv_t^2}{L} \\Rightarrow v_t^2 = gL$। शीर्ष से निम्नतम बिंदु तक ऊर्जा संरक्षण: $v_b^2 = v_t^2 + 4gL = 5gL$। निम्नतम बिंदु पर: $T - mg = \\frac{mv_b^2}{L} = 5mg$, अतः $T = 6mg = 6 \\times 0.5 \\times 10 = 30$ N। इस सीमांत स्थिति में निम्नतम बिंदु पर तनाव सदैव भार का 6 गुना होता है, द्रव्यमान और लंबाई से स्वतंत्र — और निम्नतम तथा उच्चतम बिंदु के तनावों का अंतर सदैव $6mg$ होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-04",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following sets of quantum numbers $(n, l, m_l)$ is NOT permissible?",
+        "hi": "निम्नलिखित में से क्वांटम संख्याओं का कौन-सा समुच्चय $(n, l, m_l)$ संभव नहीं है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(3, 2, −2)", "hi": "(3, 2, −2)"}},
+        {"id": "B", "text": {"en": "(2, 2, 0)", "hi": "(2, 2, 0)"}},
+        {"id": "C", "text": {"en": "(4, 3, 3)", "hi": "(4, 3, 3)"}},
+        {"id": "D", "text": {"en": "(1, 0, 0)", "hi": "(1, 0, 0)"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The rules: $l$ runs from 0 to $(n-1)$, and $m_l$ runs from $-l$ to $+l$. For $n = 2$, $l$ can be only 0 or 1, so $l = 2$ is impossible — there is no 2d orbital. The other sets are fine: 3d, 4f and 1s orbitals. Quick check: shell $n$ has exactly $n$ types of subshell.",
+        "hi": "नियम: $l$ का मान 0 से $(n-1)$ तक और $m_l$ का मान $-l$ से $+l$ तक होता है। $n = 2$ के लिए $l$ केवल 0 या 1 हो सकता है, अतः $l = 2$ असंभव है — 2d कक्षक होता ही नहीं। शेष समुच्चय सही हैं: 3d, 4f और 1s कक्षक। शीघ्र जाँच: कोश $n$ में उपकोशों के ठीक $n$ प्रकार होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-05",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following compounds will give a positive iodoform test?",
+        "hi": "निम्नलिखित में से कौन-सा यौगिक आयोडोफ़ॉर्म परीक्षण देगा?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Butan-2-ol", "hi": "ब्यूटेन-2-ऑल"}},
+        {"id": "B", "text": {"en": "Methanol", "hi": "मेथेनॉल"}},
+        {"id": "C", "text": {"en": "Propan-1-ol", "hi": "प्रोपेन-1-ऑल"}},
+        {"id": "D", "text": {"en": "Pentan-3-ol", "hi": "पेंटेन-3-ऑल"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "The iodoform test (I₂/NaOH) is given by compounds containing the CH₃–CO– group or the CH₃–CH(OH)– group (which NaOI oxidises to CH₃–CO–). Butan-2-ol, CH₃CH(OH)CH₂CH₃, has the CH₃–CH(OH)– unit, so it gives yellow iodoform (CHI₃). Methanol, propan-1-ol and pentan-3-ol have no such unit. Among alcohols, only ethanol and secondary alcohols of the type CH₃CH(OH)R respond.",
+        "hi": "आयोडोफ़ॉर्म परीक्षण (I₂/NaOH) उन यौगिकों द्वारा दिया जाता है जिनमें CH₃–CO– या CH₃–CH(OH)– समूह होता है (जिसे NaOI, CH₃–CO– में ऑक्सीकृत कर देता है)। ब्यूटेन-2-ऑल, CH₃CH(OH)CH₂CH₃, में CH₃–CH(OH)– इकाई है, इसलिए यह पीला आयोडोफ़ॉर्म (CHI₃) देता है। मेथेनॉल, प्रोपेन-1-ऑल और पेंटेन-3-ऑल में ऐसी इकाई नहीं है। ऐल्कोहॉलों में केवल एथेनॉल और CH₃CH(OH)R प्रकार के द्वितीयक ऐल्कोहॉल ही यह परीक्षण देते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-06",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "10 mL of a gaseous hydrocarbon $C_xH_y$ is burnt completely in excess oxygen, producing 40 mL of CO₂ and 50 mL of water vapour (all volumes measured at the same temperature and pressure). Find the value of $x + y$.",
+        "hi": "10 mL गैसीय हाइड्रोकार्बन $C_xH_y$ को अधिक ऑक्सीजन में पूर्णतः जलाने पर 40 mL CO₂ और 50 mL जलवाष्प बनती है (सभी आयतन समान ताप और दाब पर मापे गए)। $x + y$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 14,
+      "solution": {
+        "en": "By Avogadro's law, gas volumes at the same T and P are in the ratio of their moles. $C_xH_y + \\left(x + \\frac{y}{4}\\right)O_2 \\to xCO_2 + \\frac{y}{2}H_2O$. 10 mL gives 40 mL of CO₂, so $x = 4$. 10 mL gives 50 mL of steam, so $\\frac{y}{2} = 5 \\Rightarrow y = 10$. The hydrocarbon is C₄H₁₀ (butane) and $x + y = 14$. Check: O₂ needed $= 10 \\times (4 + 2.5) = 65$ mL. Key idea: in eudiometry, gas volume ratios are the mole ratios of the balanced equation.",
+        "hi": "ऐवोगैड्रो नियम से, समान ताप और दाब पर गैसों के आयतन मोलों के अनुपात में होते हैं। $C_xH_y + \\left(x + \\frac{y}{4}\\right)O_2 \\to xCO_2 + \\frac{y}{2}H_2O$। 10 mL से 40 mL CO₂ मिलती है, अतः $x = 4$। 10 mL से 50 mL भाप मिलती है, अतः $\\frac{y}{2} = 5 \\Rightarrow y = 10$। हाइड्रोकार्बन C₄H₁₀ (ब्यूटेन) है और $x + y = 14$। जाँच: आवश्यक O₂ $= 10 \\times (4 + 2.5) = 65$ mL। मुख्य विचार: यूडियोमेट्री में गैसों के आयतन अनुपात ही संतुलित समीकरण में मोल अनुपात होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-07",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The sum of all the coefficients in the expansion of $(2x - 1)^5$ is:",
+        "hi": "$(2x - 1)^5$ के प्रसार में सभी गुणांकों का योग है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "32", "hi": "32"}},
+        {"id": "B", "text": {"en": "243", "hi": "243"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "−1", "hi": "−1"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "The sum of the coefficients of a polynomial $P(x)$ is $P(1)$. So the sum is $(2\\cdot 1 - 1)^5 = 1^5 = 1$. No expansion needed. Likewise $P(-1) = (-3)^5 = -243$ gives (sum of even-power coefficients) minus (sum of odd-power coefficients). Trap: 32 comes from taking $2^5$.",
+        "hi": "बहुपद $P(x)$ के गुणांकों का योग $P(1)$ होता है। अतः योग $(2 \\cdot 1 - 1)^5 = 1^5 = 1$। प्रसार की आवश्यकता नहीं। इसी प्रकार $P(-1) = (-3)^5 = -243$, सम घातों के गुणांकों के योग में से विषम घातों के गुणांकों का योग घटाने पर मिलता है। जाल: 32, $2^5$ लेने से आता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-08",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\vec a$ and $\\vec b$ are vectors with $|\\vec a| = 3$, $|\\vec b| = 4$ and $|\\vec a + \\vec b| = 5$, then $|\\vec a - \\vec b|$ is:",
+        "hi": "यदि $\\vec a$ और $\\vec b$ ऐसे सदिश हैं कि $|\\vec a| = 3$, $|\\vec b| = 4$ और $|\\vec a + \\vec b| = 5$, तो $|\\vec a - \\vec b|$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "7", "hi": "7"}},
+        {"id": "B", "text": {"en": "5", "hi": "5"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "25", "hi": "25"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Since $3^2 + 4^2 = 5^2$, we have $|\\vec a + \\vec b|^2 = |\\vec a|^2 + |\\vec b|^2$, which means $2\\vec a \\cdot \\vec b = 0$, so the vectors are perpendicular. Then $|\\vec a - \\vec b|^2 = |\\vec a|^2 + |\\vec b|^2 - 2\\vec a \\cdot \\vec b = 25$, giving $|\\vec a - \\vec b| = 5$. In general $|\\vec a + \\vec b|^2 + |\\vec a - \\vec b|^2 = 2(|\\vec a|^2 + |\\vec b|^2)$ — the parallelogram law: $25 + x = 50 \\Rightarrow x = 25$.",
+        "hi": "चूँकि $3^2 + 4^2 = 5^2$, हमें $|\\vec a + \\vec b|^2 = |\\vec a|^2 + |\\vec b|^2$ मिलता है, जिसका अर्थ है $2\\vec a \\cdot \\vec b = 0$, अतः सदिश लंबवत हैं। तब $|\\vec a - \\vec b|^2 = |\\vec a|^2 + |\\vec b|^2 - 2\\vec a \\cdot \\vec b = 25$, जिससे $|\\vec a - \\vec b| = 5$। व्यापक रूप में $|\\vec a + \\vec b|^2 + |\\vec a - \\vec b|^2 = 2(|\\vec a|^2 + |\\vec b|^2)$ — समांतर चतुर्भुज नियम: $25 + x = 50 \\Rightarrow x = 25$।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-09",
+      "subject": "maths",
+      "chapter": "Application of Derivatives",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The function $f(x) = x^3 - 3x$ has a local maximum at:",
+        "hi": "फलन $f(x) = x^3 - 3x$ का स्थानीय उच्चिष्ठ किस बिंदु पर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x = −1", "hi": "x = −1"}},
+        {"id": "B", "text": {"en": "x = 1", "hi": "x = 1"}},
+        {"id": "C", "text": {"en": "x = 0", "hi": "x = 0"}},
+        {"id": "D", "text": {"en": "x = 3", "hi": "x = 3"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$f'(x) = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$. Now $f''(x) = 6x$: at $x = -1$, $f'' = -6 < 0$ (a maximum, with value $f(-1) = 2$); at $x = 1$, $f'' = 6 > 0$ (a minimum, with value $-2$). Trap: for this cubic, $x = 1$ is the minimum. Picture it: a cubic with a positive leading coefficient rises, falls, then rises again — so the maximum comes first, on the left.",
+        "hi": "$f'(x) = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$। $f''(x) = 6x$: $x = -1$ पर $f'' = -6 < 0$ (उच्चिष्ठ, मान $f(-1) = 2$); $x = 1$ पर $f'' = 6 > 0$ (निम्निष्ठ, मान $-2$)। जाल: इस घनीय फलन के लिए $x = 1$ निम्निष्ठ है। चित्र से समझें: धनात्मक अग्र-गुणांक वाला घन फलन पहले बढ़ता है, फिर घटता है, फिर बढ़ता है — इसलिए उच्चिष्ठ पहले (बाईं ओर) आता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-30-10",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the sum of the infinite series $\\frac{1}{2} + \\frac{3}{4} + \\frac{5}{8} + \\frac{7}{16} + \\cdots$",
+        "hi": "अनंत श्रेणी $\\frac{1}{2} + \\frac{3}{4} + \\frac{5}{8} + \\frac{7}{16} + \\cdots$ का योग ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 3,
+      "solution": {
+        "en": "This is an arithmetico-geometric series: the numerators 1, 3, 5, 7, … are in AP and the denominators 2, 4, 8, 16, … are in GP (ratio $\\frac12$). Let $S = \\frac12 + \\frac34 + \\frac58 + \\cdots$. Multiply by the common ratio: $\\frac{S}{2} = \\frac14 + \\frac38 + \\frac5{16} + \\cdots$. Subtract: $\\frac{S}{2} = \\frac12 + 2\\left(\\frac14 + \\frac18 + \\frac1{16} + \\cdots\\right) = \\frac12 + 2 \\times \\frac12 = \\frac32$. So $S = 3$. Check with partial sums: 0.5, 1.25, 1.875, 2.31, 2.59, … creeping up toward 3.",
+        "hi": "यह एक अंकगणितीय-गुणोत्तर श्रेणी है: अंश 1, 3, 5, 7, … समांतर श्रेणी में हैं और हर 2, 4, 8, 16, … गुणोत्तर श्रेणी में (सार्व अनुपात $\\frac12$)। मान लें $S = \\frac12 + \\frac34 + \\frac58 + \\cdots$। सार्व अनुपात से गुणा करें: $\\frac{S}{2} = \\frac14 + \\frac38 + \\frac5{16} + \\cdots$। घटाने पर: $\\frac{S}{2} = \\frac12 + 2\\left(\\frac14 + \\frac18 + \\frac1{16} + \\cdots\\right) = \\frac12 + 2 \\times \\frac12 = \\frac32$। अतः $S = 3$। आंशिक योगों से जाँच: 0.5, 1.25, 1.875, 2.31, 2.59, … धीरे-धीरे 3 की ओर।"
+      }
+    }
+  ]
+}
