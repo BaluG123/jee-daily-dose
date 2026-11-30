@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-28",
+  "questions": [
+    {
+      "id": "dd-2026-11-28-01",
+      "subject": "physics",
+      "chapter": "Kinematics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A ball is thrown vertically upward. Neglecting air resistance, which quantity is the same at every instant of its flight (going up, at the top, and coming down)?",
+        "hi": "एक गेंद को ऊर्ध्वाधर ऊपर की ओर फेंका जाता है। वायु प्रतिरोध नगण्य मानते हुए, उसकी उड़ान के प्रत्येक क्षण (ऊपर जाते समय, उच्चतम बिंदु पर और नीचे आते समय) कौन-सी राशि समान रहती है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Velocity", "hi": "वेग"}},
+        {"id": "B", "text": {"en": "Momentum", "hi": "संवेग"}},
+        {"id": "C", "text": {"en": "Acceleration", "hi": "त्वरण"}},
+        {"id": "D", "text": {"en": "Speed", "hi": "चाल"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Only gravity acts, so the acceleration is $g = 9.8$ m/s² downward at every instant — going up, at the top, and coming down. At the highest point the velocity is momentarily zero, but the acceleration is NOT zero; if it were, the ball would hang there forever. Velocity changes continuously, and speed first decreases and then increases.",
+        "hi": "केवल गुरुत्व बल कार्य करता है, अतः त्वरण प्रत्येक क्षण $g = 9.8$ m/s² नीचे की ओर रहता है — ऊपर जाते समय, शीर्ष पर और नीचे आते समय भी। उच्चतम बिंदु पर वेग क्षण भर के लिए शून्य होता है, परंतु त्वरण शून्य नहीं होता; यदि शून्य होता तो गेंद वहीं सदा के लिए रुकी रहती। वेग लगातार बदलता है, और चाल पहले घटती है फिर बढ़ती है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-02",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A mass $m$ attached to a spring of spring constant $k$ oscillates with time period $T$. The spring is cut into two equal halves and the same mass is attached to one half. The new time period is:",
+        "hi": "स्प्रिंग नियतांक $k$ वाली स्प्रिंग से जुड़ा द्रव्यमान $m$ आवर्तकाल $T$ से दोलन करता है। स्प्रिंग को दो बराबर भागों में काटकर उसी द्रव्यमान को एक भाग से जोड़ा जाता है। नया आवर्तकाल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "√2 T", "hi": "√2 T"}},
+        {"id": "B", "text": {"en": "T/√2", "hi": "T/√2"}},
+        {"id": "C", "text": {"en": "T/2", "hi": "T/2"}},
+        {"id": "D", "text": {"en": "2T", "hi": "2T"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Spring constant is inversely proportional to length ($k \\propto 1/l$): half the length means a stiffer spring, $k' = 2k$. Then $T' = 2\\pi\\sqrt{\\frac{m}{2k}} = \\frac{T}{\\sqrt{2}}$. In general, cutting into $n$ equal pieces gives $k' = nk$ and $T' = \\frac{T}{\\sqrt{n}}$. Shorter spring, faster oscillation.",
+        "hi": "स्प्रिंग नियतांक लंबाई के व्युत्क्रमानुपाती होता है ($k \\propto 1/l$): आधी लंबाई का अर्थ है अधिक कड़ी स्प्रिंग, $k' = 2k$। तब $T' = 2\\pi\\sqrt{\\frac{m}{2k}} = \\frac{T}{\\sqrt{2}}$। व्यापक रूप में, $n$ बराबर टुकड़ों में काटने पर $k' = nk$ और $T' = \\frac{T}{\\sqrt{n}}$। छोटी स्प्रिंग, तेज़ दोलन।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-03",
+      "subject": "physics",
+      "chapter": "Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A solid sphere of mass 7 kg rolls without slipping down a rough inclined plane of inclination $\\theta$ with $\\sin\\theta = 0.6$. Find the magnitude of the friction force (in N) acting on the sphere. (Take $g = 10$ m/s²)",
+        "hi": "7 kg द्रव्यमान का एक ठोस गोला, झुकाव कोण $\\theta$ ($\\sin\\theta = 0.6$) वाले खुरदरे आनत तल पर बिना फिसले लुढ़कता है। गोले पर लगने वाले घर्षण बल का परिमाण (N में) ज्ञात कीजिए। ($g = 10$ m/s² लें)"
+      },
+      "options": [],
+      "correctAnswer": 12,
+      "solution": {
+        "en": "Along the incline: $mg\\sin\\theta - f = ma$. About the centre: $fR = I\\alpha = \\frac{2}{5}mR^2\\cdot\\frac{a}{R}$, so $f = \\frac{2}{5}ma$. Substituting, $mg\\sin\\theta = \\frac{7}{5}ma \\Rightarrow a = \\frac{5}{7}g\\sin\\theta = \\frac{30}{7}$ m/s². Then $f = \\frac{2}{5}\\times 7\\times\\frac{30}{7} = 12$ N (equivalently $f = \\frac{2}{7}mg\\sin\\theta$). This is static friction: it makes the sphere rotate but does no work. Rolling without slipping needs $\\mu \\ge \\frac{2}{7}\\tan\\theta$.",
+        "hi": "आनत तल के अनुदिश: $mg\\sin\\theta - f = ma$। केंद्र के परितः: $fR = I\\alpha = \\frac{2}{5}mR^2\\cdot\\frac{a}{R}$, अतः $f = \\frac{2}{5}ma$। प्रतिस्थापित करने पर $mg\\sin\\theta = \\frac{7}{5}ma \\Rightarrow a = \\frac{5}{7}g\\sin\\theta = \\frac{30}{7}$ m/s²। तब $f = \\frac{2}{5}\\times 7\\times\\frac{30}{7} = 12$ N (समतुल्य रूप से $f = \\frac{2}{7}mg\\sin\\theta$)। यह स्थैतिक घर्षण है: यह गोले को घुमाता है परंतु कोई कार्य नहीं करता। बिना फिसले लुढ़कने के लिए $\\mu \\ge \\frac{2}{7}\\tan\\theta$ आवश्यक है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following molecules is non-polar even though it contains polar bonds?",
+        "hi": "निम्नलिखित में से कौन-सा अणु ध्रुवीय आबंध होने पर भी अध्रुवीय है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "CO₂", "hi": "CO₂"}},
+        {"id": "B", "text": {"en": "H₂O", "hi": "H₂O"}},
+        {"id": "C", "text": {"en": "NH₃", "hi": "NH₃"}},
+        {"id": "D", "text": {"en": "CHCl₃", "hi": "CHCl₃"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "CO₂ is linear (O=C=O). Each C=O bond is polar, but the two bond dipoles are equal and point in opposite directions, so they cancel and the net dipole moment is zero. H₂O (bent) and NH₃ (pyramidal) have lone pairs that make them polar, and CHCl₃ is tetrahedral but unsymmetrical (C–H differs from C–Cl). Symmetric molecules like CCl₄ and BF₃ are also non-polar. Remember: polarity depends on shape, not just on bonds.",
+        "hi": "CO₂ रैखिक (O=C=O) है। प्रत्येक C=O आबंध ध्रुवीय है, परंतु दोनों आबंध-द्विध्रुव परिमाण में बराबर और विपरीत दिशा में होते हैं, अतः निरस्त हो जाते हैं और परिणामी द्विध्रुव आघूर्ण शून्य होता है। H₂O (कोणीय) और NH₃ (पिरामिडी) में एकाकी युग्म उन्हें ध्रुवीय बनाते हैं, और CHCl₃ चतुष्फलकीय है परंतु असममित (C–H और C–Cl भिन्न हैं)। CCl₄ और BF₃ जैसे सममित अणु भी अध्रुवीय होते हैं। याद रखें: ध्रुवता केवल आबंधों पर नहीं, आकृति पर भी निर्भर करती है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following complex ions is diamagnetic?",
+        "hi": "निम्नलिखित में से कौन-सा संकुल आयन प्रतिचुंबकीय है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "[Fe(H₂O)₆]²⁺", "hi": "[Fe(H₂O)₆]²⁺"}},
+        {"id": "B", "text": {"en": "[CoF₆]³⁻", "hi": "[CoF₆]³⁻"}},
+        {"id": "C", "text": {"en": "[Fe(CN)₆]⁴⁻", "hi": "[Fe(CN)₆]⁴⁻"}},
+        {"id": "D", "text": {"en": "[NiCl₄]²⁻", "hi": "[NiCl₄]²⁻"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "[Fe(CN)₆]⁴⁻ contains Fe²⁺ ($d^6$). CN⁻ is a strong-field ligand, so the six electrons pair up in $t_{2g}$ ($t_{2g}^6 e_g^0$): zero unpaired electrons, hence diamagnetic. In [Fe(H₂O)₆]²⁺ and [CoF₆]³⁻ (both $d^6$) the ligands are weak-field, giving 4 unpaired electrons (high spin). [NiCl₄]²⁻ is tetrahedral with Ni²⁺ ($d^8$) and has 2 unpaired electrons. Rule: strong-field ligand + $d^6$ = diamagnetic.",
+        "hi": "[Fe(CN)₆]⁴⁻ में Fe²⁺ ($d^6$) है। CN⁻ प्रबल क्षेत्र लिगेंड है, अतः छहों इलेक्ट्रॉन $t_{2g}$ में युग्मित हो जाते हैं ($t_{2g}^6 e_g^0$): अयुग्मित इलेक्ट्रॉन शून्य, इसलिए प्रतिचुंबकीय। [Fe(H₂O)₆]²⁺ और [CoF₆]³⁻ (दोनों $d^6$) में लिगेंड दुर्बल क्षेत्र वाले हैं, जिससे 4 अयुग्मित इलेक्ट्रॉन (उच्च चक्रण) होते हैं। [NiCl₄]²⁻ चतुष्फलकीय है जिसमें Ni²⁺ ($d^8$) है और 2 अयुग्मित इलेक्ट्रॉन हैं। नियम: प्रबल क्षेत्र लिगेंड + $d^6$ = प्रतिचुंबकीय।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Concentrated sulphuric acid is 98% H₂SO₄ by mass and has density 1.8 g mL⁻¹. Find its molality (in mol kg⁻¹). (Molar mass of H₂SO₄ = 98 g mol⁻¹)",
+        "hi": "सांद्र सल्फ्यूरिक अम्ल द्रव्यमान के अनुसार 98% H₂SO₄ है और उसका घनत्व 1.8 g mL⁻¹ है। इसकी मोललता (mol kg⁻¹ में) ज्ञात कीजिए। (H₂SO₄ का मोलर द्रव्यमान = 98 g mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 500,
+      "solution": {
+        "en": "Take 100 g of solution: it holds 98 g H₂SO₄ (= 1 mol) and only 2 g = 0.002 kg of water. Molality $= \\frac{1}{0.002} = 500$ mol kg⁻¹. The density is a distractor here — it is needed only for molarity: $M = \\frac{1.8 \\times 1000 \\times 0.98}{98} = 18$ M. Molality uses the mass of solvent; molarity uses the volume of solution.",
+        "hi": "100 g विलयन लें: इसमें 98 g H₂SO₄ (= 1 mol) और केवल 2 g = 0.002 kg जल है। मोललता $= \\frac{1}{0.002} = 500$ mol kg⁻¹। यहाँ घनत्व भ्रामक है — इसकी आवश्यकता केवल मोलरता के लिए है: $M = \\frac{1.8 \\times 1000 \\times 0.98}{98} = 18$ M। मोललता में विलायक का द्रव्यमान और मोलरता में विलयन का आयतन प्रयुक्त होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-07",
+      "subject": "maths",
+      "chapter": "Complex Numbers",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $i^{2026}$, where $i = \\sqrt{-1}$, is:",
+        "hi": "$i = \\sqrt{-1}$ हो तो $i^{2026}$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "i", "hi": "i"}},
+        {"id": "C", "text": {"en": "−i", "hi": "−i"}},
+        {"id": "D", "text": {"en": "−1", "hi": "−1"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Powers of $i$ repeat in a cycle of 4: $i, -1, -i, 1$. Divide the exponent by 4: $2026 = 4 \\times 506 + 2$, so $i^{2026} = i^2 = -1$. Shortcut: only the remainder matters (remainder 0 → 1, 1 → $i$, 2 → −1, 3 → −$i$).",
+        "hi": "$i$ की घातें 4 के चक्र में दोहराती हैं: $i, -1, -i, 1$। घातांक को 4 से भाग दें: $2026 = 4 \\times 506 + 2$, अतः $i^{2026} = i^2 = -1$। शॉर्टकट: केवल शेषफल मायने रखता है (शेष 0 → 1, 1 → $i$, 2 → −1, 3 → −$i$)।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-08",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Two fair dice are thrown. Given that at least one of them shows a 4, the probability that the sum of the numbers is 8 is:",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं। यह दिया है कि कम से कम एक पासे पर 4 आया है, तो संख्याओं का योग 8 होने की प्रायिकता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1/11", "hi": "1/11"}},
+        {"id": "B", "text": {"en": "5/36", "hi": "5/36"}},
+        {"id": "C", "text": {"en": "1/6", "hi": "1/6"}},
+        {"id": "D", "text": {"en": "1/4", "hi": "1/4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Condition: at least one 4 → $36 - 5\\times5 = 11$ outcomes (this is the reduced sample space). Among these, a sum of 8 occurs only for (4, 4), since $8 - 4 = 4$. So $P = \\frac{1}{11}$. Trap: 5/36 is the unconditional probability of getting sum 8 — for conditional probability, shrink the sample space first.",
+        "hi": "शर्त: कम से कम एक 4 → $36 - 5\\times5 = 11$ परिणाम (यही घटा हुआ प्रतिदर्श समष्टि है)। इनमें योग 8 केवल (4, 4) से मिलता है, क्योंकि $8 - 4 = 4$। अतः $P = \\frac{1}{11}$। जाल: 5/36 योग 8 की शर्तरहित प्रायिकता है — सप्रतिबंध प्रायिकता में पहले प्रतिदर्श समष्टि घटाई जाती है।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-09",
+      "subject": "maths",
+      "chapter": "Limits",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\lim_{x \\to 0} \\frac{\\sin x - x}{x^3}$ is equal to:",
+        "hi": "$\\lim_{x \\to 0} \\frac{\\sin x - x}{x^3}$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1/6", "hi": "1/6"}},
+        {"id": "B", "text": {"en": "−1/6", "hi": "−1/6"}},
+        {"id": "C", "text": {"en": "0", "hi": "0"}},
+        {"id": "D", "text": {"en": "−1/3", "hi": "−1/3"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Use the series $\\sin x = x - \\frac{x^3}{6} + \\frac{x^5}{120} - \\cdots$. Then $\\sin x - x = -\\frac{x^3}{6} + \\cdots$, so the limit is $-\\frac{1}{6}$. L'Hôpital's rule (three times) agrees: $\\frac{\\cos x - 1}{3x^2} \\to \\frac{-\\sin x}{6x} \\to \\frac{-\\cos x}{6} \\to -\\frac{1}{6}$. Remember: $\\lim \\frac{\\sin x - x}{x^3} = -\\frac16$ and $\\lim \\frac{\\tan x - x}{x^3} = \\frac13$.",
+        "hi": "श्रेणी $\\sin x = x - \\frac{x^3}{6} + \\frac{x^5}{120} - \\cdots$ का प्रयोग करें। तब $\\sin x - x = -\\frac{x^3}{6} + \\cdots$, अतः सीमा $-\\frac{1}{6}$ है। L'Hôpital नियम (तीन बार) से भी: $\\frac{\\cos x - 1}{3x^2} \\to \\frac{-\\sin x}{6x} \\to \\frac{-\\cos x}{6} \\to -\\frac{1}{6}$। याद रखें: $\\lim \\frac{\\sin x - x}{x^3} = -\\frac16$ और $\\lim \\frac{\\tan x - x}{x^3} = \\frac13$।"
+      }
+    },
+    {
+      "id": "dd-2026-11-28-10",
+      "subject": "maths",
+      "chapter": "Quadratic Equations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - x - 1 = 0$, find the value of $\\alpha^{10} + \\beta^{10}$.",
+        "hi": "यदि $\\alpha$ और $\\beta$ समीकरण $x^2 - x - 1 = 0$ के मूल हैं, तो $\\alpha^{10} + \\beta^{10}$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 123,
+      "solution": {
+        "en": "Let $S_n = \\alpha^n + \\beta^n$. Since $\\alpha^2 = \\alpha + 1$ (and the same for $\\beta$), multiplying by $\\alpha^{n-2}$ and adding gives $S_n = S_{n-1} + S_{n-2}$, with $S_0 = 2$ and $S_1 = \\alpha + \\beta = 1$. So $S_n$ runs: 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123. Hence $S_{10} = 123$. These are the Lucas numbers; $\\alpha = \\frac{1+\\sqrt5}{2}$ is the golden ratio, which is why Fibonacci-type numbers appear. No need to find the roots explicitly.",
+        "hi": "मान लें $S_n = \\alpha^n + \\beta^n$। चूँकि $\\alpha^2 = \\alpha + 1$ (और $\\beta$ के लिए भी), इसे $\\alpha^{n-2}$ से गुणा करके जोड़ने पर $S_n = S_{n-1} + S_{n-2}$ मिलता है, जहाँ $S_0 = 2$, $S_1 = \\alpha + \\beta = 1$। अतः $S_n$: 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123। इसलिए $S_{10} = 123$। ये ल्यूकास संख्याएँ हैं; $\\alpha = \\frac{1+\\sqrt5}{2}$ स्वर्ण अनुपात है, इसीलिए फ़िबोनाची जैसी संख्याएँ आती हैं। मूलों को स्पष्ट रूप से ज्ञात करने की आवश्यकता नहीं।"
+      }
+    }
+  ]
+}
