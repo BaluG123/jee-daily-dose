@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-01",
+  "questions": [
+    {
+      "id": "dd-2026-12-01-01",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If the Earth suddenly stopped rotating about its axis (with no change in shape), the value of $g$ at the equator would:",
+        "hi": "यदि पृथ्वी अचानक अपनी अक्ष पर घूमना बंद कर दे (आकार में कोई परिवर्तन न हो), तो विषुवत रेखा पर $g$ का मान:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Decrease", "hi": "घट जाएगा"}},
+        {"id": "B", "text": {"en": "Remain the same", "hi": "समान रहेगा"}},
+        {"id": "C", "text": {"en": "Become zero", "hi": "शून्य हो जाएगा"}},
+        {"id": "D", "text": {"en": "Increase", "hi": "बढ़ जाएगा"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Because of rotation, part of gravity at the equator supplies the centripetal force, so the effective value is $g' = g - \\omega^2R$. If $\\omega = 0$, nothing is 'used up' and $g$ increases (by about 0.034 m/s²). At the poles ($\\omega^2R\\cos^2\\lambda = 0$) the value would not change at all.",
+        "hi": "घूर्णन के कारण विषुवत रेखा पर गुरुत्व का एक भाग अभिकेंद्र बल प्रदान करता है, अतः प्रभावी मान $g' = g - \\omega^2R$ है। यदि $\\omega = 0$ हो, तो कुछ भी 'खर्च' नहीं होगा और $g$ बढ़ जाएगा (लगभग 0.034 m/s²)। ध्रुवों पर ($\\omega^2R\\cos^2\\lambda = 0$) मान बिल्कुल नहीं बदलेगा।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-02",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A ring and a solid sphere of the same mass and radius are released together from rest at the top of the same incline and roll down without slipping. Which reaches the bottom first?",
+        "hi": "समान द्रव्यमान और त्रिज्या वाली एक वलय और एक ठोस गोला एक ही आनत तल के शीर्ष से एक साथ विराम से छोड़े जाते हैं और बिना फिसले लुढ़कते हैं। कौन पहले नीचे पहुँचेगा?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "The ring", "hi": "वलय"}},
+        {"id": "B", "text": {"en": "The solid sphere", "hi": "ठोस गोला"}},
+        {"id": "C", "text": {"en": "Both reach together", "hi": "दोनों एक साथ पहुँचेंगे"}},
+        {"id": "D", "text": {"en": "It depends on their mass", "hi": "यह उनके द्रव्यमान पर निर्भर करता है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For rolling down an incline, $a = \\frac{g\\sin\\theta}{1 + k^2/R^2}$. A solid sphere has $\\frac{k^2}{R^2} = \\frac{2}{5}$, a ring has 1. A smaller $\\frac{k^2}{R^2}$ means less energy goes into rotation and more into translation, so the sphere accelerates faster and wins. Mass and radius cancel out completely — only the shape matters. Order: solid sphere > disc > hollow sphere > ring.",
+        "hi": "आनत तल पर लुढ़कने के लिए $a = \\frac{g\\sin\\theta}{1 + k^2/R^2}$। ठोस गोले के लिए $\\frac{k^2}{R^2} = \\frac{2}{5}$ और वलय के लिए 1 है। कम $\\frac{k^2}{R^2}$ का अर्थ है घूर्णन में कम और स्थानांतरण में अधिक ऊर्जा, अतः गोला अधिक त्वरित होता है और पहले पहुँचता है। द्रव्यमान और त्रिज्या पूरी तरह कट जाते हैं — केवल आकृति मायने रखती है। क्रम: ठोस गोला > चकती > खोखला गोला > वलय।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-03",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A 10 V battery in series with a 2 Ω resistor, and a 4 V battery in series with a 1 Ω resistor, are connected in parallel (positive terminals joined together) across a 2 Ω load. The batteries have negligible internal resistance. Find the current (in A) through the 2 Ω load.",
+        "hi": "2 Ω प्रतिरोधक के साथ श्रेणी में 10 V की बैटरी, और 1 Ω प्रतिरोधक के साथ श्रेणी में 4 V की बैटरी, समांतर क्रम में (धनात्मक टर्मिनल एक साथ) 2 Ω लोड से जुड़ी हैं। बैटरियों का आंतरिक प्रतिरोध नगण्य है। 2 Ω लोड से बहने वाली धारा (A में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 2.25,
+      "solution": {
+        "en": "Let the top junction be at potential $V$ (bottom at 0). Kirchhoff's junction rule — current from each branch into the junction equals current through the load: $\\frac{10 - V}{2} + \\frac{4 - V}{1} = \\frac{V}{2}$. So $5 - \\frac{V}{2} + 4 - V = \\frac{V}{2} \\Rightarrow 9 = 2V \\Rightarrow V = 4.5$ V. Load current $= \\frac{4.5}{2} = 2.25$ A. Insight: $V = 4.5$ V exceeds 4 V, so current actually flows backwards into the 4 V battery (0.5 A) — it is being charged.",
+        "hi": "माना ऊपरी संधि का विभव $V$ है (निचली 0 पर)। किरखॉफ़ संधि नियम — प्रत्येक शाखा से संधि में आने वाली धारा, लोड से बहने वाली धारा के बराबर: $\\frac{10 - V}{2} + \\frac{4 - V}{1} = \\frac{V}{2}$। अतः $5 - \\frac{V}{2} + 4 - V = \\frac{V}{2} \\Rightarrow 9 = 2V \\Rightarrow V = 4.5$ V। लोड धारा $= \\frac{4.5}{2} = 2.25$ A। अंतर्दृष्टि: $V = 4.5$ V, 4 V से अधिक है, अतः धारा वास्तव में 4 V बैटरी में उल्टी बहती है (0.5 A) — वह आवेशित हो रही है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-04",
+      "subject": "chemistry",
+      "chapter": "p-Block Elements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following oxides is amphoteric?",
+        "hi": "निम्नलिखित में से कौन-सा ऑक्साइड उभयधर्मी है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Al₂O₃", "hi": "Al₂O₃"}},
+        {"id": "B", "text": {"en": "Na₂O", "hi": "Na₂O"}},
+        {"id": "C", "text": {"en": "SO₃", "hi": "SO₃"}},
+        {"id": "D", "text": {"en": "CO₂", "hi": "CO₂"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "An amphoteric oxide reacts with both acids and bases. Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O (acts as a base) and Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄] (acts as an acid). Na₂O is basic; SO₃ and CO₂ are acidic. Across a period, oxides change from basic to amphoteric to acidic.",
+        "hi": "उभयधर्मी ऑक्साइड अम्लों और क्षारकों दोनों से अभिक्रिया करता है। Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O (क्षारक की तरह) और Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄] (अम्ल की तरह)। Na₂O क्षारकीय है; SO₃ और CO₂ अम्लीय हैं। आवर्त में ऑक्साइड क्षारकीय से उभयधर्मी से अम्लीय होते जाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-05",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Both NH₃ and NF₃ are pyramidal with a lone pair on N, and F is more electronegative than H. Yet NH₃ has a much larger dipole moment (1.47 D) than NF₃ (0.23 D). Why?",
+        "hi": "NH₃ और NF₃ दोनों N पर एकाकी युग्म के साथ पिरामिडी हैं, और F, H से अधिक विद्युत ऋणात्मक है। फिर भी NH₃ का द्विध्रुव आघूर्ण (1.47 D), NF₃ (0.23 D) से बहुत अधिक है। क्यों?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "NF₃ is planar, so its bond moments cancel", "hi": "NF₃ समतलीय है, अतः इसके आबंध आघूर्ण निरस्त हो जाते हैं"}},
+        {"id": "B", "text": {"en": "NF₃ has no lone pair on nitrogen", "hi": "NF₃ में नाइट्रोजन पर कोई एकाकी युग्म नहीं है"}},
+        {"id": "C", "text": {"en": "In NH₃ the lone-pair moment adds to the bond moments; in NF₃ it opposes them", "hi": "NH₃ में एकाकी युग्म का आघूर्ण आबंध आघूर्णों से जुड़ता है; NF₃ में उनका विरोध करता है"}},
+        {"id": "D", "text": {"en": "Fluorine is less electronegative than nitrogen", "hi": "फ्लुओरीन, नाइट्रोजन से कम विद्युत ऋणात्मक है"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "In NH₃, N is more electronegative than H, so the N–H bond moments point towards N — the same direction as the lone-pair moment. They add up. In NF₃, the N–F bond moments point away from N towards F, opposite to the lone-pair moment, so they largely cancel. Molecular dipole moment depends on the vector sum, including lone pairs.",
+        "hi": "NH₃ में N, H से अधिक विद्युत ऋणात्मक है, अतः N–H आबंध आघूर्ण N की ओर होते हैं — एकाकी युग्म आघूर्ण की ही दिशा में। ये जुड़ जाते हैं। NF₃ में N–F आबंध आघूर्ण N से F की ओर, एकाकी युग्म आघूर्ण के विपरीत होते हैं, अतः ये बहुत हद तक निरस्त हो जाते हैं। आण्विक द्विध्रुव आघूर्ण एकाकी युग्मों सहित सदिश योग पर निर्भर करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-06",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "1 mol of N₂O₄ is taken in a closed vessel and heated. At equilibrium, N₂O₄(g) ⇌ 2NO₂(g), it is 20% dissociated and the total pressure is 1.2 atm. Find $K_p$ (in atm).",
+        "hi": "1 mol N₂O₄ को एक बंद पात्र में लेकर गर्म किया जाता है। साम्य N₂O₄(g) ⇌ 2NO₂(g) पर यह 20% वियोजित है और कुल दाब 1.2 atm है। $K_p$ (atm में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 0.2,
+      "solution": {
+        "en": "At equilibrium: N₂O₄ $= 1 - 0.2 = 0.8$ mol, NO₂ $= 2 \\times 0.2 = 0.4$ mol, total $= 1.2$ mol. Mole fractions: $\\frac{0.8}{1.2}$ and $\\frac{0.4}{1.2}$; with $P = 1.2$ atm the partial pressures are 0.8 atm and 0.4 atm. $K_p = \\frac{(0.4)^2}{0.8} = 0.2$ atm. Trap: using moles directly in place of partial pressures only works here by coincidence (total pressure equals total moles numerically) — always convert.",
+        "hi": "साम्य पर: N₂O₄ $= 1 - 0.2 = 0.8$ mol, NO₂ $= 2 \\times 0.2 = 0.4$ mol, कुल $= 1.2$ mol। मोल अंश: $\\frac{0.8}{1.2}$ और $\\frac{0.4}{1.2}$; $P = 1.2$ atm के साथ आंशिक दाब 0.8 atm और 0.4 atm हैं। $K_p = \\frac{(0.4)^2}{0.8} = 0.2$ atm। ध्यान दें: आंशिक दाब के स्थान पर सीधे मोल लेना यहाँ केवल संयोग से सही आता है (कुल दाब संख्यात्मक रूप से कुल मोल के बराबर है) — सदैव रूपांतरण करें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-07",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The function $f(x) = \\frac{x^2 - 1}{x - 1}$ for $x \\ne 1$, and $f(1) = k$, is continuous at $x = 1$. The value of $k$ is:",
+        "hi": "फलन $f(x) = \\frac{x^2 - 1}{x - 1}$, $x \\ne 1$ के लिए, तथा $f(1) = k$, $x = 1$ पर संतत है। $k$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "2", "hi": "2"}},
+        {"id": "C", "text": {"en": "0", "hi": "0"}},
+        {"id": "D", "text": {"en": "−1", "hi": "−1"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For continuity, $k = \\lim_{x \\to 1}\\frac{x^2 - 1}{x - 1} = \\lim_{x \\to 1}(x + 1) = 2$. The original formula is undefined at $x = 1$ (a 'hole'); choosing $k = 2$ fills the hole exactly, so the graph becomes the unbroken line $y = x + 1$.",
+        "hi": "संतता के लिए $k = \\lim_{x \\to 1}\\frac{x^2 - 1}{x - 1} = \\lim_{x \\to 1}(x + 1) = 2$। मूल सूत्र $x = 1$ पर अपरिभाषित है (एक 'छिद्र'); $k = 2$ चुनने से छिद्र ठीक भर जाता है, और ग्राफ़ अखंड रेखा $y = x + 1$ बन जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-08",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $A$ is a square matrix of order 3 such that $A^2 = I$, then $|A|$ can be:",
+        "hi": "यदि $A$ कोटि 3 का ऐसा वर्ग आव्यूह है कि $A^2 = I$, तो $|A|$ हो सकता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Only 1", "hi": "केवल 1"}},
+        {"id": "B", "text": {"en": "Only 0", "hi": "केवल 0"}},
+        {"id": "C", "text": {"en": "1 or −1", "hi": "1 या −1"}},
+        {"id": "D", "text": {"en": "Any real number", "hi": "कोई भी वास्तविक संख्या"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Take determinants: $|A^2| = |I| \\Rightarrow |A|^2 = 1 \\Rightarrow |A| = \\pm 1$. Both happen: $A = I$ gives $+1$, while $A = \\text{diag}(-1, 1, 1)$ also satisfies $A^2 = I$ but has $|A| = -1$. Trap: assuming $A^2 = I$ forces $A = I$. Such a matrix is called involutory.",
+        "hi": "सारणिक लें: $|A^2| = |I| \\Rightarrow |A|^2 = 1 \\Rightarrow |A| = \\pm 1$। दोनों संभव हैं: $A = I$ से $+1$, जबकि $A = \\text{diag}(-1, 1, 1)$ भी $A^2 = I$ को संतुष्ट करता है परंतु $|A| = -1$। ध्यान दें: $A^2 = I$ से $A = I$ मान लेना गलत है। ऐसा आव्यूह अंतर्वलनीय (involutory) कहलाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-09",
+      "subject": "maths",
+      "chapter": "Inverse Trigonometric Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\sin^{-1}(\\sin 3)$ is (3 is in radians):",
+        "hi": "$\\sin^{-1}(\\sin 3)$ का मान है (3 रेडियन में है):"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "π − 3", "hi": "π − 3"}},
+        {"id": "B", "text": {"en": "3", "hi": "3"}},
+        {"id": "C", "text": {"en": "3 − π", "hi": "3 − π"}},
+        {"id": "D", "text": {"en": "2π − 3", "hi": "2π − 3"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$\\sin^{-1}(\\sin x) = x$ only for $x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\approx [-1.57, 1.57]$. Since $3 > 1.57$, use $\\sin 3 = \\sin(\\pi - 3)$, and $\\pi - 3 \\approx 0.14$ lies in the principal range. So the answer is $\\pi - 3$. Trap: answering 3 — the output of $\\sin^{-1}$ can never exceed $\\frac{\\pi}{2}$.",
+        "hi": "$\\sin^{-1}(\\sin x) = x$ केवल $x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\approx [-1.57, 1.57]$ के लिए। चूँकि $3 > 1.57$, $\\sin 3 = \\sin(\\pi - 3)$ का प्रयोग करें, और $\\pi - 3 \\approx 0.14$ मुख्य परिसर में है। अतः उत्तर $\\pi - 3$ है। ध्यान दें: उत्तर 3 देना गलत है — $\\sin^{-1}$ का निर्गत कभी $\\frac{\\pi}{2}$ से अधिक नहीं हो सकता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-01-10",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Three numbers are in AP. Their sum is 15 and their product is 80. Find the largest of the three numbers.",
+        "hi": "तीन संख्याएँ समांतर श्रेणी में हैं। उनका योग 15 और गुणनफल 80 है। तीनों में सबसे बड़ी संख्या ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 8,
+      "solution": {
+        "en": "Take the numbers as $a - d$, $a$, $a + d$ (this symmetric choice makes the sum simple). Sum: $3a = 15 \\Rightarrow a = 5$. Product: $(5 - d)(5)(5 + d) = 80 \\Rightarrow 25 - d^2 = 16 \\Rightarrow d = \\pm 3$. The numbers are 2, 5, 8 (either order), so the largest is 8.",
+        "hi": "संख्याएँ $a - d$, $a$, $a + d$ लें (यह सममित चयन योग को सरल बनाता है)। योग: $3a = 15 \\Rightarrow a = 5$। गुणनफल: $(5 - d)(5)(5 + d) = 80 \\Rightarrow 25 - d^2 = 16 \\Rightarrow d = \\pm 3$। संख्याएँ 2, 5, 8 हैं (किसी भी क्रम में), अतः सबसे बड़ी 8 है।"
+      }
+    }
+  ]
+}
