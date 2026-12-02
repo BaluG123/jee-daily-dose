@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-02",
+  "questions": [
+    {
+      "id": "dd-2026-12-02-01",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "According to the Kelvin–Planck statement of the second law of thermodynamics:",
+        "hi": "ऊष्मागतिकी के द्वितीय नियम के केल्विन–प्लांक कथन के अनुसार:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Energy can be neither created nor destroyed", "hi": "ऊर्जा न तो बनाई जा सकती है न नष्ट की जा सकती है"}},
+        {"id": "B", "text": {"en": "Heat flows spontaneously from a cold body to a hot body", "hi": "ऊष्मा स्वतः ठंडे पिंड से गर्म पिंड की ओर बहती है"}},
+        {"id": "C", "text": {"en": "No heat engine can convert all the heat absorbed into work in a cycle", "hi": "कोई भी ऊष्मा इंजन एक चक्र में अवशोषित पूरी ऊष्मा को कार्य में नहीं बदल सकता"}},
+        {"id": "D", "text": {"en": "The entropy of a perfect crystal at 0 K is zero", "hi": "0 K पर पूर्ण क्रिस्टल की एन्ट्रॉपी शून्य होती है"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Kelvin–Planck: no engine working in a cycle can take heat from a single reservoir and turn it entirely into work — some heat must be rejected to a colder sink, so efficiency is always below 100% (even a Carnot engine has $\\eta = 1 - \\frac{T_2}{T_1} < 1$). The other statements are the first law, the reverse of the Clausius statement, and the third law.",
+        "hi": "केल्विन–प्लांक: चक्र में कार्य करने वाला कोई इंजन एक ही भंडार से ऊष्मा लेकर उसे पूरी तरह कार्य में नहीं बदल सकता — कुछ ऊष्मा ठंडे सिंक को देनी ही पड़ती है, अतः दक्षता सदैव 100% से कम होती है (कार्नो इंजन के लिए भी $\\eta = 1 - \\frac{T_2}{T_1} < 1$)। अन्य कथन प्रथम नियम, क्लॉसियस कथन का उलटा, और तृतीय नियम हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-02",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A hollow conducting sphere of radius $R$ carries a charge $Q$. The electric potential at its centre is:",
+        "hi": "$R$ त्रिज्या के एक खोखले चालक गोले पर आवेश $Q$ है। इसके केंद्र पर विद्युत विभव है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "kQ/R, the same as on its surface", "hi": "kQ/R, उसके पृष्ठ के समान"}},
+        {"id": "B", "text": {"en": "Zero, because the field inside is zero", "hi": "शून्य, क्योंकि भीतर क्षेत्र शून्य है"}},
+        {"id": "C", "text": {"en": "kQ/R², like the field", "hi": "kQ/R², क्षेत्र की तरह"}},
+        {"id": "D", "text": {"en": "Infinite", "hi": "अनंत"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Inside a conductor $E = 0$. Since $E = -\\frac{dV}{dr}$, zero field means the potential does not change — it is not zero. So the potential everywhere inside equals the surface value $V = \\frac{kQ}{R}$ ($k = \\frac{1}{4\\pi\\varepsilon_0}$). A very common trap: zero field does not mean zero potential. This is why a conductor's whole volume is one equipotential.",
+        "hi": "चालक के भीतर $E = 0$। चूँकि $E = -\\frac{dV}{dr}$, शून्य क्षेत्र का अर्थ है कि विभव नहीं बदलता — यह शून्य नहीं है। अतः भीतर हर जगह विभव पृष्ठ के मान $V = \\frac{kQ}{R}$ ($k = \\frac{1}{4\\pi\\varepsilon_0}$) के बराबर है। बहुत सामान्य गलती: शून्य क्षेत्र का अर्थ शून्य विभव नहीं है। इसी कारण चालक का पूरा आयतन एक समविभव है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-03",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A bullet of mass 10 g moving horizontally at 500 m/s embeds itself in a wooden block of mass 1.99 kg suspended by a long string (a ballistic pendulum). Find the height (in cm) to which the block rises. (Take $g = 10$ m/s²)",
+        "hi": "10 g द्रव्यमान की एक गोली 500 m/s से क्षैतिज चलते हुए लंबी डोरी से लटके 1.99 kg द्रव्यमान के लकड़ी के गुटके में धँस जाती है (प्राक्षेपिक लोलक)। गुटका जिस ऊँचाई (cm में) तक उठता है, उसे ज्ञात कीजिए। ($g = 10$ m/s² लीजिए)"
+      },
+      "options": [],
+      "correctAnswer": 31.25,
+      "solution": {
+        "en": "Two stages, two different laws. (1) Collision (perfectly inelastic): only momentum is conserved: $0.01 \\times 500 = (0.01 + 1.99)v \\Rightarrow v = 2.5$ m/s. (2) Swing: mechanical energy is conserved: $\\frac{1}{2}v^2 = gh \\Rightarrow h = \\frac{6.25}{20} = 0.3125$ m $= 31.25$ cm. Trap: applying energy conservation to the collision — about 99.5% of the bullet's KE is lost as heat and sound there.",
+        "hi": "दो चरण, दो भिन्न नियम। (1) संघट्ट (पूर्णतः अप्रत्यास्थ): केवल संवेग संरक्षित है: $0.01 \\times 500 = (0.01 + 1.99)v \\Rightarrow v = 2.5$ m/s। (2) झूलना: यांत्रिक ऊर्जा संरक्षित है: $\\frac{1}{2}v^2 = gh \\Rightarrow h = \\frac{6.25}{20} = 0.3125$ m $= 31.25$ cm। ध्यान दें: संघट्ट पर ऊर्जा संरक्षण लगाना गलत है — वहाँ गोली की लगभग 99.5% गतिज ऊर्जा ऊष्मा और ध्वनि में खो जाती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-04",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Galvanised iron (iron coated with zinc) resists rusting even when the coating is scratched, because:",
+        "hi": "जस्तीकृत लोहा (ज़िंक की परत चढ़ा लोहा) परत खरोंच जाने पर भी जंग से बचा रहता है, क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Zinc is less reactive than iron", "hi": "ज़िंक, लोहे से कम क्रियाशील है"}},
+        {"id": "B", "text": {"en": "Zinc is more reactive and gets oxidised in preference to iron", "hi": "ज़िंक अधिक क्रियाशील है और लोहे से पहले ऑक्सीकृत होता है"}},
+        {"id": "C", "text": {"en": "Zinc makes iron a better conductor", "hi": "ज़िंक लोहे को बेहतर चालक बनाता है"}},
+        {"id": "D", "text": {"en": "Zinc reacts with water to form a protective iron oxide", "hi": "ज़िंक जल से अभिक्रिया करके सुरक्षात्मक आयरन ऑक्साइड बनाता है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Rusting is electrochemical: iron acts as an anode and is oxidised. Zinc ($E^\\circ = -0.76$ V) has a more negative reduction potential than iron ($-0.44$ V), so where both are exposed, zinc becomes the anode and corrodes instead — sacrificial protection. Tin plating, by contrast, protects only while unbroken; once scratched, iron (more reactive than tin) rusts even faster.",
+        "hi": "जंग लगना विद्युत रासायनिक है: लोहा ऐनोड बनकर ऑक्सीकृत होता है। ज़िंक ($E^\\circ = -0.76$ V) का अपचयन विभव लोहे ($-0.44$ V) से अधिक ऋणात्मक है, अतः जहाँ दोनों खुले हों, ज़िंक ऐनोड बनकर स्वयं संक्षारित होता है — बलिदानी सुरक्षा। इसके विपरीत टिन की परत केवल अखंड रहने तक बचाती है; खरोंच लगने पर लोहा (टिन से अधिक क्रियाशील) और तेज़ी से जंग खाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "[Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅(SO₄)]Br are examples of:",
+        "hi": "[Co(NH₃)₅Br]SO₄ और [Co(NH₃)₅(SO₄)]Br किसके उदाहरण हैं?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Linkage isomerism", "hi": "बंधनी समावयवता"}},
+        {"id": "B", "text": {"en": "Ionisation isomerism", "hi": "आयनन समावयवता"}},
+        {"id": "C", "text": {"en": "Geometrical isomerism", "hi": "ज्यामितीय समावयवता"}},
+        {"id": "D", "text": {"en": "Optical isomerism", "hi": "प्रकाशिक समावयवता"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Ionisation isomers have the same formula but exchange an ion between the coordination sphere and the counter-ion position, so they give different ions in solution. The first gives SO₄²⁻ (white precipitate with BaCl₂); the second gives Br⁻ (pale yellow precipitate with AgNO₃). Linkage isomerism needs an ambidentate ligand such as NO₂⁻ or SCN⁻.",
+        "hi": "आयनन समावयवियों का सूत्र समान होता है परंतु उपसहसंयोजन क्षेत्र और प्रति-आयन के बीच एक आयन की अदला-बदली होती है, अतः वे विलयन में भिन्न आयन देते हैं। पहला SO₄²⁻ देता है (BaCl₂ के साथ सफ़ेद अवक्षेप); दूसरा Br⁻ देता है (AgNO₃ के साथ हल्का पीला अवक्षेप)। बंधनी समावयवता के लिए NO₂⁻ या SCN⁻ जैसा उभयदंती लिगैंड चाहिए।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A 0.1 molal aqueous solution of a weak monobasic acid HA is 20% dissociated. Find the depression in its freezing point (in K). ($K_f$ for water = 1.86 K kg mol⁻¹)",
+        "hi": "एक दुर्बल एकक्षारकी अम्ल HA का 0.1 मोलल जलीय विलयन 20% वियोजित है। इसके हिमांक में अवनमन (K में) ज्ञात कीजिए। (जल के लिए $K_f$ = 1.86 K kg mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 0.2232,
+      "solution": {
+        "en": "HA ⇌ H⁺ + A⁻. Starting with 1 particle, after dissociation there are $(1 - \\alpha) + \\alpha + \\alpha = 1 + \\alpha$ particles, so $i = 1 + 0.2 = 1.2$. $\\Delta T_f = iK_fm = 1.2 \\times 1.86 \\times 0.1 = 0.2232$ K. General rule for an electrolyte giving $n$ ions: $i = 1 + (n - 1)\\alpha$. Reversing this formula lets you find $\\alpha$ from a measured $\\Delta T_f$ — a favourite JEE twist.",
+        "hi": "HA ⇌ H⁺ + A⁻। 1 कण से शुरू करें, तो वियोजन के बाद $(1 - \\alpha) + \\alpha + \\alpha = 1 + \\alpha$ कण होते हैं, अतः $i = 1 + 0.2 = 1.2$। $\\Delta T_f = iK_fm = 1.2 \\times 1.86 \\times 0.1 = 0.2232$ K। $n$ आयन देने वाले वैद्युतअपघट्य के लिए व्यापक नियम: $i = 1 + (n - 1)\\alpha$। इस सूत्र को उलटकर मापे गए $\\Delta T_f$ से $\\alpha$ ज्ञात किया जा सकता है — JEE का प्रिय मोड़।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-07",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If $A$ and $B$ are mutually exclusive events, then $P(A \\cap B)$ is:",
+        "hi": "यदि $A$ और $B$ परस्पर अपवर्जी घटनाएँ हैं, तो $P(A \\cap B)$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "0", "hi": "0"}},
+        {"id": "B", "text": {"en": "P(A)P(B)", "hi": "P(A)P(B)"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "P(A) + P(B)", "hi": "P(A) + P(B)"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Mutually exclusive events cannot happen together, so $A \\cap B = \\phi$ and $P(A \\cap B) = 0$; hence $P(A \\cup B) = P(A) + P(B)$. Don't confuse this with independent events, where $P(A \\cap B) = P(A)P(B)$. Two events with non-zero probabilities can never be both mutually exclusive and independent.",
+        "hi": "परस्पर अपवर्जी घटनाएँ एक साथ नहीं हो सकतीं, अतः $A \\cap B = \\phi$ और $P(A \\cap B) = 0$; इसलिए $P(A \\cup B) = P(A) + P(B)$। इसे स्वतंत्र घटनाओं से न मिलाएँ, जहाँ $P(A \\cap B) = P(A)P(B)$। अशून्य प्रायिकता वाली दो घटनाएँ कभी एक साथ परस्पर अपवर्जी और स्वतंत्र नहीं हो सकतीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-08",
+      "subject": "maths",
+      "chapter": "Applications of Derivatives",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The equation of the normal to the curve $y = x^2$ at the point $(1, 1)$ is:",
+        "hi": "वक्र $y = x^2$ के बिंदु $(1, 1)$ पर अभिलंब का समीकरण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2x − y = 1", "hi": "2x − y = 1"}},
+        {"id": "B", "text": {"en": "x − 2y = −1", "hi": "x − 2y = −1"}},
+        {"id": "C", "text": {"en": "2x + y = 3", "hi": "2x + y = 3"}},
+        {"id": "D", "text": {"en": "x + 2y = 3", "hi": "x + 2y = 3"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Slope of tangent $= \\frac{dy}{dx} = 2x = 2$ at $x = 1$. The normal is perpendicular to the tangent, so its slope is $-\\frac{1}{2}$. Normal: $y - 1 = -\\frac{1}{2}(x - 1) \\Rightarrow 2y - 2 = -x + 1 \\Rightarrow x + 2y = 3$. (2x − y = 1 is the tangent — a common mix-up.)",
+        "hi": "स्पर्श रेखा का ढाल $= \\frac{dy}{dx} = 2x = 2$, $x = 1$ पर। अभिलंब स्पर्श रेखा के लंबवत है, अतः इसका ढाल $-\\frac{1}{2}$ है। अभिलंब: $y - 1 = -\\frac{1}{2}(x - 1) \\Rightarrow 2y - 2 = -x + 1 \\Rightarrow x + 2y = 3$। (2x − y = 1 स्पर्श रेखा है — सामान्य भ्रम।)"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-09",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int e^x(\\sin x + \\cos x)\\,dx$ is equal to:",
+        "hi": "$\\int e^x(\\sin x + \\cos x)\\,dx$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "eˣ cos x + C", "hi": "eˣ cos x + C"}},
+        {"id": "B", "text": {"en": "eˣ(sin x − cos x) + C", "hi": "eˣ(sin x − cos x) + C"}},
+        {"id": "C", "text": {"en": "−eˣ cos x + C", "hi": "−eˣ cos x + C"}},
+        {"id": "D", "text": {"en": "eˣ sin x + C", "hi": "eˣ sin x + C"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Use the shortcut $\\int e^x[f(x) + f'(x)]\\,dx = e^xf(x) + C$. Here $f(x) = \\sin x$ and $f'(x) = \\cos x$, so the answer is $e^x\\sin x + C$. Check: $\\frac{d}{dx}(e^x\\sin x) = e^x\\sin x + e^x\\cos x$ ✓. Spotting the $f + f'$ pattern turns a long by-parts problem into one line.",
+        "hi": "शॉर्टकट $\\int e^x[f(x) + f'(x)]\\,dx = e^xf(x) + C$ का प्रयोग करें। यहाँ $f(x) = \\sin x$ और $f'(x) = \\cos x$, अतः उत्तर $e^x\\sin x + C$ है। जाँच: $\\frac{d}{dx}(e^x\\sin x) = e^x\\sin x + e^x\\cos x$ ✓। $f + f'$ पैटर्न पहचानने से लंबा खंडशः समाकलन एक पंक्ति में हो जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-02-10",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the total number of rectangles (including squares) that can be formed on an ordinary 8 × 8 chessboard.",
+        "hi": "एक सामान्य 8 × 8 शतरंज बोर्ड पर बनने वाले आयतों (वर्गों सहित) की कुल संख्या ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 1296,
+      "solution": {
+        "en": "A rectangle is fixed by choosing 2 of the 9 horizontal lines and 2 of the 9 vertical lines of the board. Number $= {}^9C_2 \\times {}^9C_2 = 36 \\times 36 = 1296$. Bonus: the number of squares alone is $1^2 + 2^2 + \\cdots + 8^2 = 204$. The key idea — count by choosing boundary lines — solves many grid problems.",
+        "hi": "एक आयत बोर्ड की 9 क्षैतिज रेखाओं में से 2 और 9 ऊर्ध्वाधर रेखाओं में से 2 चुनकर तय होता है। संख्या $= {}^9C_2 \\times {}^9C_2 = 36 \\times 36 = 1296$। अतिरिक्त: केवल वर्गों की संख्या $1^2 + 2^2 + \\cdots + 8^2 = 204$ है। मुख्य विचार — सीमा रेखाएँ चुनकर गिनना — कई ग्रिड प्रश्न हल करता है।"
+      }
+    }
+  ]
+}
