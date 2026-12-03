@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-03",
+  "questions": [
+    {
+      "id": "dd-2026-12-03-01",
+      "subject": "physics",
+      "chapter": "Waves",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In a stationary (standing) wave, the distance between two consecutive nodes is:",
+        "hi": "एक अप्रगामी (स्थिर) तरंग में दो क्रमागत निस्पंदों के बीच की दूरी है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "λ", "hi": "λ"}},
+        {"id": "B", "text": {"en": "λ/4", "hi": "λ/4"}},
+        {"id": "C", "text": {"en": "2λ", "hi": "2λ"}},
+        {"id": "D", "text": {"en": "λ/2", "hi": "λ/2"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "A standing wave forms when two identical waves travel in opposite directions. Nodes (zero displacement) and antinodes (maximum displacement) alternate. Consecutive nodes (or antinodes) are $\\frac{\\lambda}{2}$ apart, and a node and the next antinode are $\\frac{\\lambda}{4}$ apart. That is why a string fixed at both ends must have length $L = \\frac{n\\lambda}{2}$.",
+        "hi": "अप्रगामी तरंग तब बनती है जब दो समरूप तरंगें विपरीत दिशाओं में चलती हैं। निस्पंद (शून्य विस्थापन) और प्रस्पंद (अधिकतम विस्थापन) एकांतर क्रम में होते हैं। क्रमागत निस्पंद (या प्रस्पंद) $\\frac{\\lambda}{2}$ दूर होते हैं, और एक निस्पंद तथा अगला प्रस्पंद $\\frac{\\lambda}{4}$ दूर होते हैं। इसीलिए दोनों सिरों पर बँधी डोरी की लंबाई $L = \\frac{n\\lambda}{2}$ होनी चाहिए।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-02",
+      "subject": "physics",
+      "chapter": "Alternating Current",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "In an LC circuit, the capacitance is made four times while the inductance is unchanged. The frequency of the electrical oscillations becomes:",
+        "hi": "एक LC परिपथ में प्रेरकत्व अपरिवर्तित रखते हुए धारिता चार गुनी कर दी जाती है। विद्युत दोलनों की आवृत्ति हो जाती है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Double", "hi": "दोगुनी"}},
+        {"id": "B", "text": {"en": "Four times", "hi": "चार गुनी"}},
+        {"id": "C", "text": {"en": "Half", "hi": "आधी"}},
+        {"id": "D", "text": {"en": "One-fourth", "hi": "एक-चौथाई"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "In an LC circuit, energy sloshes back and forth between the capacitor's electric field and the inductor's magnetic field at $f = \\frac{1}{2\\pi\\sqrt{LC}}$. With $C \\to 4C$, $\\sqrt{LC}$ doubles, so $f$ halves. This is the electrical analogue of a spring–mass system: $L$ acts like mass and $\\frac{1}{C}$ like the spring constant.",
+        "hi": "LC परिपथ में ऊर्जा संधारित्र के विद्युत क्षेत्र और प्रेरक के चुंबकीय क्षेत्र के बीच $f = \\frac{1}{2\\pi\\sqrt{LC}}$ आवृत्ति से आती-जाती है। $C \\to 4C$ करने पर $\\sqrt{LC}$ दोगुना होता है, अतः $f$ आधी हो जाती है। यह स्प्रिंग–द्रव्यमान निकाय का विद्युत तुल्य है: $L$ द्रव्यमान की तरह और $\\frac{1}{C}$ स्प्रिंग नियतांक की तरह कार्य करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-03",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "At what height (in km) above the Earth's surface does the acceleration due to gravity become one-fourth of its value at the surface? (Radius of the Earth = 6400 km)",
+        "hi": "पृथ्वी की सतह से कितनी ऊँचाई (km में) पर गुरुत्वीय त्वरण सतह के मान का एक-चौथाई हो जाता है? (पृथ्वी की त्रिज्या = 6400 km)"
+      },
+      "options": [],
+      "correctAnswer": 6400,
+      "solution": {
+        "en": "$g_h = \\frac{g}{(1 + h/R)^2}$. Setting $g_h = \\frac{g}{4}$: $\\left(1 + \\frac{h}{R}\\right)^2 = 4 \\Rightarrow 1 + \\frac{h}{R} = 2 \\Rightarrow h = R = 6400$ km. Trap: using the approximation $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$ gives $h = \\frac{3R}{8}$, which is wrong — that formula holds only for $h \\ll R$.",
+        "hi": "$g_h = \\frac{g}{(1 + h/R)^2}$। $g_h = \\frac{g}{4}$ रखने पर: $\\left(1 + \\frac{h}{R}\\right)^2 = 4 \\Rightarrow 1 + \\frac{h}{R} = 2 \\Rightarrow h = R = 6400$ km। ध्यान दें: सन्निकटन $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$ से $h = \\frac{3R}{8}$ आता है, जो गलत है — वह सूत्र केवल $h \\ll R$ के लिए मान्य है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-04",
+      "subject": "chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Chlorofluorocarbons (CFCs, freons) are environmentally harmful mainly because they:",
+        "hi": "क्लोरोफ़्लुओरोकार्बन (CFC, फ़्रिऑन) मुख्यतः पर्यावरण के लिए हानिकारक हैं क्योंकि वे:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Are highly toxic when inhaled in small amounts", "hi": "थोड़ी मात्रा में साँस लेने पर अत्यधिक विषैले हैं"}},
+        {"id": "B", "text": {"en": "Cause acid rain", "hi": "अम्ल वर्षा करते हैं"}},
+        {"id": "C", "text": {"en": "Deplete the ozone layer in the stratosphere", "hi": "समतापमंडल में ओज़ोन परत का क्षय करते हैं"}},
+        {"id": "D", "text": {"en": "Are highly flammable", "hi": "अत्यधिक ज्वलनशील हैं"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "CFCs are inert, non-toxic and non-flammable — which is why they were used in refrigerators and aerosols. But in the stratosphere, UV light breaks them to release Cl• radicals, which destroy ozone in a chain: Cl• + O₃ → ClO• + O₂, then ClO• + O → Cl• + O₂. One Cl atom can destroy thousands of O₃ molecules. This led to the Montreal Protocol.",
+        "hi": "CFC अक्रिय, विषहीन और अज्वलनशील हैं — इसीलिए इन्हें रेफ़्रिजरेटर और एरोसोल में प्रयोग किया गया। परंतु समतापमंडल में UV प्रकाश इन्हें तोड़कर Cl• मूलक मुक्त करता है, जो शृंखला में ओज़ोन नष्ट करते हैं: Cl• + O₃ → ClO• + O₂, फिर ClO• + O → Cl• + O₂। एक Cl परमाणु हज़ारों O₃ अणु नष्ट कर सकता है। इसी से मॉन्ट्रियल प्रोटोकॉल बना।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-05",
+      "subject": "chemistry",
+      "chapter": "d- and f-Block Elements",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "In aqueous solution, Cu²⁺ is more stable than Cu⁺ even though Cu⁺ has the stable 3d¹⁰ configuration. This is because:",
+        "hi": "जलीय विलयन में Cu²⁺, Cu⁺ से अधिक स्थायी है, यद्यपि Cu⁺ का विन्यास स्थायी 3d¹⁰ है। इसका कारण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "The much higher hydration enthalpy of Cu²⁺ outweighs its second ionisation enthalpy", "hi": "Cu²⁺ की बहुत अधिक जलयोजन एन्थैल्पी उसकी द्वितीय आयनन एन्थैल्पी से अधिक है"}},
+        {"id": "B", "text": {"en": "Cu²⁺ has a completely filled d subshell", "hi": "Cu²⁺ का d उपकोश पूर्णतः भरा है"}},
+        {"id": "C", "text": {"en": "The second ionisation enthalpy of copper is very low", "hi": "कॉपर की द्वितीय आयनन एन्थैल्पी बहुत कम है"}},
+        {"id": "D", "text": {"en": "Cu⁺ is coloured while Cu²⁺ is colourless", "hi": "Cu⁺ रंगीन है जबकि Cu²⁺ रंगहीन है"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Removing the second electron costs a lot of energy, but the small, doubly charged Cu²⁺ ion is hydrated far more strongly (hydration enthalpy ≈ −2100 kJ/mol vs ≈ −580 kJ/mol for Cu⁺). That large release more than compensates. So in water Cu⁺ disproportionates: 2Cu⁺(aq) → Cu²⁺(aq) + Cu(s). Stability in solution depends on the whole energy cycle, not just the electron configuration.",
+        "hi": "दूसरा इलेक्ट्रॉन निकालने में बहुत ऊर्जा लगती है, परंतु छोटा, द्विआवेशित Cu²⁺ आयन कहीं अधिक प्रबलता से जलयोजित होता है (जलयोजन एन्थैल्पी ≈ −2100 kJ/mol बनाम Cu⁺ के लिए ≈ −580 kJ/mol)। यह बड़ी मुक्त ऊर्जा क्षतिपूर्ति से अधिक है। अतः जल में Cu⁺ असमानुपातित होता है: 2Cu⁺(aq) → Cu²⁺(aq) + Cu(s)। विलयन में स्थायित्व केवल इलेक्ट्रॉनिक विन्यास पर नहीं, पूरे ऊर्जा चक्र पर निर्भर करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-06",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "50 mL of 0.2 M acetic acid is mixed with 50 mL of 0.1 M NaOH. Find the pH of the resulting solution. (pKa of acetic acid = 4.74)",
+        "hi": "0.2 M ऐसीटिक अम्ल के 50 mL को 0.1 M NaOH के 50 mL के साथ मिलाया जाता है। परिणामी विलयन का pH ज्ञात कीजिए। (ऐसीटिक अम्ल का pKa = 4.74)"
+      },
+      "options": [],
+      "correctAnswer": 4.74,
+      "solution": {
+        "en": "mmol CH₃COOH $= 50 \\times 0.2 = 10$; mmol NaOH $= 50 \\times 0.1 = 5$. NaOH converts 5 mmol of acid into 5 mmol of acetate, leaving 5 mmol of acid. Equal amounts of acid and its salt form a buffer: $\\text{pH} = \\text{p}K_a + \\log\\frac{5}{5} = 4.74$. Insight: whenever a weak acid is exactly half-neutralised, pH = pKa — this is how pKa is measured experimentally from a titration curve.",
+        "hi": "CH₃COOH के mmol $= 50 \\times 0.2 = 10$; NaOH के mmol $= 50 \\times 0.1 = 5$। NaOH, 5 mmol अम्ल को 5 mmol ऐसीटेट में बदल देता है, और 5 mmol अम्ल बचता है। अम्ल और उसके लवण की समान मात्राएँ बफ़र बनाती हैं: $\\text{pH} = \\text{p}K_a + \\log\\frac{5}{5} = 4.74$। अंतर्दृष्टि: जब भी दुर्बल अम्ल ठीक आधा उदासीन हो, pH = pKa — अनुमापन वक्र से pKa प्रायोगिक रूप से इसी प्रकार मापा जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-07",
+      "subject": "maths",
+      "chapter": "Straight Lines",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The distance of the point $(2, 3)$ from the origin is:",
+        "hi": "मूलबिंदु से बिंदु $(2, 3)$ की दूरी है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "5", "hi": "5"}},
+        {"id": "B", "text": {"en": "√13", "hi": "√13"}},
+        {"id": "C", "text": {"en": "13", "hi": "13"}},
+        {"id": "D", "text": {"en": "√5", "hi": "√5"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Distance formula: $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \\sqrt{2^2 + 3^2} = \\sqrt{13}$. Trap: adding the coordinates ($2 + 3 = 5$) instead of using Pythagoras.",
+        "hi": "दूरी सूत्र: $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \\sqrt{2^2 + 3^2} = \\sqrt{13}$। ध्यान दें: पाइथागोरस के बजाय निर्देशांकों को जोड़ना ($2 + 3 = 5$) गलत है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-08",
+      "subject": "maths",
+      "chapter": "Relations and Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The relation $R = \\{(a, b) : a \\le b\\}$ on the set of real numbers is:",
+        "hi": "वास्तविक संख्याओं के समुच्चय पर संबंध $R = \\{(a, b) : a \\le b\\}$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Reflexive and transitive but not symmetric", "hi": "स्वतुल्य और संक्रामक परंतु सममित नहीं"}},
+        {"id": "B", "text": {"en": "An equivalence relation", "hi": "एक तुल्यता संबंध"}},
+        {"id": "C", "text": {"en": "Symmetric but not transitive", "hi": "सममित परंतु संक्रामक नहीं"}},
+        {"id": "D", "text": {"en": "Reflexive and symmetric but not transitive", "hi": "स्वतुल्य और सममित परंतु संक्रामक नहीं"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Reflexive: $a \\le a$ is always true ✓. Symmetric: $2 \\le 3$ but $3 \\not\\le 2$ ✗. Transitive: $a \\le b$ and $b \\le c$ give $a \\le c$ ✓. So it is reflexive and transitive but not symmetric — an ordering relation, not an equivalence relation. (Compare $a < b$, which is not even reflexive.)",
+        "hi": "स्वतुल्य: $a \\le a$ सदैव सत्य ✓। सममित: $2 \\le 3$ परंतु $3 \\not\\le 2$ ✗। संक्रामक: $a \\le b$ और $b \\le c$ से $a \\le c$ ✓। अतः यह स्वतुल्य और संक्रामक है परंतु सममित नहीं — एक क्रम संबंध, तुल्यता संबंध नहीं। (तुलना: $a < b$ तो स्वतुल्य भी नहीं है।)"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-09",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$, then $A^{-1}$ is equal to:",
+        "hi": "यदि $A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$ है, तो $A^{-1}$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "A", "hi": "A"}},
+        {"id": "B", "text": {"en": "Aᵀ", "hi": "Aᵀ"}},
+        {"id": "C", "text": {"en": "−A", "hi": "−A"}},
+        {"id": "D", "text": {"en": "2A", "hi": "2A"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$|A| = \\cos^2\\theta + \\sin^2\\theta = 1$, and $A^{-1} = \\text{adj }A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix} = A^T$. So $AA^T = I$: $A$ is an orthogonal matrix. Geometrically $A$ rotates the plane by $\\theta$, and its inverse rotates back by $-\\theta$ — replacing $\\theta$ by $-\\theta$ is the same as transposing.",
+        "hi": "$|A| = \\cos^2\\theta + \\sin^2\\theta = 1$, और $A^{-1} = \\text{adj }A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix} = A^T$। अतः $AA^T = I$: $A$ एक लांबिक आव्यूह है। ज्यामितीय रूप से $A$ तल को $\\theta$ से घुमाता है, और इसका व्युत्क्रम $-\\theta$ से वापस घुमाता है — $\\theta$ को $-\\theta$ से बदलना, परिवर्त लेने के समान है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-03-10",
+      "subject": "maths",
+      "chapter": "Limits and Derivatives",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Evaluate $\\lim_{x \\to 0}\\frac{1 - \\cos x\\cos 2x}{x^2}$.",
+        "hi": "$\\lim_{x \\to 0}\\frac{1 - \\cos x\\cos 2x}{x^2}$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 2.5,
+      "solution": {
+        "en": "Use the expansion $\\cos kx \\approx 1 - \\frac{k^2x^2}{2}$ for small $x$: $\\cos x\\cos 2x \\approx \\left(1 - \\frac{x^2}{2}\\right)(1 - 2x^2) \\approx 1 - \\frac{5x^2}{2}$ (dropping $x^4$). So the numerator $\\approx \\frac{5}{2}x^2$ and the limit $= \\frac{5}{2} = 2.5$. Shortcut: $\\lim\\frac{1 - \\cos ax\\cos bx}{x^2} = \\frac{a^2 + b^2}{2}$.",
+        "hi": "छोटे $x$ के लिए प्रसार $\\cos kx \\approx 1 - \\frac{k^2x^2}{2}$ का प्रयोग करें: $\\cos x\\cos 2x \\approx \\left(1 - \\frac{x^2}{2}\\right)(1 - 2x^2) \\approx 1 - \\frac{5x^2}{2}$ ($x^4$ छोड़कर)। अतः अंश $\\approx \\frac{5}{2}x^2$ और सीमा $= \\frac{5}{2} = 2.5$। शॉर्टकट: $\\lim\\frac{1 - \\cos ax\\cos bx}{x^2} = \\frac{a^2 + b^2}{2}$।"
+      }
+    }
+  ]
+}
