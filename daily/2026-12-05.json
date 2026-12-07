@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-05",
+  "questions": [
+    {
+      "id": "dd-2026-12-05-01",
+      "subject": "physics",
+      "chapter": "Mechanical Properties of Solids",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In physics, which of the following is more elastic?",
+        "hi": "भौतिकी में निम्नलिखित में से कौन अधिक प्रत्यास्थ है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Steel", "hi": "इस्पात"}},
+        {"id": "B", "text": {"en": "Rubber", "hi": "रबर"}},
+        {"id": "C", "text": {"en": "Both are equally elastic", "hi": "दोनों समान रूप से प्रत्यास्थ हैं"}},
+        {"id": "D", "text": {"en": "Elasticity cannot be compared", "hi": "प्रत्यास्थता की तुलना नहीं की जा सकती"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "A material is 'more elastic' if it offers greater opposition to deformation — a larger modulus. Steel's Young's modulus (≈2 × 10¹¹ Pa) is about 10⁴–10⁵ times that of rubber, so for the same stress steel deforms far less and recovers. Also remember: (1) rubber stretches easily, so its elastic limit in strain is large, but it is less elastic in the physics sense; (2) stress–strain curve: proportional limit → elastic limit → yield point → fracture; (3) elastic potential energy per unit volume $= \\frac{1}{2} \\times$ stress × strain; (4) rubber shows elastic hysteresis — it returns less energy than it absorbs, which is why it is used as a shock absorber.",
+        "hi": "कोई पदार्थ 'अधिक प्रत्यास्थ' है यदि वह विरूपण का अधिक विरोध करे — बड़ा गुणांक। इस्पात का यंग गुणांक (≈2 × 10¹¹ Pa) रबर का लगभग 10⁴–10⁵ गुना है, अतः समान प्रतिबल पर इस्पात बहुत कम विकृत होता है और वापस आ जाता है। यह भी याद रखें: (1) रबर आसानी से खिंचती है, अतः विकृति में उसकी प्रत्यास्थता सीमा बड़ी है, परंतु भौतिकी अर्थ में वह कम प्रत्यास्थ है; (2) प्रतिबल–विकृति वक्र: समानुपाती सीमा → प्रत्यास्थता सीमा → पराभव बिंदु → भंजन; (3) प्रति इकाई आयतन प्रत्यास्थ स्थितिज ऊर्जा $= \\frac{1}{2} \\times$ प्रतिबल × विकृति; (4) रबर प्रत्यास्थ शैथिल्य दर्शाती है — यह अवशोषित ऊर्जा से कम लौटाती है, इसीलिए इसका प्रयोग आघात अवशोषक के रूप में होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-02",
+      "subject": "physics",
+      "chapter": "Magnetism and Matter",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A bar magnet of magnetic moment $m$ is cut into two equal halves perpendicular to its axis. The magnetic moment of each half is:",
+        "hi": "$m$ चुंबकीय आघूर्ण वाले एक छड़ चुंबक को उसकी अक्ष के लंबवत दो बराबर भागों में काटा जाता है। प्रत्येक भाग का चुंबकीय आघूर्ण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "m/2", "hi": "m/2"}},
+        {"id": "B", "text": {"en": "m", "hi": "m"}},
+        {"id": "C", "text": {"en": "2m", "hi": "2m"}},
+        {"id": "D", "text": {"en": "m/4", "hi": "m/4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Magnetic moment $m = q_m \\times 2l$ (pole strength × magnetic length). Cutting perpendicular to the axis halves the length but leaves pole strength unchanged (the cross-section is the same), so each piece has $\\frac{m}{2}$ — and each piece is a complete magnet with its own N and S poles. Also remember: (1) cutting along the axis halves pole strength instead, again giving $\\frac{m}{2}$; (2) isolated poles never exist — every fragment is a dipole; (3) torque on a magnet $\\tau = mB\\sin\\theta$; (4) potential energy $U = -mB\\cos\\theta$: minimum (stable) when aligned with the field.",
+        "hi": "चुंबकीय आघूर्ण $m = q_m \\times 2l$ (ध्रुव प्रबलता × चुंबकीय लंबाई)। अक्ष के लंबवत काटने से लंबाई आधी होती है परंतु ध्रुव प्रबलता नहीं बदलती (अनुप्रस्थ काट वही है), अतः प्रत्येक टुकड़े का आघूर्ण $\\frac{m}{2}$ है — और प्रत्येक टुकड़ा अपने N और S ध्रुवों वाला पूर्ण चुंबक है। यह भी याद रखें: (1) अक्ष के अनुदिश काटने पर ध्रुव प्रबलता आधी होती है, फिर भी $\\frac{m}{2}$ मिलता है; (2) पृथक ध्रुव कभी नहीं होते — हर टुकड़ा द्विध्रुव है; (3) चुंबक पर बल आघूर्ण $\\tau = mB\\sin\\theta$; (4) स्थितिज ऊर्जा $U = -mB\\cos\\theta$: क्षेत्र के अनुदिश संरेखित होने पर न्यूनतम (स्थायी)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-03",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A Carnot engine has an efficiency of 40% with its sink at 300 K. By how many kelvin must the source temperature be increased to raise the efficiency to 50%, keeping the sink temperature the same?",
+        "hi": "300 K पर सिंक वाले एक कार्नो इंजन की दक्षता 40% है। सिंक ताप समान रखते हुए दक्षता 50% करने के लिए स्रोत ताप को कितने केल्विन बढ़ाना होगा?"
+      },
+      "options": [],
+      "correctAnswer": 100,
+      "solution": {
+        "en": "$\\eta = 1 - \\frac{T_2}{T_1}$. Initially $0.4 = 1 - \\frac{300}{T_1} \\Rightarrow T_1 = 500$ K. Finally $0.5 = 1 - \\frac{300}{T_1'} \\Rightarrow T_1' = 600$ K. Increase $= 100$ K. Also remember: (1) Carnot efficiency depends only on the two reservoir temperatures, not on the working substance; (2) no real engine between the same temperatures can beat it (Carnot's theorem); (3) lowering the sink temperature raises efficiency more effectively than raising the source by the same amount; (4) a Carnot cycle consists of two isothermal and two adiabatic reversible processes.",
+        "hi": "$\\eta = 1 - \\frac{T_2}{T_1}$। प्रारंभ में $0.4 = 1 - \\frac{300}{T_1} \\Rightarrow T_1 = 500$ K। अंत में $0.5 = 1 - \\frac{300}{T_1'} \\Rightarrow T_1' = 600$ K। वृद्धि $= 100$ K। यह भी याद रखें: (1) कार्नो दक्षता केवल दोनों भंडारों के ताप पर निर्भर करती है, कार्यकारी पदार्थ पर नहीं; (2) समान तापों के बीच कोई वास्तविक इंजन इससे अधिक दक्ष नहीं हो सकता (कार्नो प्रमेय); (3) सिंक ताप घटाना, स्रोत ताप को उतना ही बढ़ाने से अधिक प्रभावी रूप से दक्षता बढ़ाता है; (4) कार्नो चक्र में दो समतापीय और दो रुद्धोष्म उत्क्रमणीय प्रक्रम होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-04",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The Lyman series of the hydrogen spectrum lies in the:",
+        "hi": "हाइड्रोजन स्पेक्ट्रम की लाइमन श्रेणी किस क्षेत्र में है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Visible region", "hi": "दृश्य क्षेत्र"}},
+        {"id": "B", "text": {"en": "Ultraviolet region", "hi": "पराबैंगनी क्षेत्र"}},
+        {"id": "C", "text": {"en": "Infrared region", "hi": "अवरक्त क्षेत्र"}},
+        {"id": "D", "text": {"en": "Microwave region", "hi": "सूक्ष्म तरंग क्षेत्र"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Lyman lines arise from transitions ending at $n_1 = 1$. These are the largest energy gaps (10.2 eV and above), so the photons have short wavelengths (≤ 121.6 nm) in the UV. Also remember: (1) Balmer ($n_1 = 2$) is the only visible series; (2) Paschen ($n_1 = 3$), Brackett (4) and Pfund (5) lie in the infrared; (3) Rydberg formula: $\\frac{1}{\\lambda} = R_H Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, with $R_H \\approx 1.097 \\times 10^7$ m⁻¹; (4) the series limit ($n_2 \\to \\infty$) of Lyman, 13.6 eV, is the ionisation energy of hydrogen.",
+        "hi": "लाइमन रेखाएँ $n_1 = 1$ पर समाप्त होने वाले संक्रमणों से बनती हैं। ये सबसे बड़े ऊर्जा अंतर (10.2 eV और अधिक) हैं, अतः फ़ोटॉनों की तरंगदैर्ध्य छोटी (≤ 121.6 nm), पराबैंगनी में होती है। यह भी याद रखें: (1) बामर ($n_1 = 2$) एकमात्र दृश्य श्रेणी है; (2) पाशन ($n_1 = 3$), ब्रैकेट (4) और फुंड (5) अवरक्त में हैं; (3) रिडबर्ग सूत्र: $\\frac{1}{\\lambda} = R_H Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, जहाँ $R_H \\approx 1.097 \\times 10^7$ m⁻¹; (4) लाइमन की श्रेणी सीमा ($n_2 \\to \\infty$), 13.6 eV, हाइड्रोजन की आयनन ऊर्जा है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-05",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Phenol reacts with bromine water at room temperature to give:",
+        "hi": "कमरे के ताप पर फ़ीनॉल ब्रोमीन जल के साथ अभिक्रिया करके देता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Only o-bromophenol", "hi": "केवल o-ब्रोमोफ़ीनॉल"}},
+        {"id": "B", "text": {"en": "Only m-bromophenol", "hi": "केवल m-ब्रोमोफ़ीनॉल"}},
+        {"id": "C", "text": {"en": "2,4,6-Tribromophenol (white precipitate)", "hi": "2,4,6-ट्राइब्रोमोफ़ीनॉल (सफ़ेद अवक्षेप)"}},
+        {"id": "D", "text": {"en": "Bromobenzene", "hi": "ब्रोमोबेन्ज़ीन"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "The –OH group donates electron density into the ring (+R effect), strongly activating the ortho and para positions. In water (a polar solvent), phenol partly ionises to the even more activating phenoxide ion, so all three positions brominate at once — no catalyst needed. Also remember: (1) with Br₂ in CS₂ (non-polar) at low temperature, mainly mono-bromophenols (para major) form; (2) benzene needs a FeBr₃ catalyst for bromination; (3) the white precipitate is a test for phenol; (4) phenol with dilute HNO₃ gives o- and p-nitrophenol, separable by steam distillation (o-isomer is volatile due to intramolecular H-bonding).",
+        "hi": "–OH समूह वलय में इलेक्ट्रॉन घनत्व दान करता है (+R प्रभाव), जिससे ऑर्थो और पैरा स्थितियाँ प्रबल रूप से सक्रिय होती हैं। जल (ध्रुवीय विलायक) में फ़ीनॉल आंशिक रूप से और अधिक सक्रिय फ़ीनॉक्साइड आयन में आयनित होता है, अतः तीनों स्थितियाँ एक साथ ब्रोमीनित हो जाती हैं — उत्प्रेरक की आवश्यकता नहीं। यह भी याद रखें: (1) कम ताप पर CS₂ (अध्रुवीय) में Br₂ के साथ मुख्यतः मोनो-ब्रोमोफ़ीनॉल (पैरा मुख्य) बनते हैं; (2) बेन्ज़ीन को ब्रोमीनन के लिए FeBr₃ उत्प्रेरक चाहिए; (3) सफ़ेद अवक्षेप फ़ीनॉल का परीक्षण है; (4) तनु HNO₃ के साथ फ़ीनॉल o- और p-नाइट्रोफ़ीनॉल देता है, जो भाप आसवन से अलग होते हैं (अंतःआण्विक H-आबंधन के कारण o-समावयवी वाष्पशील है)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-06",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "200 mL of 0.5 M HCl is mixed with 300 mL of 1.0 M HCl. Find the molarity of the resulting solution.",
+        "hi": "0.5 M HCl के 200 mL को 1.0 M HCl के 300 mL के साथ मिलाया जाता है। परिणामी विलयन की मोलरता ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 0.8,
+      "solution": {
+        "en": "Moles add, volumes add: $M = \\frac{M_1V_1 + M_2V_2}{V_1 + V_2} = \\frac{0.5(200) + 1.0(300)}{500} = \\frac{100 + 300}{500} = 0.8$ M. Trap: averaging the molarities (0.75 M) ignores the different volumes. Also remember: (1) dilution: $M_1V_1 = M_2V_2$; (2) molarity changes with temperature (volume expands), molality does not; (3) mixing an acid with a base is different — first neutralise, then use the excess; (4) normality $= M \\times$ n-factor (1 for HCl, 2 for H₂SO₄).",
+        "hi": "मोल जुड़ते हैं, आयतन जुड़ते हैं: $M = \\frac{M_1V_1 + M_2V_2}{V_1 + V_2} = \\frac{0.5(200) + 1.0(300)}{500} = \\frac{100 + 300}{500} = 0.8$ M। ध्यान दें: मोलरताओं का औसत (0.75 M) लेना भिन्न आयतनों की उपेक्षा करता है। यह भी याद रखें: (1) तनुकरण: $M_1V_1 = M_2V_2$; (2) मोलरता ताप के साथ बदलती है (आयतन फैलता है), मोललता नहीं; (3) अम्ल को क्षारक के साथ मिलाना भिन्न है — पहले उदासीन करें, फिर अधिकता लें; (4) नॉर्मलता $= M \\times$ n-गुणांक (HCl के लिए 1, H₂SO₄ के लिए 2)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-07",
+      "subject": "maths",
+      "chapter": "Sets",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If $A \\cap B = A \\cup B$, then:",
+        "hi": "यदि $A \\cap B = A \\cup B$ है, तो:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "A ⊂ B only", "hi": "A ⊂ B only"}},
+        {"id": "B", "text": {"en": "B = ∅", "hi": "B = ∅"}},
+        {"id": "C", "text": {"en": "A ∩ B = ∅", "hi": "A ∩ B = ∅"}},
+        {"id": "D", "text": {"en": "A = B", "hi": "A = B"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Always $A \\cap B \\subseteq A \\subseteq A \\cup B$ and $A \\cap B \\subseteq B \\subseteq A \\cup B$. If the two ends are equal, everything in between is squeezed equal: $A = A \\cap B = B$. Also remember: (1) $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$; (2) $A - B = A \\cap B'$; (3) De Morgan: $(A \\cup B)' = A' \\cap B'$; (4) $A \\subseteq B \\Leftrightarrow A \\cup B = B \\Leftrightarrow A \\cap B = A$.",
+        "hi": "सदैव $A \\cap B \\subseteq A \\subseteq A \\cup B$ और $A \\cap B \\subseteq B \\subseteq A \\cup B$। यदि दोनों सिरे बराबर हों, तो बीच का सब कुछ बराबर हो जाता है: $A = A \\cap B = B$। यह भी याद रखें: (1) $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$; (2) $A - B = A \\cap B'$; (3) दे मॉर्गन: $(A \\cup B)' = A' \\cap B'$; (4) $A \\subseteq B \\Leftrightarrow A \\cup B = B \\Leftrightarrow A \\cap B = A$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-08",
+      "subject": "maths",
+      "chapter": "Applications of Derivatives",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The edge of a cube increases at 3 cm/s. How fast is its volume increasing when the edge is 10 cm long?",
+        "hi": "एक घन का किनारा 3 cm/s की दर से बढ़ रहा है। जब किनारा 10 cm लंबा है, तब उसका आयतन किस दर से बढ़ रहा है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "300 cm³/s", "hi": "300 cm³/s"}},
+        {"id": "B", "text": {"en": "90 cm³/s", "hi": "90 cm³/s"}},
+        {"id": "C", "text": {"en": "900 cm³/s", "hi": "900 cm³/s"}},
+        {"id": "D", "text": {"en": "3000 cm³/s", "hi": "3000 cm³/s"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$V = a^3 \\Rightarrow \\frac{dV}{dt} = 3a^2\\frac{da}{dt} = 3(100)(3) = 900$ cm³/s. Also remember: (1) surface area rate: $S = 6a^2 \\Rightarrow \\frac{dS}{dt} = 12a\\frac{da}{dt} = 360$ cm²/s here; (2) for a sphere, $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$; (3) the method: write the relation, differentiate with respect to $t$ using the chain rule, then substitute values; (4) substitute numbers only after differentiating — never before.",
+        "hi": "$V = a^3 \\Rightarrow \\frac{dV}{dt} = 3a^2\\frac{da}{dt} = 3(100)(3) = 900$ cm³/s। यह भी याद रखें: (1) पृष्ठीय क्षेत्रफल की दर: $S = 6a^2 \\Rightarrow \\frac{dS}{dt} = 12a\\frac{da}{dt} = 360$ cm²/s (यहाँ); (2) गोले के लिए $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$; (3) विधि: संबंध लिखें, शृंखला नियम से $t$ के सापेक्ष अवकलन करें, फिर मान रखें; (4) संख्याएँ अवकलन के बाद ही रखें — पहले कभी नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-09",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Machines A and B produce 60% and 40% of a factory's items, with 2% and 3% of their output defective, respectively. An item picked at random is found to be defective. The probability that it was made by machine B is:",
+        "hi": "मशीनें A और B किसी कारखाने की क्रमशः 60% और 40% वस्तुएँ बनाती हैं, जिनमें क्रमशः 2% और 3% दोषपूर्ण होती हैं। यादृच्छया चुनी गई एक वस्तु दोषपूर्ण पाई जाती है। इसके मशीन B द्वारा बनाए जाने की प्रायिकता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2/5", "hi": "2/5"}},
+        {"id": "B", "text": {"en": "1/2", "hi": "1/2"}},
+        {"id": "C", "text": {"en": "3/5", "hi": "3/5"}},
+        {"id": "D", "text": {"en": "1/3", "hi": "1/3"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Bayes' theorem: $P(B|D) = \\frac{P(B)P(D|B)}{P(A)P(D|A) + P(B)P(D|B)} = \\frac{0.4 \\times 0.03}{0.6 \\times 0.02 + 0.4 \\times 0.03} = \\frac{0.012}{0.024} = \\frac{1}{2}$. Insight: B makes fewer items but a higher share of defectives, and the two effects balance exactly. Also remember: (1) the denominator is the total probability of a defect (theorem of total probability), here 2.4%; (2) prior $P(B) = 0.4$ is updated to posterior $\\frac{1}{2}$; (3) Bayes reverses conditioning: from $P(D|B)$ to $P(B|D)$; (4) a tree diagram makes such problems quick and error-free.",
+        "hi": "बेज़ प्रमेय: $P(B|D) = \\frac{P(B)P(D|B)}{P(A)P(D|A) + P(B)P(D|B)} = \\frac{0.4 \\times 0.03}{0.6 \\times 0.02 + 0.4 \\times 0.03} = \\frac{0.012}{0.024} = \\frac{1}{2}$। अंतर्दृष्टि: B कम वस्तुएँ बनाती है परंतु उसमें दोषपूर्ण का अंश अधिक है, और दोनों प्रभाव ठीक संतुलित हो जाते हैं। यह भी याद रखें: (1) हर दोष की कुल प्रायिकता है (संपूर्ण प्रायिकता प्रमेय), यहाँ 2.4%; (2) पूर्व प्रायिकता $P(B) = 0.4$ अद्यतन होकर पश्च प्रायिकता $\\frac{1}{2}$ बन जाती है; (3) बेज़ प्रतिबंध को उलटता है: $P(D|B)$ से $P(B|D)$; (4) वृक्ष आरेख ऐसे प्रश्नों को तेज़ और त्रुटिहीन बनाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-05-10",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "In how many ways can 5 distinct balls be placed in 3 distinct boxes so that no box is empty?",
+        "hi": "5 भिन्न गेंदों को 3 भिन्न डिब्बों में कितने प्रकार से रखा जा सकता है कि कोई भी डिब्बा खाली न रहे?"
+      },
+      "options": [],
+      "correctAnswer": 150,
+      "solution": {
+        "en": "Total ways $= 3^5 = 243$. Inclusion–exclusion removes cases with an empty box: subtract those missing a chosen box, ${}^3C_1 \\cdot 2^5 = 96$; add back those missing two boxes, ${}^3C_2 \\cdot 1^5 = 3$. Answer $= 243 - 96 + 3 = 150$. Check by grouping: splits (3,1,1) give 60 and (2,2,1) give 90 ✓. Also remember: (1) this counts onto functions from a 5-set to a 3-set; (2) if the boxes were identical, divide by $3! \\to 25$; (3) identical balls into distinct non-empty boxes: ${}^{n-1}C_{r-1} = {}^4C_2 = 6$; (4) inclusion–exclusion also gives the derangement formula.",
+        "hi": "कुल तरीके $= 3^5 = 243$। समावेशन–अपवर्जन खाली डिब्बे वाली स्थितियाँ हटाता है: किसी चुने डिब्बे के खाली रहने वाली स्थितियाँ घटाएँ, ${}^3C_1 \\cdot 2^5 = 96$; दो डिब्बे खाली वाली वापस जोड़ें, ${}^3C_2 \\cdot 1^5 = 3$। उत्तर $= 243 - 96 + 3 = 150$। समूहन से जाँच: विभाजन (3,1,1) से 60 और (2,2,1) से 90 ✓। यह भी याद रखें: (1) यह 5-समुच्चय से 3-समुच्चय में आच्छादक फलनों की गिनती है; (2) यदि डिब्बे समान हों, तो $3!$ से भाग दें $\\to 25$; (3) समान गेंदें भिन्न अरिक्त डिब्बों में: ${}^{n-1}C_{r-1} = {}^4C_2 = 6$; (4) समावेशन–अपवर्जन से विक्षेप सूत्र भी मिलता है।"
+      }
+    }
+  ]
+}

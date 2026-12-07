@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "id": "dd-2026-12-07-01",
+      "subject": "physics",
+      "chapter": "Units and Measurements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is a limitation of dimensional analysis?",
+        "hi": "निम्नलिखित में से कौन विमीय विश्लेषण की एक सीमा है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "It cannot check whether an equation is dimensionally consistent", "hi": "यह जाँच नहीं सकता कि समीकरण विमीय रूप से संगत है या नहीं"}},
+        {"id": "B", "text": {"en": "It cannot convert units between systems", "hi": "यह मात्रकों को एक पद्धति से दूसरी में नहीं बदल सकता"}},
+        {"id": "C", "text": {"en": "It cannot find the values of dimensionless constants", "hi": "यह विमाहीन नियतांकों के मान ज्ञात नहीं कर सकता"}},
+        {"id": "D", "text": {"en": "It cannot relate physical quantities", "hi": "यह भौतिक राशियों में संबंध नहीं बता सकता"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Dimensional analysis gives $T \\propto \\sqrt{\\frac{l}{g}}$ for a pendulum but cannot supply the $2\\pi$. Also remember: (1) it can check consistency, convert units and derive relations — those are its uses; (2) it cannot derive equations containing trigonometric, exponential or log functions; (3) it fails when a quantity depends on more than three basic quantities (M, L, T); (4) a dimensionally correct equation may still be wrong (e.g. $s = ut + at^2$ passes the check).",
+        "hi": "विमीय विश्लेषण लोलक के लिए $T \\propto \\sqrt{\\frac{l}{g}}$ देता है परंतु $2\\pi$ नहीं दे सकता। यह भी याद रखें: (1) यह संगतता जाँच, मात्रक रूपांतरण और संबंध व्युत्पन्न कर सकता है — ये इसके उपयोग हैं; (2) यह त्रिकोणमितीय, चरघातांकी या लघुगणकीय फलनों वाले समीकरण व्युत्पन्न नहीं कर सकता; (3) यह तब विफल होता है जब राशि तीन से अधिक मूल राशियों (M, L, T) पर निर्भर करे; (4) विमीय रूप से सही समीकरण भी गलत हो सकता है (जैसे $s = ut + at^2$ जाँच में पास हो जाता है)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-02",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A particle moves in a potential $U(x)$. At a point of stable equilibrium:",
+        "hi": "एक कण विभव $U(x)$ में गति करता है। स्थायी साम्य के बिंदु पर:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "dU/dx = 0 and d²U/dx² > 0 (U is minimum)", "hi": "dU/dx = 0 और d²U/dx² > 0 (U न्यूनतम)"}},
+        {"id": "B", "text": {"en": "dU/dx = 0 and d²U/dx² < 0 (U is maximum)", "hi": "dU/dx = 0 और d²U/dx² < 0 (U अधिकतम)"}},
+        {"id": "C", "text": {"en": "dU/dx > 0", "hi": "dU/dx > 0"}},
+        {"id": "D", "text": {"en": "U = 0", "hi": "U = 0"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Force $F = -\\frac{dU}{dx}$, so equilibrium (zero force) needs $\\frac{dU}{dx} = 0$. If $U$ is a minimum, a small push creates a force back towards the point — stable, like a ball in a valley. Also remember: (1) $U$ maximum means unstable (ball on a hilltop); (2) $U$ constant over a region means neutral equilibrium; (3) near a stable minimum, motion is approximately SHM with $k = \\frac{d^2U}{dx^2}$; (4) the same idea applies to atoms in a molecule — bond length sits at the minimum of the potential energy curve.",
+        "hi": "बल $F = -\\frac{dU}{dx}$, अतः साम्य (शून्य बल) के लिए $\\frac{dU}{dx} = 0$। यदि $U$ न्यूनतम हो, तो थोड़ा धक्का उस बिंदु की ओर वापसी बल उत्पन्न करता है — स्थायी, जैसे घाटी में गेंद। यह भी याद रखें: (1) $U$ अधिकतम का अर्थ अस्थायी (पहाड़ी की चोटी पर गेंद); (2) किसी क्षेत्र में $U$ नियत का अर्थ उदासीन साम्य; (3) स्थायी न्यूनतम के निकट गति लगभग सरल आवर्त होती है, $k = \\frac{d^2U}{dx^2}$; (4) यही विचार अणु के परमाणुओं पर लागू होता है — आबंध लंबाई स्थितिज ऊर्जा वक्र के न्यूनतम पर होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-03",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "In a metre bridge, an unknown resistance $R$ is in the left gap and a 6 Ω resistance is in the right gap. The balance point is found at 40 cm from the left end. Find $R$ (in Ω).",
+        "hi": "एक मीटर सेतु में बाएँ अंतराल में अज्ञात प्रतिरोध $R$ और दाएँ अंतराल में 6 Ω प्रतिरोध है। संतुलन बिंदु बाएँ सिरे से 40 cm पर मिलता है। $R$ (Ω में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "A metre bridge is a Wheatstone bridge with the wire forming two arms in the ratio of lengths: $\\frac{R}{S} = \\frac{l}{100 - l} \\Rightarrow R = 6 \\times \\frac{40}{60} = 4\\,\\Omega$. Also remember: (1) at balance no current flows through the galvanometer, so its resistance doesn't matter; (2) best accuracy when the balance point is near the middle (end errors matter less); (3) interchanging $R$ and $S$ and averaging cancels end corrections; (4) the wire must be of uniform cross-section (manganin or constantan, low temperature coefficient).",
+        "hi": "मीटर सेतु एक व्हीटस्टोन सेतु है जिसमें तार दो भुजाएँ लंबाइयों के अनुपात में बनाता है: $\\frac{R}{S} = \\frac{l}{100 - l} \\Rightarrow R = 6 \\times \\frac{40}{60} = 4\\,\\Omega$। यह भी याद रखें: (1) संतुलन पर धारामापी से धारा नहीं बहती, अतः उसका प्रतिरोध मायने नहीं रखता; (2) संतुलन बिंदु मध्य के निकट होने पर सर्वोत्तम परिशुद्धता (सिरा त्रुटियाँ कम प्रभावी); (3) $R$ और $S$ बदलकर औसत लेने से सिरा संशोधन कट जाते हैं; (4) तार एकसमान अनुप्रस्थ काट का होना चाहिए (मैंगनिन या कॉन्स्टैंटन, कम ताप गुणांक)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-04",
+      "subject": "chemistry",
+      "chapter": "Amines",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Primary amines have lower boiling points than alcohols of comparable molar mass because:",
+        "hi": "प्राथमिक ऐमीनों के क्वथनांक तुल्य मोलर द्रव्यमान वाले ऐल्कोहॉलों से कम होते हैं क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Amines cannot form hydrogen bonds at all", "hi": "ऐमीन हाइड्रोजन आबंध बना ही नहीं सकतीं"}},
+        {"id": "B", "text": {"en": "Amines have higher molar masses", "hi": "ऐमीनों के मोलर द्रव्यमान अधिक होते हैं"}},
+        {"id": "C", "text": {"en": "N–H···N hydrogen bonds are weaker than O–H···O hydrogen bonds", "hi": "N–H···N हाइड्रोजन आबंध, O–H···O हाइड्रोजन आबंधों से दुर्बल हैं"}},
+        {"id": "D", "text": {"en": "Amines are ionic compounds", "hi": "ऐमीन आयनिक यौगिक हैं"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "N is less electronegative than O, so the N–H bond is less polar and its hydrogen bonds are weaker. Example: ethylamine (M = 45) boils at 290 K, while ethanol (M = 46) boils at 351 K. Also remember: (1) bp order for isomeric amines: 1° > 2° > 3° — 3° amines have no N–H, so no H-bonding among themselves; (2) lower amines are water-soluble because they H-bond with water; (3) solubility decreases as the hydrocarbon part grows; (4) lower aliphatic amines smell fishy.",
+        "hi": "N, O से कम विद्युत ऋणात्मक है, अतः N–H आबंध कम ध्रुवीय है और उसके हाइड्रोजन आबंध दुर्बल हैं। उदाहरण: एथिलऐमीन (M = 45) 290 K पर उबलती है, जबकि एथेनॉल (M = 46) 351 K पर। यह भी याद रखें: (1) समावयवी ऐमीनों का क्वथनांक क्रम: 1° > 2° > 3° — 3° ऐमीनों में N–H नहीं, अतः आपस में H-आबंधन नहीं; (2) निम्न ऐमीन जल में विलेय हैं क्योंकि वे जल के साथ H-आबंध बनाती हैं; (3) हाइड्रोकार्बन भाग बढ़ने पर विलेयता घटती है; (4) निम्न ऐलिफ़ैटिक ऐमीनों की गंध मछली जैसी होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-05",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Benzaldehyde gives a positive test with:",
+        "hi": "बेन्ज़ैल्डिहाइड धनात्मक परीक्षण देता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Fehling's solution but not Tollens' reagent", "hi": "फ़ेलिंग विलयन के साथ परंतु टॉलेन अभिकर्मक के साथ नहीं"}},
+        {"id": "B", "text": {"en": "Tollens' reagent but not Fehling's solution", "hi": "टॉलेन अभिकर्मक के साथ परंतु फ़ेलिंग विलयन के साथ नहीं"}},
+        {"id": "C", "text": {"en": "Both Tollens' reagent and Fehling's solution", "hi": "टॉलेन अभिकर्मक और फ़ेलिंग विलयन दोनों के साथ"}},
+        {"id": "D", "text": {"en": "Neither reagent", "hi": "किसी भी अभिकर्मक के साथ नहीं"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Tollens' reagent (a stronger oxidant) oxidises all aldehydes, aliphatic and aromatic, giving a silver mirror. Fehling's solution (Cu²⁺ complex, a weaker oxidant) oxidises aliphatic aldehydes to give a red precipitate of Cu₂O, but not aromatic aldehydes like benzaldehyde. This difference distinguishes ethanal from benzaldehyde. Also remember: (1) ketones give neither test; (2) benzaldehyde has no α-H, so it gives the Cannizzaro reaction; (3) it is slowly oxidised by air to benzoic acid; (4) Benedict's solution behaves like Fehling's.",
+        "hi": "टॉलेन अभिकर्मक (प्रबल ऑक्सीकारक) सभी ऐल्डिहाइडों, ऐलिफ़ैटिक और ऐरोमैटिक, को ऑक्सीकृत करके रजत दर्पण देता है। फ़ेलिंग विलयन (Cu²⁺ संकुल, दुर्बल ऑक्सीकारक) ऐलिफ़ैटिक ऐल्डिहाइडों को ऑक्सीकृत करके Cu₂O का लाल अवक्षेप देता है, परंतु बेन्ज़ैल्डिहाइड जैसे ऐरोमैटिक ऐल्डिहाइडों को नहीं। यही अंतर एथेनैल और बेन्ज़ैल्डिहाइड में भेद करता है। यह भी याद रखें: (1) कीटोन कोई भी परीक्षण नहीं देते; (2) बेन्ज़ैल्डिहाइड में α-H नहीं है, अतः यह कैनिज़ारो अभिक्रिया देता है; (3) यह वायु से धीरे-धीरे बेन्ज़ोइक अम्ल में ऑक्सीकृत होता है; (4) बेनेडिक्ट विलयन फ़ेलिंग की तरह व्यवहार करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Liquids A and B form an ideal solution. At a certain temperature, the vapour pressures of pure A and pure B are 100 mm Hg and 60 mm Hg. Find the total vapour pressure (in mm Hg) of a solution in which the mole fraction of A is 0.4.",
+        "hi": "द्रव A और B एक आदर्श विलयन बनाते हैं। एक निश्चित ताप पर शुद्ध A और शुद्ध B के वाष्प दाब 100 mm Hg और 60 mm Hg हैं। उस विलयन का कुल वाष्प दाब (mm Hg में) ज्ञात कीजिए जिसमें A का मोल अंश 0.4 है।"
+      },
+      "options": [],
+      "correctAnswer": 76,
+      "solution": {
+        "en": "Raoult's law: $p_A = x_Ap_A^\\circ = 0.4 \\times 100 = 40$; $p_B = x_Bp_B^\\circ = 0.6 \\times 60 = 36$. Dalton's law: $P = 40 + 36 = 76$ mm Hg. Also remember: (1) the vapour is richer in the more volatile component: $y_A = \\frac{40}{76} \\approx 0.53 > 0.4$ — the basis of fractional distillation; (2) for an ideal solution $\\Delta H_{\\text{mix}} = 0$ and $\\Delta V_{\\text{mix}} = 0$; (3) total pressure varies linearly with $x_A$: $P = p_B^\\circ + (p_A^\\circ - p_B^\\circ)x_A$; (4) benzene + toluene and n-hexane + n-heptane are nearly ideal.",
+        "hi": "राउल्ट नियम: $p_A = x_Ap_A^\\circ = 0.4 \\times 100 = 40$; $p_B = x_Bp_B^\\circ = 0.6 \\times 60 = 36$। डाल्टन नियम: $P = 40 + 36 = 76$ mm Hg। यह भी याद रखें: (1) वाष्प में अधिक वाष्पशील घटक की मात्रा अधिक होती है: $y_A = \\frac{40}{76} \\approx 0.53 > 0.4$ — प्रभाजी आसवन का आधार; (2) आदर्श विलयन के लिए $\\Delta H_{\\text{mix}} = 0$ और $\\Delta V_{\\text{mix}} = 0$; (3) कुल दाब $x_A$ के साथ रैखिक रूप से बदलता है: $P = p_B^\\circ + (p_A^\\circ - p_B^\\circ)x_A$; (4) बेन्ज़ीन + टॉलूईन और n-हेक्सेन + n-हेप्टेन लगभग आदर्श हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-07",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In a skew-symmetric matrix, all the diagonal elements are:",
+        "hi": "किसी विषम-सममित आव्यूह में सभी विकर्ण अवयव होते हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "One", "hi": "एक"}},
+        {"id": "B", "text": {"en": "Equal but non-zero", "hi": "बराबर परंतु अशून्य"}},
+        {"id": "C", "text": {"en": "Any real numbers", "hi": "कोई भी वास्तविक संख्याएँ"}},
+        {"id": "D", "text": {"en": "Zero", "hi": "शून्य"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Skew-symmetric means $a_{ij} = -a_{ji}$. On the diagonal $i = j$, so $a_{ii} = -a_{ii} \\Rightarrow 2a_{ii} = 0 \\Rightarrow a_{ii} = 0$. Also remember: (1) the determinant of an odd-order skew-symmetric matrix is 0; (2) every square matrix = symmetric part $\\frac{1}{2}(A + A^T)$ + skew-symmetric part $\\frac{1}{2}(A - A^T)$; (3) the only matrix that is both symmetric and skew-symmetric is the zero matrix; (4) if $A$ is skew-symmetric, $A^2$ is symmetric.",
+        "hi": "विषम-सममित का अर्थ $a_{ij} = -a_{ji}$। विकर्ण पर $i = j$, अतः $a_{ii} = -a_{ii} \\Rightarrow 2a_{ii} = 0 \\Rightarrow a_{ii} = 0$। यह भी याद रखें: (1) विषम कोटि के विषम-सममित आव्यूह का सारणिक 0 है; (2) प्रत्येक वर्ग आव्यूह = सममित भाग $\\frac{1}{2}(A + A^T)$ + विषम-सममित भाग $\\frac{1}{2}(A - A^T)$; (3) सममित और विषम-सममित दोनों होने वाला एकमात्र आव्यूह शून्य आव्यूह है; (4) यदि $A$ विषम-सममित है, तो $A^2$ सममित है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-08",
+      "subject": "maths",
+      "chapter": "Inverse Trigonometric Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$2\\tan^{-1}\\left(\\frac{1}{2}\\right)$ is equal to:",
+        "hi": "$2\\tan^{-1}\\left(\\frac{1}{2}\\right)$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "tan⁻¹(1)", "hi": "tan⁻¹(1)"}},
+        {"id": "B", "text": {"en": "tan⁻¹(2/3)", "hi": "tan⁻¹(2/3)"}},
+        {"id": "C", "text": {"en": "tan⁻¹(1/4)", "hi": "tan⁻¹(1/4)"}},
+        {"id": "D", "text": {"en": "tan⁻¹(4/3)", "hi": "tan⁻¹(4/3)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "For $|x| < 1$: $2\\tan^{-1}x = \\tan^{-1}\\frac{2x}{1 - x^2} = \\tan^{-1}\\frac{1}{1 - 1/4} = \\tan^{-1}\\frac{4}{3}$. Also remember: (1) $2\\tan^{-1}x = \\sin^{-1}\\frac{2x}{1 + x^2} = \\cos^{-1}\\frac{1 - x^2}{1 + x^2}$ (in suitable ranges) — here $\\sin^{-1}\\frac{4}{5}$; (2) these mirror $\\tan 2\\theta$, $\\sin 2\\theta$, $\\cos 2\\theta$ in terms of $\\tan\\theta$; (3) for $|x| > 1$, a $\\pm\\pi$ correction is needed; (4) trap: $2\\tan^{-1}\\frac{1}{2} \\ne \\tan^{-1}1$ — you cannot just double the argument.",
+        "hi": "$|x| < 1$ के लिए: $2\\tan^{-1}x = \\tan^{-1}\\frac{2x}{1 - x^2} = \\tan^{-1}\\frac{1}{1 - 1/4} = \\tan^{-1}\\frac{4}{3}$। यह भी याद रखें: (1) $2\\tan^{-1}x = \\sin^{-1}\\frac{2x}{1 + x^2} = \\cos^{-1}\\frac{1 - x^2}{1 + x^2}$ (उपयुक्त परिसरों में) — यहाँ $\\sin^{-1}\\frac{4}{5}$; (2) ये $\\tan\\theta$ के पदों में $\\tan 2\\theta$, $\\sin 2\\theta$, $\\cos 2\\theta$ के समान हैं; (3) $|x| > 1$ के लिए $\\pm\\pi$ संशोधन चाहिए; (4) ध्यान दें: $2\\tan^{-1}\\frac{1}{2} \\ne \\tan^{-1}1$ — कोणांक को सीधे दोगुना नहीं किया जा सकता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-09",
+      "subject": "maths",
+      "chapter": "Statistics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If the standard deviation of a variable $x$ is 3, the standard deviation of $y = -2x + 5$ is:",
+        "hi": "यदि चर $x$ का मानक विचलन 3 है, तो $y = -2x + 5$ का मानक विचलन है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "−6", "hi": "−6"}},
+        {"id": "B", "text": {"en": "6", "hi": "6"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "11", "hi": "11"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For $y = ax + b$: $\\sigma_y = |a|\\sigma_x$ and $\\text{Var}(y) = a^2\\text{Var}(x)$. Here $\\sigma_y = |-2| \\times 3 = 6$; adding 5 has no effect on spread. Trap: SD is never negative, so −6 is impossible. Also remember: (1) the mean does follow the full transformation: $\\bar{y} = -2\\bar{x} + 5$; (2) variance here is 36; (3) coefficient of variation $= \\frac{\\sigma}{\\bar{x}} \\times 100$ compares the consistency of data sets; (4) SD is unchanged when the same constant is added to every value.",
+        "hi": "$y = ax + b$ के लिए: $\\sigma_y = |a|\\sigma_x$ और $\\text{Var}(y) = a^2\\text{Var}(x)$। यहाँ $\\sigma_y = |-2| \\times 3 = 6$; 5 जोड़ने का प्रकीर्णन पर कोई प्रभाव नहीं। ध्यान दें: मानक विचलन कभी ऋणात्मक नहीं होता, अतः −6 असंभव है। यह भी याद रखें: (1) माध्य पूरे रूपांतरण का पालन करता है: $\\bar{y} = -2\\bar{x} + 5$; (2) यहाँ प्रसरण 36 है; (3) विचरण गुणांक $= \\frac{\\sigma}{\\bar{x}} \\times 100$ आँकड़ा समुच्चयों की स्थिरता की तुलना करता है; (4) प्रत्येक मान में समान अचर जोड़ने पर मानक विचलन नहीं बदलता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-07-10",
+      "subject": "maths",
+      "chapter": "Applications of Derivatives",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The point $(x, y)$ on the parabola $y^2 = 4x$ that is nearest to the point $(2, 1)$ has coordinates $(a, b)$. Find $a + b$.",
+        "hi": "परवलय $y^2 = 4x$ पर बिंदु $(2, 1)$ के सबसे निकट स्थित बिंदु के निर्देशांक $(a, b)$ हैं। $a + b$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 3,
+      "solution": {
+        "en": "Write points on the parabola as $\\left(\\frac{y^2}{4}, y\\right)$ and minimise the squared distance $D(y) = \\left(\\frac{y^2}{4} - 2\\right)^2 + (y - 1)^2$. $D'(y) = \\frac{y^3}{4} - 2y + 2y - 2 = \\frac{y^3}{4} - 2 = 0 \\Rightarrow y = 2$, and $D''(2) = 3 > 0$ (minimum). Then $x = 1$: the point is $(1, 2)$, so $a + b = 3$. Also remember: (1) minimise $D^2$ instead of $D$ to avoid square roots; (2) at the nearest point, the line to $(2, 1)$ is normal to the curve — check: the normal at $(1, 2)$ has slope $-1$, and so does the line to $(2, 1)$ ✓; (3) parametric form $(t^2, 2t)$ works equally well; (4) the minimum distance here is $\\sqrt{2}$.",
+        "hi": "परवलय पर बिंदु $\\left(\\frac{y^2}{4}, y\\right)$ लें और दूरी का वर्ग $D(y) = \\left(\\frac{y^2}{4} - 2\\right)^2 + (y - 1)^2$ न्यूनतम करें। $D'(y) = \\frac{y^3}{4} - 2y + 2y - 2 = \\frac{y^3}{4} - 2 = 0 \\Rightarrow y = 2$, और $D''(2) = 3 > 0$ (न्यूनतम)। तब $x = 1$: बिंदु $(1, 2)$ है, अतः $a + b = 3$। यह भी याद रखें: (1) वर्गमूल से बचने के लिए $D$ के स्थान पर $D^2$ न्यूनतम करें; (2) निकटतम बिंदु पर $(2, 1)$ तक की रेखा वक्र के अभिलंब होती है — जाँच: $(1, 2)$ पर अभिलंब का ढाल $-1$ है, और $(2, 1)$ तक की रेखा का भी ✓; (3) प्राचलिक रूप $(t^2, 2t)$ भी उतना ही काम करता है; (4) यहाँ न्यूनतम दूरी $\\sqrt{2}$ है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-04",
+  "questions": [
+    {
+      "id": "dd-2026-12-04-01",
+      "subject": "physics",
+      "chapter": "Kinetic Theory",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "According to the kinetic theory of gases, when the volume of a gas is halved at constant temperature, its pressure doubles because:",
+        "hi": "गैसों के गतिज सिद्धांत के अनुसार, नियत ताप पर गैस का आयतन आधा करने पर उसका दाब दोगुना हो जाता है क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Molecules move twice as fast", "hi": "अणु दोगुनी तेज़ी से चलते हैं"}},
+        {"id": "B", "text": {"en": "Molecules hit the walls twice as often per unit area, with the same average speed", "hi": "अणु समान औसत चाल से प्रति इकाई क्षेत्रफल दोगुनी बार दीवारों से टकराते हैं"}},
+        {"id": "C", "text": {"en": "Each molecule becomes twice as heavy", "hi": "प्रत्येक अणु दोगुना भारी हो जाता है"}},
+        {"id": "D", "text": {"en": "Molecules start attracting each other", "hi": "अणु एक-दूसरे को आकर्षित करने लगते हैं"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$P = \\frac{1}{3}\\frac{N}{V}m\\overline{v^2}$. At constant $T$, the average KE (and $\\overline{v^2}$) is unchanged; halving $V$ doubles the number density $\\frac{N}{V}$, so twice as many molecules strike each unit area per second — Boyle's law explained microscopically. Also remember: (1) average KE per molecule $= \\frac{3}{2}k_BT$ depends only on $T$; (2) $P = \\frac{2}{3}E$, where $E$ is KE per unit volume; (3) $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$; (4) real gases deviate from this at high pressure and low temperature, where molecular size and attractions matter.",
+        "hi": "$P = \\frac{1}{3}\\frac{N}{V}m\\overline{v^2}$। नियत $T$ पर औसत गतिज ऊर्जा (और $\\overline{v^2}$) अपरिवर्तित रहती है; $V$ आधा करने पर संख्या घनत्व $\\frac{N}{V}$ दोगुना होता है, अतः प्रति सेकंड प्रत्येक इकाई क्षेत्रफल से दोगुने अणु टकराते हैं — बॉयल नियम की सूक्ष्म व्याख्या। यह भी याद रखें: (1) प्रति अणु औसत गतिज ऊर्जा $= \\frac{3}{2}k_BT$ केवल $T$ पर निर्भर करती है; (2) $P = \\frac{2}{3}E$, जहाँ $E$ प्रति इकाई आयतन गतिज ऊर्जा है; (3) $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$; (4) वास्तविक गैसें उच्च दाब और निम्न ताप पर इससे विचलित होती हैं, जहाँ अणु आकार और आकर्षण महत्वपूर्ण होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-02",
+      "subject": "physics",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The mutual inductance between two coils does NOT depend on:",
+        "hi": "दो कुंडलियों के बीच अन्योन्य प्रेरकत्व किस पर निर्भर नहीं करता?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "The number of turns in each coil", "hi": "प्रत्येक कुंडली में फेरों की संख्या"}},
+        {"id": "B", "text": {"en": "The separation and relative orientation of the coils", "hi": "कुंडलियों के बीच की दूरी और सापेक्ष अभिविन्यास"}},
+        {"id": "C", "text": {"en": "The material of the core", "hi": "क्रोड का पदार्थ"}},
+        {"id": "D", "text": {"en": "The current flowing in the coils", "hi": "कुंडलियों में बहने वाली धारा"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "For two long coaxial solenoids, $M = \\mu_0\\mu_r n_1 n_2 A l$ — purely geometry and medium. Current changes the flux ($\\Phi_2 = MI_1$) but not $M$ itself, just as capacitance doesn't depend on charge. Also remember: (1) $M_{12} = M_{21}$ (reciprocity); (2) induced emf $\\varepsilon_2 = -M\\frac{dI_1}{dt}$; (3) coupling is maximum when coils are coaxial and close, nearly zero when perpendicular; (4) $M \\le \\sqrt{L_1L_2}$, with equality for perfect coupling ($M = k\\sqrt{L_1L_2}$, $0 \\le k \\le 1$).",
+        "hi": "दो लंबी समाक्षीय परिनालिकाओं के लिए $M = \\mu_0\\mu_r n_1 n_2 A l$ — केवल ज्यामिति और माध्यम। धारा फ्लक्स ($\\Phi_2 = MI_1$) बदलती है, $M$ नहीं, जैसे धारिता आवेश पर निर्भर नहीं करती। यह भी याद रखें: (1) $M_{12} = M_{21}$ (पारस्परिकता); (2) प्रेरित विद्युत वाहक बल $\\varepsilon_2 = -M\\frac{dI_1}{dt}$; (3) कुंडलियाँ समाक्षीय और पास होने पर युग्मन अधिकतम, लंबवत होने पर लगभग शून्य; (4) $M \\le \\sqrt{L_1L_2}$, पूर्ण युग्मन पर समता ($M = k\\sqrt{L_1L_2}$, $0 \\le k \\le 1$)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-03",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment (final image at infinity).",
+        "hi": "एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm और नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन (अंतिम प्रतिबिंब अनंत पर) में इसकी आवर्धन क्षमता ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 20,
+      "solution": {
+        "en": "In normal adjustment, $m = \\frac{f_o}{f_e} = \\frac{100}{5} = 20$, and the tube length is $f_o + f_e = 105$ cm. Also remember: (1) a large-$f_o$, large-aperture objective gives high magnification and better resolving power and light-gathering; (2) for the final image at the near point $D$: $m = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = 24$ here; (3) a compound microscope instead uses a short-$f_o$ objective, $m \\approx \\frac{L}{f_o}\\cdot\\frac{D}{f_e}$; (4) large telescopes use mirrors (reflecting type) to avoid chromatic aberration and heavy lenses.",
+        "hi": "सामान्य समायोजन में $m = \\frac{f_o}{f_e} = \\frac{100}{5} = 20$, और नली की लंबाई $f_o + f_e = 105$ cm है। यह भी याद रखें: (1) बड़ी $f_o$ और बड़े द्वारक वाला अभिदृश्यक अधिक आवर्धन, बेहतर विभेदन क्षमता और प्रकाश संग्रहण देता है; (2) अंतिम प्रतिबिंब निकट बिंदु $D$ पर होने पर: $m = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = 24$ (यहाँ); (3) संयुक्त सूक्ष्मदर्शी इसके विपरीत छोटी $f_o$ वाला अभिदृश्यक प्रयोग करता है, $m \\approx \\frac{L}{f_o}\\cdot\\frac{D}{f_e}$; (4) बड़े दूरदर्शक वर्ण विपथन और भारी लेंसों से बचने के लिए दर्पणों (परावर्ती प्रकार) का प्रयोग करते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following has the highest lattice enthalpy?",
+        "hi": "निम्नलिखित में से किसकी जालक एन्थैल्पी सबसे अधिक है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "NaCl", "hi": "NaCl"}},
+        {"id": "B", "text": {"en": "MgO", "hi": "MgO"}},
+        {"id": "C", "text": {"en": "KCl", "hi": "KCl"}},
+        {"id": "D", "text": {"en": "NaF", "hi": "NaF"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Lattice enthalpy $\\propto \\frac{q_+q_-}{r_+ + r_-}$. MgO has doubly charged ions (Mg²⁺, O²⁻), so its lattice enthalpy (≈3800 kJ/mol) is about four times that of NaCl (≈788 kJ/mol). Also remember: (1) charge matters more than size; (2) higher lattice enthalpy means higher melting point and hardness (MgO melts near 2850°C — used in furnace linings); (3) among same-charge salts, smaller ions give larger values: NaF > NaCl > KCl; (4) an ionic solid dissolves only if hydration enthalpy can overcome lattice enthalpy — which is why MgO is nearly insoluble in water.",
+        "hi": "जालक एन्थैल्पी $\\propto \\frac{q_+q_-}{r_+ + r_-}$। MgO में द्विआवेशित आयन (Mg²⁺, O²⁻) हैं, अतः इसकी जालक एन्थैल्पी (≈3800 kJ/mol) NaCl (≈788 kJ/mol) की लगभग चार गुनी है। यह भी याद रखें: (1) आवेश, आकार से अधिक महत्वपूर्ण है; (2) अधिक जालक एन्थैल्पी का अर्थ अधिक गलनांक और कठोरता (MgO लगभग 2850°C पर पिघलता है — भट्ठी के अस्तर में प्रयुक्त); (3) समान आवेश वाले लवणों में छोटे आयन बड़े मान देते हैं: NaF > NaCl > KCl; (4) आयनिक ठोस तभी घुलता है जब जलयोजन एन्थैल्पी जालक एन्थैल्पी पर भारी पड़े — इसीलिए MgO जल में लगभग अविलेय है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-05",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is an example of a pseudo first-order reaction?",
+        "hi": "निम्नलिखित में से कौन छद्म प्रथम कोटि अभिक्रिया का उदाहरण है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Acid-catalysed hydrolysis of ethyl acetate in excess water", "hi": "अधिक जल में एथिल ऐसीटेट का अम्ल-उत्प्रेरित जल-अपघटन"}},
+        {"id": "B", "text": {"en": "Decomposition of N₂O₅", "hi": "N₂O₅ का अपघटन"}},
+        {"id": "C", "text": {"en": "Radioactive decay", "hi": "रेडियोधर्मी क्षय"}},
+        {"id": "D", "text": {"en": "Decomposition of NH₃ on a hot platinum surface", "hi": "गर्म प्लैटिनम पृष्ठ पर NH₃ का अपघटन"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH is truly second order (rate $= k'[\\text{ester}][\\text{H}_2\\text{O}]$), but water is in such large excess that its concentration barely changes, so rate $= k[\\text{ester}]$ with $k = k'[\\text{H}_2\\text{O}]$. Also remember: (1) inversion of cane sugar is another classic example; (2) N₂O₅ decomposition and radioactive decay are true first-order; (3) NH₃ on hot Pt is zero order (surface saturated); (4) for any first-order reaction $t_{1/2} = \\frac{0.693}{k}$, independent of concentration.",
+        "hi": "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH वास्तव में द्वितीय कोटि की है (वेग $= k'[\\text{ester}][\\text{H}_2\\text{O}]$), परंतु जल इतनी अधिक मात्रा में है कि उसकी सांद्रता लगभग नहीं बदलती, अतः वेग $= k[\\text{ester}]$, जहाँ $k = k'[\\text{H}_2\\text{O}]$। यह भी याद रखें: (1) इक्षु शर्करा का प्रतिलोमन एक और क्लासिक उदाहरण है; (2) N₂O₅ का अपघटन और रेडियोधर्मी क्षय वास्तविक प्रथम कोटि हैं; (3) गर्म Pt पर NH₃ शून्य कोटि है (पृष्ठ संतृप्त); (4) किसी भी प्रथम कोटि अभिक्रिया के लिए $t_{1/2} = \\frac{0.693}{k}$, सांद्रता से स्वतंत्र।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The limiting molar conductivities ($\\Lambda_m^\\circ$, in S cm² mol⁻¹) of HCl, NaCl and CH₃COONa are 426, 126 and 91 respectively. Using Kohlrausch's law, find $\\Lambda_m^\\circ$ of CH₃COOH (in S cm² mol⁻¹).",
+        "hi": "HCl, NaCl और CH₃COONa की सीमांत मोलर चालकताएँ ($\\Lambda_m^\\circ$, S cm² mol⁻¹ में) क्रमशः 426, 126 और 91 हैं। कोलराउश नियम का प्रयोग करके CH₃COOH का $\\Lambda_m^\\circ$ (S cm² mol⁻¹ में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 391,
+      "solution": {
+        "en": "$\\Lambda^\\circ(\\text{CH}_3\\text{COOH}) = \\lambda^\\circ_{\\text{H}^+} + \\lambda^\\circ_{\\text{CH}_3\\text{COO}^-} = \\Lambda^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda^\\circ(\\text{HCl}) - \\Lambda^\\circ(\\text{NaCl}) = 91 + 426 - 126 = 391$. The Na⁺ and Cl⁻ contributions cancel. Also remember: (1) for weak electrolytes $\\Lambda_m^\\circ$ can't be found by extrapolation, hence this method; (2) degree of dissociation $\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ}$; (3) then $K_a = \\frac{C\\alpha^2}{1 - \\alpha}$; (4) H⁺ and OH⁻ have unusually high ionic conductivities due to the Grotthuss (proton-hopping) mechanism.",
+        "hi": "$\\Lambda^\\circ(\\text{CH}_3\\text{COOH}) = \\lambda^\\circ_{\\text{H}^+} + \\lambda^\\circ_{\\text{CH}_3\\text{COO}^-} = \\Lambda^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda^\\circ(\\text{HCl}) - \\Lambda^\\circ(\\text{NaCl}) = 91 + 426 - 126 = 391$। Na⁺ और Cl⁻ के योगदान कट जाते हैं। यह भी याद रखें: (1) दुर्बल वैद्युतअपघट्यों के लिए $\\Lambda_m^\\circ$ बहिर्वेशन से नहीं निकलता, इसलिए यह विधि; (2) वियोजन मात्रा $\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ}$; (3) फिर $K_a = \\frac{C\\alpha^2}{1 - \\alpha}$; (4) H⁺ और OH⁻ की आयनिक चालकता ग्रोटस (प्रोटॉन-कूद) क्रियाविधि के कारण असामान्य रूप से अधिक होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-07",
+      "subject": "maths",
+      "chapter": "Trigonometric Functions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "$\\cos(A + B)\\cos(A - B)$ is equal to:",
+        "hi": "$\\cos(A + B)\\cos(A - B)$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "cos²A − cos²B", "hi": "cos²A − cos²B"}},
+        {"id": "B", "text": {"en": "sin²A − sin²B", "hi": "sin²A − sin²B"}},
+        {"id": "C", "text": {"en": "cos²A − sin²B", "hi": "cos²A − sin²B"}},
+        {"id": "D", "text": {"en": "cos²A + sin²B", "hi": "cos²A + sin²B"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Expand: $(\\cos A\\cos B - \\sin A\\sin B)(\\cos A\\cos B + \\sin A\\sin B) = \\cos^2A\\cos^2B - \\sin^2A\\sin^2B$. Replace $\\cos^2B = 1 - \\sin^2B$ and $\\sin^2A = 1 - \\cos^2A$: $= \\cos^2A - \\sin^2B$. Also remember: (1) $\\sin(A + B)\\sin(A - B) = \\sin^2A - \\sin^2B$; (2) $2\\cos A\\cos B = \\cos(A + B) + \\cos(A - B)$; (3) $2\\sin A\\sin B = \\cos(A - B) - \\cos(A + B)$; (4) quick check with $B = 0$: both sides give $\\cos^2A$ ✓.",
+        "hi": "प्रसार करें: $(\\cos A\\cos B - \\sin A\\sin B)(\\cos A\\cos B + \\sin A\\sin B) = \\cos^2A\\cos^2B - \\sin^2A\\sin^2B$। $\\cos^2B = 1 - \\sin^2B$ और $\\sin^2A = 1 - \\cos^2A$ रखें: $= \\cos^2A - \\sin^2B$। यह भी याद रखें: (1) $\\sin(A + B)\\sin(A - B) = \\sin^2A - \\sin^2B$; (2) $2\\cos A\\cos B = \\cos(A + B) + \\cos(A - B)$; (3) $2\\sin A\\sin B = \\cos(A - B) - \\cos(A + B)$; (4) $B = 0$ से त्वरित जाँच: दोनों पक्ष $\\cos^2A$ देते हैं ✓।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-08",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The number of tangents that can be drawn from the point $(1, 1)$ to the circle $x^2 + y^2 = 4$ is:",
+        "hi": "बिंदु $(1, 1)$ से वृत्त $x^2 + y^2 = 4$ पर खींची जा सकने वाली स्पर्श रेखाओं की संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "2", "hi": "2"}},
+        {"id": "C", "text": {"en": "0", "hi": "0"}},
+        {"id": "D", "text": {"en": "Infinitely many", "hi": "Infinitely many"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Substitute the point into $S = x^2 + y^2 - 4$: $S_1 = 1 + 1 - 4 = -2 < 0$, so $(1, 1)$ lies inside the circle, and no tangent can be drawn from an interior point. Also remember: (1) $S_1 > 0$ (outside) gives 2 tangents, $S_1 = 0$ (on the circle) gives exactly 1; (2) length of tangent from an outside point $= \\sqrt{S_1}$; (3) tangent at $(x_1, y_1)$ on $x^2 + y^2 = a^2$ is $xx_1 + yy_1 = a^2$; (4) $y = mx + c$ touches $x^2 + y^2 = a^2$ iff $c^2 = a^2(1 + m^2)$.",
+        "hi": "बिंदु को $S = x^2 + y^2 - 4$ में रखें: $S_1 = 1 + 1 - 4 = -2 < 0$, अतः $(1, 1)$ वृत्त के अंदर है, और आंतरिक बिंदु से कोई स्पर्श रेखा नहीं खींची जा सकती। यह भी याद रखें: (1) $S_1 > 0$ (बाहर) से 2 स्पर्श रेखाएँ, $S_1 = 0$ (वृत्त पर) से ठीक 1; (2) बाहरी बिंदु से स्पर्श रेखा की लंबाई $= \\sqrt{S_1}$; (3) $x^2 + y^2 = a^2$ पर $(x_1, y_1)$ पर स्पर्श रेखा $xx_1 + yy_1 = a^2$; (4) $y = mx + c$, $x^2 + y^2 = a^2$ को स्पर्श करती है यदि और केवल यदि $c^2 = a^2(1 + m^2)$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-09",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int\\frac{dx}{x^2 + 4}$ is equal to:",
+        "hi": "$\\int\\frac{dx}{x^2 + 4}$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(1/2) tan⁻¹(x/2) + C", "hi": "(1/2) tan⁻¹(x/2) + C"}},
+        {"id": "B", "text": {"en": "tan⁻¹(x/2) + C", "hi": "tan⁻¹(x/2) + C"}},
+        {"id": "C", "text": {"en": "(1/4) tan⁻¹(x/4) + C", "hi": "(1/4) tan⁻¹(x/4) + C"}},
+        {"id": "D", "text": {"en": "(1/2) ln|x² + 4| + C", "hi": "(1/2) ln|x² + 4| + C"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Standard form $\\int\\frac{dx}{x^2 + a^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a} + C$ with $a = 2$: $\\frac{1}{2}\\tan^{-1}\\frac{x}{2} + C$. Trap: forgetting the $\\frac{1}{a}$ factor. Also remember: (1) $\\int\\frac{dx}{x^2 - a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right| + C$; (2) $\\int\\frac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\frac{x}{a} + C$; (3) $\\int\\frac{dx}{\\sqrt{x^2 + a^2}} = \\ln|x + \\sqrt{x^2 + a^2}| + C$; (4) $\\int\\frac{2x\\,dx}{x^2 + 4} = \\ln(x^2 + 4) + C$ — the numerator decides which form applies.",
+        "hi": "मानक रूप $\\int\\frac{dx}{x^2 + a^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a} + C$, $a = 2$ के साथ: $\\frac{1}{2}\\tan^{-1}\\frac{x}{2} + C$। ध्यान दें: $\\frac{1}{a}$ गुणक भूलना सामान्य गलती है। यह भी याद रखें: (1) $\\int\\frac{dx}{x^2 - a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right| + C$; (2) $\\int\\frac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\frac{x}{a} + C$; (3) $\\int\\frac{dx}{\\sqrt{x^2 + a^2}} = \\ln|x + \\sqrt{x^2 + a^2}| + C$; (4) $\\int\\frac{2x\\,dx}{x^2 + 4} = \\ln(x^2 + 4) + C$ — अंश तय करता है कि कौन-सा रूप लागू होगा।"
+      }
+    },
+    {
+      "id": "dd-2026-12-04-10",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A population grows at a rate proportional to its size, $\\frac{dP}{dt} = kP$. If it doubles in 10 years, in how many years (from the start) will it become 8 times its initial size?",
+        "hi": "एक जनसंख्या अपने आकार के अनुक्रमानुपाती दर से बढ़ती है, $\\frac{dP}{dt} = kP$। यदि यह 10 वर्षों में दोगुनी हो जाती है, तो (आरंभ से) कितने वर्षों में यह प्रारंभिक आकार की 8 गुनी हो जाएगी?"
+      },
+      "options": [],
+      "correctAnswer": 30,
+      "solution": {
+        "en": "Solving, $P = P_0e^{kt}$. Doubling in 10 years: $e^{10k} = 2 \\Rightarrow k = \\frac{\\ln 2}{10}$. For $P = 8P_0$: $e^{kt} = 8 = 2^3 \\Rightarrow t = 3 \\times 10 = 30$ years. Also remember: (1) exponential growth has a constant doubling time $\\frac{\\ln 2}{k}$; (2) decay ($k < 0$) has a constant half-life — same mathematics as first-order kinetics and radioactivity; (3) Newton's law of cooling, $\\frac{dT}{dt} = -k(T - T_0)$, is the same type; (4) $\\frac{dy}{dx} = ky$ is solved by separation of variables.",
+        "hi": "हल करने पर $P = P_0e^{kt}$। 10 वर्षों में दोगुनी: $e^{10k} = 2 \\Rightarrow k = \\frac{\\ln 2}{10}$। $P = 8P_0$ के लिए: $e^{kt} = 8 = 2^3 \\Rightarrow t = 3 \\times 10 = 30$ वर्ष। यह भी याद रखें: (1) चरघातांकी वृद्धि का दोगुना होने का समय $\\frac{\\ln 2}{k}$ नियत होता है; (2) क्षय ($k < 0$) की अर्धायु नियत होती है — प्रथम कोटि गतिकी और रेडियोधर्मिता का वही गणित; (3) न्यूटन का शीतलन नियम, $\\frac{dT}{dt} = -k(T - T_0)$, इसी प्रकार का है; (4) $\\frac{dy}{dx} = ky$ चर पृथक्करण से हल होता है।"
+      }
+    }
+  ]
+}
