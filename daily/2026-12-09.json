@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-09",
+  "questions": [
+    {
+      "id": "dd-2026-12-09-01",
+      "subject": "physics",
+      "chapter": "Laws of Motion",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A person stands on a weighing scale in a lift that is moving upward with a constant velocity. Compared with the person's true weight, the scale reads:",
+        "hi": "एक व्यक्ति ऊपर की ओर नियत वेग से चलती लिफ़्ट में तोलन मशीन पर खड़ा है। व्यक्ति के वास्तविक भार की तुलना में मशीन पढ़ती है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "More", "hi": "अधिक"}},
+        {"id": "B", "text": {"en": "Less", "hi": "कम"}},
+        {"id": "C", "text": {"en": "Zero", "hi": "शून्य"}},
+        {"id": "D", "text": {"en": "The same value", "hi": "समान मान"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Constant velocity means zero acceleration, so by Newton's first law the net force is zero: $N - mg = 0 \\Rightarrow N = mg$. The scale reads the true weight, whether moving up, down, or at rest. Revision points: (1) only acceleration changes the reading — accelerating up: $m(g + a)$; down: $m(g - a)$; (2) free fall: reading 0 (weightlessness, as in an orbiting satellite); (3) the scale measures the normal force, not gravity directly; (4) the direction of velocity never matters, only the direction of acceleration — a lift slowing down while going up has downward acceleration, so the reading is less.",
+        "hi": "नियत वेग का अर्थ शून्य त्वरण, अतः न्यूटन के प्रथम नियम से नेट बल शून्य: $N - mg = 0 \\Rightarrow N = mg$। मशीन वास्तविक भार पढ़ती है, चाहे ऊपर जाए, नीचे जाए या विराम में हो। पुनरावृत्ति बिंदु: (1) केवल त्वरण पाठ्यांक बदलता है — ऊपर त्वरित: $m(g + a)$; नीचे: $m(g - a)$; (2) मुक्त पतन: पाठ्यांक 0 (भारहीनता, जैसे कक्षा में उपग्रह); (3) मशीन अभिलंब बल मापती है, सीधे गुरुत्व नहीं; (4) वेग की दिशा कभी मायने नहीं रखती, केवल त्वरण की दिशा — ऊपर जाते हुए धीमी होती लिफ़्ट का त्वरण नीचे की ओर है, अतः पाठ्यांक कम होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-02",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A potentiometer is preferred over a voltmeter for measuring the emf of a cell because:",
+        "hi": "किसी सेल का विद्युत वाहक बल मापने के लिए वोल्टमीटर की अपेक्षा विभवमापी को वरीयता दी जाती है क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "It has a very low resistance", "hi": "इसका प्रतिरोध बहुत कम होता है"}},
+        {"id": "B", "text": {"en": "At balance it draws no current from the cell", "hi": "संतुलन पर यह सेल से कोई धारा नहीं लेता"}},
+        {"id": "C", "text": {"en": "It can measure only very small voltages", "hi": "यह केवल बहुत छोटी वोल्टताएँ माप सकता है"}},
+        {"id": "D", "text": {"en": "It works without any driver cell", "hi": "यह बिना किसी चालक सेल के कार्य करता है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "A voltmeter draws some current, so it reads the terminal voltage $V = E - Ir$, which is less than the emf. At the balance point of a potentiometer, no current flows through the cell, so $V = E$ exactly — a null method. Revision points: (1) principle: for a uniform wire carrying steady current, $V \\propto l$; (2) comparing emfs: $\\frac{E_1}{E_2} = \\frac{l_1}{l_2}$; (3) internal resistance: $r = R\\left(\\frac{l_1}{l_2} - 1\\right)$; (4) the driver cell's emf must exceed the emf being measured, otherwise no balance point is found. (Note: potentiometer-based experiments are part of NCERT practical work.)",
+        "hi": "वोल्टमीटर कुछ धारा लेता है, अतः यह टर्मिनल वोल्टता $V = E - Ir$ पढ़ता है, जो विद्युत वाहक बल से कम है। विभवमापी के संतुलन बिंदु पर सेल से कोई धारा नहीं बहती, अतः ठीक $V = E$ — एक शून्य विक्षेप विधि। पुनरावृत्ति बिंदु: (1) सिद्धांत: स्थिर धारा वाले एकसमान तार के लिए $V \\propto l$; (2) विद्युत वाहक बलों की तुलना: $\\frac{E_1}{E_2} = \\frac{l_1}{l_2}$; (3) आंतरिक प्रतिरोध: $r = R\\left(\\frac{l_1}{l_2} - 1\\right)$; (4) चालक सेल का विद्युत वाहक बल मापे जाने वाले से अधिक होना चाहिए, अन्यथा संतुलन बिंदु नहीं मिलता। (नोट: विभवमापी प्रयोग NCERT प्रायोगिक कार्य का भाग हैं।)"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-03",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A solid cylinder rolls without slipping on a horizontal floor at 4 m/s and then rolls up a rough incline without slipping. Find the maximum height (in m) it reaches. (Take $g = 10$ m/s²)",
+        "hi": "एक ठोस बेलन क्षैतिज फ़र्श पर 4 m/s से बिना फिसले लुढ़कता है और फिर एक खुरदरे आनत तल पर बिना फिसले ऊपर चढ़ता है। इसके द्वारा प्राप्त अधिकतम ऊँचाई (m में) ज्ञात कीजिए। ($g = 10$ m/s² लीजिए)"
+      },
+      "options": [],
+      "correctAnswer": 1.2,
+      "solution": {
+        "en": "Total KE of rolling $= \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right)$, with $\\frac{k^2}{R^2} = \\frac{1}{2}$ for a solid cylinder: $K = \\frac{3}{4}mv^2$. In pure rolling, static friction does no work, so all of it becomes PE: $mgh = \\frac{3}{4}mv^2 \\Rightarrow h = \\frac{3v^2}{4g} = \\frac{3 \\times 16}{40} = 1.2$ m. Revision points: (1) a sliding block (no rotation) would reach only $\\frac{v^2}{2g} = 0.8$ m — rotational KE also converts to height; (2) a ring would reach $\\frac{v^2}{g} = 1.6$ m (largest $k^2/R^2$); (3) on a frictionless incline the cylinder keeps spinning and reaches only 0.8 m; (4) rolling condition: $v = \\omega R$, the contact point is momentarily at rest.",
+        "hi": "लोटनिक गति की कुल गतिज ऊर्जा $= \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right)$, ठोस बेलन के लिए $\\frac{k^2}{R^2} = \\frac{1}{2}$: $K = \\frac{3}{4}mv^2$। शुद्ध लोटनिक गति में स्थैतिक घर्षण कार्य नहीं करता, अतः पूरी ऊर्जा स्थितिज बनती है: $mgh = \\frac{3}{4}mv^2 \\Rightarrow h = \\frac{3v^2}{4g} = \\frac{3 \\times 16}{40} = 1.2$ m। पुनरावृत्ति बिंदु: (1) फिसलता गुटका (बिना घूर्णन) केवल $\\frac{v^2}{2g} = 0.8$ m तक पहुँचता — घूर्णी गतिज ऊर्जा भी ऊँचाई में बदलती है; (2) वलय $\\frac{v^2}{g} = 1.6$ m तक पहुँचती (सबसे अधिक $k^2/R^2$); (3) घर्षणहीन आनत तल पर बेलन घूमता रहता है और केवल 0.8 m तक पहुँचता है; (4) लोटनिक प्रतिबंध: $v = \\omega R$, संपर्क बिंदु क्षणिक विराम में होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-04",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following ions has the same number of unpaired electrons as Fe³⁺ (Z of Fe = 26)?",
+        "hi": "निम्नलिखित में से किस आयन में Fe³⁺ (Fe का Z = 26) के समान अयुग्मित इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Mn²⁺", "hi": "Mn²⁺"}},
+        {"id": "B", "text": {"en": "Fe²⁺", "hi": "Fe²⁺"}},
+        {"id": "C", "text": {"en": "Cr³⁺", "hi": "Cr³⁺"}},
+        {"id": "D", "text": {"en": "Ni²⁺", "hi": "Ni²⁺"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Fe³⁺: [Ar] 3d⁵ — 5 unpaired electrons. Mn²⁺ (Z = 25): [Ar] 3d⁵ — also 5; the two ions are isoelectronic. Fe²⁺ is 3d⁶ (4), Cr³⁺ is 3d³ (3), Ni²⁺ is 3d⁸ (2). Revision points: (1) transition metals lose 4s electrons before 3d when forming ions; (2) half-filled d⁵ is extra stable — why Fe³⁺ forms so readily and Mn²⁺ resists oxidation; (3) spin-only moment for d⁵ $= \\sqrt{35} \\approx 5.92$ BM; (4) Hund's rule: electrons occupy degenerate orbitals singly before pairing.",
+        "hi": "Fe³⁺: [Ar] 3d⁵ — 5 अयुग्मित इलेक्ट्रॉन। Mn²⁺ (Z = 25): [Ar] 3d⁵ — यह भी 5; दोनों आयन समइलेक्ट्रॉनी हैं। Fe²⁺ 3d⁶ (4), Cr³⁺ 3d³ (3), Ni²⁺ 3d⁸ (2) है। पुनरावृत्ति बिंदु: (1) संक्रमण धातुएँ आयन बनाते समय 3d से पहले 4s इलेक्ट्रॉन खोती हैं; (2) अर्धपूरित d⁵ अतिरिक्त स्थायी है — इसी से Fe³⁺ आसानी से बनता है और Mn²⁺ ऑक्सीकरण का विरोध करता है; (3) d⁵ के लिए केवल-चक्रण आघूर्ण $= \\sqrt{35} \\approx 5.92$ BM; (4) हुंड का नियम: इलेक्ट्रॉन युग्मन से पहले समऊर्जी कक्षकों में अकेले भरते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-05",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An inert gas (argon) is added to the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at constant volume. The equilibrium:",
+        "hi": "साम्य N₂(g) + 3H₂(g) ⇌ 2NH₃(g) में नियत आयतन पर एक अक्रिय गैस (आर्गन) मिलाई जाती है। साम्य:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Is not affected", "hi": "प्रभावित नहीं होता"}},
+        {"id": "B", "text": {"en": "Shifts forward", "hi": "अग्र दिशा में खिसकता है"}},
+        {"id": "C", "text": {"en": "Shifts backward", "hi": "पश्च दिशा में खिसकता है"}},
+        {"id": "D", "text": {"en": "Shifts forward and K increases", "hi": "अग्र दिशा में खिसकता है और K बढ़ता है"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "At constant volume, adding argon raises the total pressure, but the concentrations (moles/volume) and partial pressures of N₂, H₂ and NH₃ stay the same, so $Q = K$ and nothing shifts. Trap: 'more pressure → fewer moles side' applies only when the reactants' own partial pressures change. Revision points: (1) at constant pressure, adding inert gas increases volume and shifts the equilibrium towards the side with more moles of gas (here backward); (2) only temperature changes $K$; (3) a catalyst changes neither $K$ nor the position, only how fast equilibrium is reached; (4) if $\\Delta n_g = 0$ (e.g. H₂ + I₂ ⇌ 2HI), pressure and volume changes have no effect at all.",
+        "hi": "नियत आयतन पर आर्गन मिलाने से कुल दाब बढ़ता है, परंतु N₂, H₂ और NH₃ की सांद्रताएँ (मोल/आयतन) और आंशिक दाब वही रहते हैं, अतः $Q = K$ और कुछ नहीं खिसकता। ध्यान दें: 'अधिक दाब → कम मोल वाली ओर' केवल तब लागू होता है जब अभिकारकों के अपने आंशिक दाब बदलें। पुनरावृत्ति बिंदु: (1) नियत दाब पर अक्रिय गैस मिलाने से आयतन बढ़ता है और साम्य अधिक गैस मोल वाली ओर (यहाँ पश्च) खिसकता है; (2) केवल ताप $K$ बदलता है; (3) उत्प्रेरक न $K$ बदलता है न स्थिति, केवल साम्य तक पहुँचने की गति; (4) यदि $\\Delta n_g = 0$ (जैसे H₂ + I₂ ⇌ 2HI), तो दाब और आयतन परिवर्तनों का कोई प्रभाव नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Acidified water is electrolysed with a steady current of 1 A. How long (in s) will it take to liberate 112 mL of O₂ at STP at the anode? (F = 96500 C mol⁻¹; molar volume at STP = 22.4 L)",
+        "hi": "अम्लीकृत जल का 1 A की स्थिर धारा से विद्युत-अपघटन किया जाता है। ऐनोड पर STP पर 112 mL O₂ मुक्त होने में कितना समय (s में) लगेगा? (F = 96500 C mol⁻¹; STP पर मोलर आयतन = 22.4 L)"
+      },
+      "options": [],
+      "correctAnswer": 1930,
+      "solution": {
+        "en": "Anode: 2H₂O → O₂ + 4H⁺ + 4e⁻, so each mole of O₂ needs 4 F. $n(\\text{O}_2) = \\frac{0.112}{22.4} = 0.005$ mol → electrons $= 0.02$ mol → $Q = 0.02 \\times 96500 = 1930$ C. $t = \\frac{Q}{I} = 1930$ s (about 32 minutes). Revision points: (1) the same charge releases twice as much H₂ by volume at the cathode (2H⁺ + 2e⁻ → H₂ needs only 2 F per mole) — 224 mL; (2) Faraday's second law: masses deposited by the same charge are in the ratio of equivalent masses; (3) $m = \\frac{MIt}{nF}$; (4) acid is added because pure water is a poor conductor.",
+        "hi": "ऐनोड: 2H₂O → O₂ + 4H⁺ + 4e⁻, अतः प्रत्येक मोल O₂ के लिए 4 F चाहिए। $n(\\text{O}_2) = \\frac{0.112}{22.4} = 0.005$ mol → इलेक्ट्रॉन $= 0.02$ mol → $Q = 0.02 \\times 96500 = 1930$ C। $t = \\frac{Q}{I} = 1930$ s (लगभग 32 मिनट)। पुनरावृत्ति बिंदु: (1) वही आवेश कैथोड पर आयतन में दोगुनी H₂ मुक्त करता है (2H⁺ + 2e⁻ → H₂ के लिए प्रति मोल केवल 2 F) — 224 mL; (2) फैराडे का द्वितीय नियम: समान आवेश द्वारा निक्षेपित द्रव्यमान तुल्यांकी द्रव्यमानों के अनुपात में होते हैं; (3) $m = \\frac{MIt}{nF}$; (4) अम्ल इसलिए मिलाया जाता है क्योंकि शुद्ध जल दुर्बल चालक है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-07",
+      "subject": "maths",
+      "chapter": "Limits and Derivatives",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "$\\lim_{x \\to 0}\\frac{|x|}{x}$:",
+        "hi": "$\\lim_{x \\to 0}\\frac{|x|}{x}$ के बारे में सही कथन है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Is 1", "hi": "1 है"}},
+        {"id": "B", "text": {"en": "Does not exist", "hi": "अस्तित्व में नहीं है"}},
+        {"id": "C", "text": {"en": "Is −1", "hi": "−1 है"}},
+        {"id": "D", "text": {"en": "Is 0", "hi": "0 है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For $x > 0$, $\\frac{|x|}{x} = 1$, so the right-hand limit is 1. For $x < 0$, $\\frac{|x|}{x} = -1$, so the left-hand limit is $-1$. A limit exists only if both one-sided limits are equal, so this limit does not exist. Revision points: (1) always check LHL and RHL for $|x|$, $[x]$ and piecewise functions; (2) this function (the signum function) has a jump at 0; (3) $\\lim_{x \\to 0}\\frac{|x|}{x^2}$ is $+\\infty$ from both sides — also not a finite limit; (4) $\\lim_{x \\to 0}x\\sin\\frac{1}{x} = 0$ (squeeze theorem) even though $\\sin\\frac{1}{x}$ oscillates.",
+        "hi": "$x > 0$ के लिए $\\frac{|x|}{x} = 1$, अतः दक्षिण पक्ष सीमा 1 है। $x < 0$ के लिए $\\frac{|x|}{x} = -1$, अतः वाम पक्ष सीमा $-1$ है। सीमा तभी होती है जब दोनों एकपक्षीय सीमाएँ बराबर हों, अतः यह सीमा अस्तित्व में नहीं है। पुनरावृत्ति बिंदु: (1) $|x|$, $[x]$ और खंडशः फलनों के लिए सदैव LHL और RHL जाँचें; (2) इस फलन (चिह्न फलन) में 0 पर छलाँग है; (3) $\\lim_{x \\to 0}\\frac{|x|}{x^2}$ दोनों ओर से $+\\infty$ है — यह भी परिमित सीमा नहीं; (4) $\\lim_{x \\to 0}x\\sin\\frac{1}{x} = 0$ (सैंडविच प्रमेय), यद्यपि $\\sin\\frac{1}{x}$ दोलन करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-08",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int\\frac{dx}{x\\ln x}$ (for $x > 1$) is equal to:",
+        "hi": "$\\int\\frac{dx}{x\\ln x}$ ($x > 1$ के लिए) बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "ln x + C", "hi": "ln x + C"}},
+        {"id": "B", "text": {"en": "1/ln x + C", "hi": "1/ln x + C"}},
+        {"id": "C", "text": {"en": "ln|ln x| + C", "hi": "ln|ln x| + C"}},
+        {"id": "D", "text": {"en": "(ln x)²/2 + C", "hi": "(ln x)²/2 + C"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Substitute $t = \\ln x$, so $dt = \\frac{dx}{x}$: the integral becomes $\\int\\frac{dt}{t} = \\ln|t| + C = \\ln|\\ln x| + C$. Revision points: (1) look for a function and its derivative together — here $\\ln x$ and $\\frac{1}{x}$; (2) $\\int\\frac{\\ln x}{x}\\,dx = \\frac{(\\ln x)^2}{2} + C$ (same substitution, different result — a common mix-up); (3) $\\int\\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C$ is the general pattern; (4) $\\int\\ln x\\,dx = x\\ln x - x + C$, by parts with $u = \\ln x$.",
+        "hi": "$t = \\ln x$ रखें, अतः $dt = \\frac{dx}{x}$: समाकल $\\int\\frac{dt}{t} = \\ln|t| + C = \\ln|\\ln x| + C$ बन जाता है। पुनरावृत्ति बिंदु: (1) एक फलन और उसका अवकलज साथ में खोजें — यहाँ $\\ln x$ और $\\frac{1}{x}$; (2) $\\int\\frac{\\ln x}{x}\\,dx = \\frac{(\\ln x)^2}{2} + C$ (वही प्रतिस्थापन, भिन्न परिणाम — सामान्य भ्रम); (3) $\\int\\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C$ व्यापक पैटर्न है; (4) $\\int\\ln x\\,dx = x\\ln x - x + C$, $u = \\ln x$ लेकर खंडशः।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-09",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Both roots of $x^2 - 2kx + k^2 - 1 = 0$ lie strictly between −2 and 4. The set of all possible values of $k$ is:",
+        "hi": "$x^2 - 2kx + k^2 - 1 = 0$ के दोनों मूल −2 और 4 के बीच (सीमाएँ छोड़कर) हैं। $k$ के सभी संभव मानों का समुच्चय है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(−2, 4)", "hi": "(−2, 4)"}},
+        {"id": "B", "text": {"en": "(−3, 5)", "hi": "(−3, 5)"}},
+        {"id": "C", "text": {"en": "(1, 3)", "hi": "(1, 3)"}},
+        {"id": "D", "text": {"en": "(−1, 3)", "hi": "(−1, 3)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Factorise: $x^2 - 2kx + (k^2 - 1) = (x - k)^2 - 1 = 0 \\Rightarrow x = k - 1$ or $k + 1$. Need $k - 1 > -2 \\Rightarrow k > -1$, and $k + 1 < 4 \\Rightarrow k < 3$. So $k \\in (-1, 3)$. Revision points: (1) always try to factorise before using conditions on $D$, $f(a)$ and the vertex; (2) the general method for both roots in $(a, b)$: $D \\ge 0$, $f(a) > 0$, $f(b) > 0$ and $a < -\\frac{B}{2A} < b$ (for an upward parabola); (3) one root less than $a$ and one greater: $f(a) < 0$; (4) here $D = 4$ for every $k$, so the roots are always real and 2 apart.",
+        "hi": "गुणनखंड करें: $x^2 - 2kx + (k^2 - 1) = (x - k)^2 - 1 = 0 \\Rightarrow x = k - 1$ या $k + 1$। चाहिए $k - 1 > -2 \\Rightarrow k > -1$, और $k + 1 < 4 \\Rightarrow k < 3$। अतः $k \\in (-1, 3)$। पुनरावृत्ति बिंदु: (1) $D$, $f(a)$ और शीर्ष वाले प्रतिबंध लगाने से पहले सदैव गुणनखंड का प्रयास करें; (2) दोनों मूल $(a, b)$ में होने की व्यापक विधि: $D \\ge 0$, $f(a) > 0$, $f(b) > 0$ और $a < -\\frac{B}{2A} < b$ (ऊपर खुलने वाले परवलय के लिए); (3) एक मूल $a$ से कम और एक अधिक: $f(a) < 0$; (4) यहाँ हर $k$ के लिए $D = 4$, अतः मूल सदैव वास्तविक और 2 के अंतर पर हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-09-10",
+      "subject": "maths",
+      "chapter": "Application of Integrals",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Let $A$ be the area of the region enclosed between the parabola $y = x^2$ and the line $y = 2x$. Find $3A$.",
+        "hi": "माना $A$ परवलय $y = x^2$ और रेखा $y = 2x$ के बीच घिरे क्षेत्र का क्षेत्रफल है। $3A$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "Intersections: $x^2 = 2x \\Rightarrow x = 0, 2$. On $[0, 2]$ the line is above the parabola (e.g. at $x = 1$: $2 > 1$). $A = \\int_0^2(2x - x^2)\\,dx = \\left[x^2 - \\frac{x^3}{3}\\right]_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$, so $3A = 4$. Revision points: (1) area between curves $= \\int(\\text{upper} - \\text{lower})\\,dx$ between intersection points; (2) test a point to see which curve is on top; (3) sometimes integrating in $y$ is easier ($\\int(\\text{right} - \\text{left})\\,dy$); (4) area between $y = x^2$ and $y = mx$ is $\\frac{m^3}{6}$ — here $\\frac{8}{6} = \\frac{4}{3}$ ✓.",
+        "hi": "प्रतिच्छेद: $x^2 = 2x \\Rightarrow x = 0, 2$। $[0, 2]$ पर रेखा परवलय के ऊपर है (जैसे $x = 1$ पर: $2 > 1$)। $A = \\int_0^2(2x - x^2)\\,dx = \\left[x^2 - \\frac{x^3}{3}\\right]_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$, अतः $3A = 4$। पुनरावृत्ति बिंदु: (1) वक्रों के बीच क्षेत्रफल $= \\int(\\text{upper} - \\text{lower})\\,dx$, प्रतिच्छेद बिंदुओं के बीच; (2) कौन-सा वक्र ऊपर है, यह किसी बिंदु से जाँचें; (3) कभी-कभी $y$ में समाकलन आसान होता है ($\\int(\\text{right} - \\text{left})\\,dy$); (4) $y = x^2$ और $y = mx$ के बीच क्षेत्रफल $\\frac{m^3}{6}$ है — यहाँ $\\frac{8}{6} = \\frac{4}{3}$ ✓।"
+      }
+    }
+  ]
+}
