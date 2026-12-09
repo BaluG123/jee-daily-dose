@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T06:08:25.522Z",
+  "examDate": "2027-01-20T09:00:00+05:30",
+  "examName": {
+    "en": "JEE Main 2027 · Session 1",
+    "hi": "JEE मेन 2027 · सत्र 1"
+  },
+  "tests": [
+    {
+      "id": "wt-2026-12-16",
+      "number": 1,
+      "kind": "mini",
+      "title": {
+        "en": "Weekly Test #1 · Mini Mock",
+        "hi": "साप्ताहिक टेस्ट #1 · मिनी मॉक"
+      },
+      "subtitle": {
+        "en": "30 questions · 60 minutes · NTA pattern",
+        "hi": "30 प्रश्न · 60 मिनट · NTA पैटर्न"
+      },
+      "syllabus": {
+        "en": "Mixed: Units, Kinematics, NLM, Work–Energy, Rotation, Gravitation, Thermodynamics, Capacitors, Current, Modern Physics · Mole concept, Atomic structure, Bonding, Equilibrium, Electrochemistry, Coordination, Kinetics, GOC · Quadratics, Complex, AP, Binomial, Matrices, Limits, Integrals, Area, Vectors, Probability",
+        "hi": "मिश्रित: मात्रक, शुद्ध गतिकी, गति के नियम, कार्य–ऊर्जा, घूर्णन, गुरुत्वाकर्षण, ऊष्मागतिकी, संधारित्र, धारा, आधुनिक भौतिकी · मोल संकल्पना, परमाणु संरचना, आबंधन, साम्य, विद्युत रसायन, उपसहसंयोजन, बलगतिकी, GOC · द्विघात, सम्मिश्र, AP, द्विपद, आव्यूह, सीमा, समाकलन, क्षेत्रफल, सदिश, प्रायिकता"
+      },
+      "durationMin": 60,
+      "questions": 30,
+      "maxMarks": 120,
+      "perSubject": {
+        "mcq": 8,
+        "numerical": 2
+      },
+      "opensAt": "2026-12-16T06:00:00+05:30",
+      "closesAt": "2026-12-18T23:59:00+05:30",
+      "resultAt": "2026-12-19T18:00:00+05:30"
+    }
+  ]
+}
