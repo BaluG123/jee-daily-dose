@@ -1,0 +1,1262 @@
+{
+  "id": "wt-2026-12-16",
+  "number": 1,
+  "kind": "mini",
+  "title": {
+    "en": "Weekly Test #1 · Mini Mock",
+    "hi": "साप्ताहिक टेस्ट #1 · मिनी मॉक"
+  },
+  "subtitle": {
+    "en": "30 questions · 60 minutes · NTA pattern",
+    "hi": "30 प्रश्न · 60 मिनट · NTA पैटर्न"
+  },
+  "syllabus": {
+    "en": "Mixed: Units, Kinematics, NLM, Work–Energy, Rotation, Gravitation, Thermodynamics, Capacitors, Current, Modern Physics · Mole concept, Atomic structure, Bonding, Equilibrium, Electrochemistry, Coordination, Kinetics, GOC · Quadratics, Complex, AP, Binomial, Matrices, Limits, Integrals, Area, Vectors, Probability",
+    "hi": "मिश्रित: मात्रक, शुद्ध गतिकी, गति के नियम, कार्य–ऊर्जा, घूर्णन, गुरुत्वाकर्षण, ऊष्मागतिकी, संधारित्र, धारा, आधुनिक भौतिकी · मोल संकल्पना, परमाणु संरचना, आबंधन, साम्य, विद्युत रसायन, उपसहसंयोजन, बलगतिकी, GOC · द्विघात, सम्मिश्र, AP, द्विपद, आव्यूह, सीमा, समाकलन, क्षेत्रफल, सदिश, प्रायिकता"
+  },
+  "durationMin": 60,
+  "perSubject": {
+    "mcq": 8,
+    "numerical": 2
+  },
+  "marking": {
+    "mcq": {
+      "correct": 4,
+      "wrong": -1
+    },
+    "numerical": {
+      "correct": 4,
+      "wrong": -1
+    }
+  },
+  "schedule": {
+    "opensAt": "2026-12-16T06:00:00+05:30",
+    "closesAt": "2026-12-18T23:59:00+05:30",
+    "resultAt": "2026-12-19T18:00:00+05:30"
+  },
+  "sections": [
+    {
+      "subject": "physics",
+      "name": {
+        "en": "Physics",
+        "hi": "भौतिकी"
+      }
+    },
+    {
+      "subject": "chemistry",
+      "name": {
+        "en": "Chemistry",
+        "hi": "रसायन विज्ञान"
+      }
+    },
+    {
+      "subject": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "wt1-p01",
+      "subject": "physics",
+      "chapter": "Units and Measurements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The dimensional formula of Planck's constant (h) is the same as that of:",
+        "hi": "प्लांक नियतांक (h) का विमीय सूत्र किसके विमीय सूत्र के समान है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Angular momentum",
+            "hi": "कोणीय संवेग"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Linear momentum",
+            "hi": "रैखिक संवेग"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Energy",
+            "hi": "ऊर्जा"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Power",
+            "hi": "शक्ति"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Concept: E = hν, so h = E/ν.\n[E] = [ML²T⁻²] and [ν] = [T⁻¹].\n[h] = [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹].\nAngular momentum L = mvr has dimensions [M][LT⁻¹][L] = [ML²T⁻¹].\nTherefore h and angular momentum have the same dimensions — option (1). (This is also why Bohr's rule mvr = nh/2π is dimensionally consistent.)",
+        "hi": "संकल्पना: E = hν, अतः h = E/ν।\n[E] = [ML²T⁻²] तथा [ν] = [T⁻¹]।\n[h] = [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹]।\nकोणीय संवेग L = mvr की विमा [M][LT⁻¹][L] = [ML²T⁻¹] है।\nअतः h और कोणीय संवेग की विमा समान है — विकल्प (1)। (इसी कारण बोर का नियम mvr = nh/2π विमीय रूप से सही है।)"
+      }
+    },
+    {
+      "id": "wt1-p02",
+      "subject": "physics",
+      "chapter": "Motion in a Straight Line",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A ball is thrown vertically upward with a speed of 20 m/s from the top of a building 25 m high. How long after the throw does it hit the ground? (Take g = 10 m/s²)",
+        "hi": "25 m ऊँची इमारत की छत से एक गेंद 20 m/s की चाल से ऊर्ध्वाधर ऊपर की ओर फेंकी जाती है। फेंकने के कितने समय बाद यह ज़मीन से टकराएगी? (g = 10 m/s² लें)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2 s",
+            "hi": "2 s"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4 s",
+            "hi": "4 s"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "5 s",
+            "hi": "5 s"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "6 s",
+            "hi": "6 s"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Take upward as positive and the top of the building as origin. The ground is at displacement s = −25 m.\nUse s = ut + ½at² with u = +20 m/s, a = −10 m/s²: −25 = 20t − 5t².\nRearranging: 5t² − 20t − 25 = 0, i.e. t² − 4t − 5 = 0, i.e. (t − 5)(t + 1) = 0.\nTime cannot be negative, so t = 5 s.\nCheck: it goes up for 2 s (to 20 m above the roof), then falls 45 m in 3 s (½ × 10 × 3² = 45 m). Total 5 s.",
+        "hi": "ऊपर की दिशा धनात्मक और छत को मूलबिंदु मानें। ज़मीन का विस्थापन s = −25 m है।\ns = ut + ½at² में u = +20 m/s, a = −10 m/s² रखें: −25 = 20t − 5t²।\nव्यवस्थित करने पर: 5t² − 20t − 25 = 0, अर्थात t² − 4t − 5 = 0, अर्थात (t − 5)(t + 1) = 0।\nसमय ऋणात्मक नहीं हो सकता, अतः t = 5 s।\nजाँच: गेंद 2 s ऊपर जाती है (छत से 20 m ऊपर), फिर 3 s में 45 m गिरती है (½ × 10 × 3² = 45 m)। कुल 5 s।"
+      }
+    },
+    {
+      "id": "wt1-p03",
+      "subject": "physics",
+      "chapter": "Laws of Motion",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Two blocks of masses 2 kg and 3 kg are placed in contact on a smooth horizontal surface. A horizontal force of 15 N is applied on the 2 kg block, pushing it towards the 3 kg block. The contact force between the blocks is:",
+        "hi": "2 kg और 3 kg द्रव्यमान के दो गुटके एक चिकनी क्षैतिज सतह पर एक-दूसरे के संपर्क में रखे हैं। 2 kg वाले गुटके पर 15 N का क्षैतिज बल लगाया जाता है जो उसे 3 kg वाले गुटके की ओर धकेलता है। गुटकों के बीच संपर्क बल है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "6 N",
+            "hi": "6 N"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "9 N",
+            "hi": "9 N"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "15 N",
+            "hi": "15 N"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5 N",
+            "hi": "5 N"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Both blocks move together, so first find the common acceleration: a = F/(m₁ + m₂) = 15/(2 + 3) = 3 m/s².\nThe only horizontal force on the 3 kg block is the contact force N from the 2 kg block.\nNewton's second law for the 3 kg block: N = 3 × 3 = 9 N.\nCheck with the 2 kg block: 15 − N = 2 × 3 → N = 9 N ✓.\nTrap: 6 N would be the answer if the force were applied on the 3 kg block.",
+        "hi": "दोनों गुटके साथ चलते हैं, अतः पहले उभयनिष्ठ त्वरण ज्ञात करें: a = F/(m₁ + m₂) = 15/(2 + 3) = 3 m/s²।\n3 kg वाले गुटके पर एकमात्र क्षैतिज बल 2 kg वाले गुटके का संपर्क बल N है।\n3 kg गुटके के लिए न्यूटन का दूसरा नियम: N = 3 × 3 = 9 N।\n2 kg गुटके से जाँच: 15 − N = 2 × 3 → N = 9 N ✓।\nसावधानी: यदि बल 3 kg वाले गुटके पर लगता तो उत्तर 6 N होता।"
+      }
+    },
+    {
+      "id": "wt1-p04",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A block of mass 2 kg is released from rest at the top of a rough inclined plane of height 5 m. It reaches the bottom with a speed of 8 m/s. The work done by friction is: (g = 10 m/s²)",
+        "hi": "2 kg द्रव्यमान का एक गुटका 5 m ऊँचे खुरदरे आनत तल के शीर्ष से विराम से छोड़ा जाता है। यह 8 m/s की चाल से तल के निचले सिरे पर पहुँचता है। घर्षण द्वारा किया गया कार्य है: (g = 10 m/s²)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "−64 J",
+            "hi": "−64 J"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "+36 J",
+            "hi": "+36 J"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "−100 J",
+            "hi": "−100 J"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "−36 J",
+            "hi": "−36 J"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Use the work–energy theorem: W(gravity) + W(friction) + W(normal) = ΔKE.\nW(gravity) = mgh = 2 × 10 × 5 = 100 J. W(normal) = 0 (normal force is perpendicular to motion).\nΔKE = ½mv² − 0 = ½ × 2 × 8² = 64 J.\nSo 100 + W(friction) = 64 → W(friction) = −36 J.\nFriction always opposes motion, so its work must be negative — this rules out +36 J.",
+        "hi": "कार्य–ऊर्जा प्रमेय लगाएँ: W(गुरुत्व) + W(घर्षण) + W(अभिलंब) = ΔKE।\nW(गुरुत्व) = mgh = 2 × 10 × 5 = 100 J। W(अभिलंब) = 0 (अभिलंब बल गति के लंबवत है)।\nΔKE = ½mv² − 0 = ½ × 2 × 8² = 64 J।\nअतः 100 + W(घर्षण) = 64 → W(घर्षण) = −36 J।\nघर्षण हमेशा गति का विरोध करता है, इसलिए उसका कार्य ऋणात्मक होगा — इससे +36 J गलत सिद्ध होता है।"
+      }
+    },
+    {
+      "id": "wt1-p05",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A solid sphere rolls without slipping on a horizontal surface. The fraction of its total kinetic energy that is rotational is:",
+        "hi": "एक ठोस गोला क्षैतिज सतह पर बिना फिसले लुढ़कता है। उसकी कुल गतिज ऊर्जा का कितना भाग घूर्णी गतिज ऊर्जा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2/7",
+            "hi": "2/7"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2/5",
+            "hi": "2/5"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "5/7",
+            "hi": "5/7"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/2",
+            "hi": "1/2"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "For a solid sphere, I = (2/5)mR². Rolling without slipping means v = ωR.\nRotational KE = ½Iω² = ½ × (2/5)mR² × (v/R)² = (1/5)mv².\nTranslational KE = ½mv².\nTotal KE = ½mv² + (1/5)mv² = (7/10)mv².\nFraction = (1/5)/(7/10) = 2/7.\nShortcut: rotational/total = (k²/R²)/(1 + k²/R²) with k²/R² = 2/5 → (2/5)/(7/5) = 2/7.",
+        "hi": "ठोस गोले के लिए I = (2/5)mR²। बिना फिसले लुढ़कने का अर्थ है v = ωR।\nघूर्णी KE = ½Iω² = ½ × (2/5)mR² × (v/R)² = (1/5)mv²।\nस्थानांतरीय KE = ½mv²।\nकुल KE = ½mv² + (1/5)mv² = (7/10)mv²।\nभाग = (1/5)/(7/10) = 2/7।\nशॉर्टकट: घूर्णी/कुल = (k²/R²)/(1 + k²/R²), जहाँ k²/R² = 2/5 → (2/5)/(7/5) = 2/7।"
+      }
+    },
+    {
+      "id": "wt1-p06",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A satellite of mass m revolves in a circular orbit at a height equal to the radius R of the Earth above its surface. The minimum additional energy that must be given to the satellite so that it escapes from the Earth's gravitational field is: (g = acceleration due to gravity at the Earth's surface)",
+        "hi": "m द्रव्यमान का एक उपग्रह पृथ्वी की सतह से पृथ्वी की त्रिज्या R के बराबर ऊँचाई पर वृत्ताकार कक्षा में घूम रहा है। उपग्रह को पृथ्वी के गुरुत्वीय क्षेत्र से पलायन कराने के लिए उसे दी जाने वाली न्यूनतम अतिरिक्त ऊर्जा है: (g = पृथ्वी की सतह पर गुरुत्वीय त्वरण)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "mgR/2",
+            "hi": "mgR/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "mgR/4",
+            "hi": "mgR/4"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "mgR",
+            "hi": "mgR"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "2mgR",
+            "hi": "2mgR"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Orbit radius r = R + R = 2R.\nTotal mechanical energy of a satellite in a circular orbit: E = −GMm/(2r) = −GMm/(4R).\nUsing GM = gR²: E = −mgR²/(4R) = −mgR/4.\nTo escape, the total energy must become at least zero (KE + PE = 0 at infinity).\nMinimum extra energy = 0 − (−mgR/4) = mgR/4.\nTrap: mgR is the energy needed to escape from REST on the Earth's surface. The orbiting satellite is already higher up and already moving, so it needs only mgR/4 more.",
+        "hi": "कक्षा की त्रिज्या r = R + R = 2R।\nवृत्ताकार कक्षा में उपग्रह की कुल यांत्रिक ऊर्जा: E = −GMm/(2r) = −GMm/(4R)।\nGM = gR² रखने पर: E = −mgR²/(4R) = −mgR/4।\nपलायन के लिए कुल ऊर्जा कम से कम शून्य होनी चाहिए (अनंत पर KE + PE = 0)।\nन्यूनतम अतिरिक्त ऊर्जा = 0 − (−mgR/4) = mgR/4।\nसावधानी: mgR पृथ्वी की सतह पर विरामावस्था से पलायन के लिए आवश्यक ऊर्जा है। कक्षा में घूमता उपग्रह पहले से ऊँचाई पर है और गतिमान है, इसलिए उसे केवल mgR/4 अतिरिक्त ऊर्जा चाहिए।"
+      }
+    },
+    {
+      "id": "wt1-p07",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An ideal monatomic gas is heated at constant pressure. The fraction of the heat supplied that is used to do external work is:",
+        "hi": "एक आदर्श एकपरमाणुक गैस को नियत दाब पर गर्म किया जाता है। दी गई ऊष्मा का कितना भाग बाह्य कार्य करने में प्रयुक्त होता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3/5",
+            "hi": "3/5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2/3",
+            "hi": "2/3"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2/5",
+            "hi": "2/5"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/3",
+            "hi": "1/3"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "At constant pressure: heat supplied Q = nCₚΔT and work done W = PΔV = nRΔT.\nFor a monatomic gas Cᵥ = (3/2)R, so Cₚ = Cᵥ + R = (5/2)R.\nW/Q = nRΔT / (n × (5/2)R × ΔT) = 2/5.\nThe remaining 3/5 of the heat increases the internal energy (ΔU = nCᵥΔT).\nGeneral result: W/Q = 1 − 1/γ; for γ = 5/3 this gives 2/5.",
+        "hi": "नियत दाब पर: दी गई ऊष्मा Q = nCₚΔT और किया गया कार्य W = PΔV = nRΔT।\nएकपरमाणुक गैस के लिए Cᵥ = (3/2)R, अतः Cₚ = Cᵥ + R = (5/2)R।\nW/Q = nRΔT / (n × (5/2)R × ΔT) = 2/5।\nशेष 3/5 ऊष्मा आंतरिक ऊर्जा बढ़ाती है (ΔU = nCᵥΔT)।\nव्यापक परिणाम: W/Q = 1 − 1/γ; γ = 5/3 के लिए यह 2/5 है।"
+      }
+    },
+    {
+      "id": "wt1-p08",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A capacitor of capacitance C is charged to a potential V and then disconnected from the battery. It is now connected in parallel with an identical uncharged capacitor. The energy lost in the process is:",
+        "hi": "धारिता C वाले एक संधारित्र को विभव V तक आवेशित करके बैटरी से हटा लिया जाता है। अब इसे एक समान अनावेशित संधारित्र के साथ समांतर क्रम में जोड़ा जाता है। इस प्रक्रिया में ऊर्जा की हानि है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "CV²/2",
+            "hi": "CV²/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Zero",
+            "hi": "शून्य"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "CV²/8",
+            "hi": "CV²/8"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "CV²/4",
+            "hi": "CV²/4"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Initial energy: Uᵢ = ½CV². Charge on the capacitor: Q = CV.\nAfter connecting, charge is conserved and is shared between two capacitors in parallel (total capacitance 2C).\nCommon potential V' = Q/(2C) = V/2.\nFinal energy: U_f = ½ × 2C × (V/2)² = CV²/4.\nEnergy lost = ½CV² − ¼CV² = CV²/4 (dissipated as heat in the connecting wires and as electromagnetic radiation).\nFormula to remember: loss = C₁C₂(V₁ − V₂)² / [2(C₁ + C₂)] = C·C·V²/(2 × 2C) = CV²/4.",
+        "hi": "प्रारंभिक ऊर्जा: Uᵢ = ½CV²। संधारित्र पर आवेश: Q = CV।\nजोड़ने के बाद आवेश संरक्षित रहता है और समांतर क्रम के दो संधारित्रों (कुल धारिता 2C) में बँट जाता है।\nउभयनिष्ठ विभव V' = Q/(2C) = V/2।\nअंतिम ऊर्जा: U_f = ½ × 2C × (V/2)² = CV²/4।\nऊर्जा हानि = ½CV² − ¼CV² = CV²/4 (जोड़ने वाले तारों में ऊष्मा और विद्युतचुंबकीय विकिरण के रूप में)।\nयाद रखने का सूत्र: हानि = C₁C₂(V₁ − V₂)² / [2(C₁ + C₂)] = C·C·V²/(2 × 2C) = CV²/4।"
+      }
+    },
+    {
+      "id": "wt1-p09",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "medium",
+      "type": "numerical",
+      "question": {
+        "en": "A cell of emf 12 V and internal resistance 1 Ω is connected to a variable external resistor R. The maximum power (in W) that can be delivered to R is ______.",
+        "hi": "12 V विद्युत वाहक बल और 1 Ω आंतरिक प्रतिरोध वाला एक सेल एक परिवर्ती बाह्य प्रतिरोध R से जुड़ा है। R को दी जा सकने वाली अधिकतम शक्ति (W में) ______ है।"
+      },
+      "correctAnswer": 36,
+      "solution": {
+        "en": "Current I = E/(R + r), so power in R: P = E²R/(R + r)².\nMaximum power transfer theorem: P is maximum when R = r = 1 Ω.\nThen I = 12/(1 + 1) = 6 A and P = I²R = 36 × 1 = 36 W.\nDirect formula: P_max = E²/(4r) = 144/4 = 36 W.\nAnswer: 36",
+        "hi": "धारा I = E/(R + r), अतः R में शक्ति: P = E²R/(R + r)²।\nअधिकतम शक्ति स्थानांतरण प्रमेय: P अधिकतम तब होती है जब R = r = 1 Ω।\nतब I = 12/(1 + 1) = 6 A और P = I²R = 36 × 1 = 36 W।\nसीधा सूत्र: P_max = E²/(4r) = 144/4 = 36 W।\nउत्तर: 36"
+      }
+    },
+    {
+      "id": "wt1-p10",
+      "subject": "physics",
+      "chapter": "Dual Nature of Matter and Radiation",
+      "difficulty": "medium",
+      "type": "numerical",
+      "question": {
+        "en": "Light of wavelength 248 nm falls on a metal surface whose work function is 2.30 eV. The stopping potential is x × 10⁻¹ V. The value of x is ______. (Take hc = 1240 eV·nm)",
+        "hi": "248 nm तरंगदैर्ध्य का प्रकाश एक धातु की सतह पर पड़ता है जिसका कार्य फलन 2.30 eV है। निरोधी विभव x × 10⁻¹ V है। x का मान ______ है। (hc = 1240 eV·nm लें)"
+      },
+      "correctAnswer": 27,
+      "solution": {
+        "en": "Energy of a photon: E = hc/λ = 1240/248 = 5.00 eV.\nEinstein's photoelectric equation: K_max = E − φ = 5.00 − 2.30 = 2.70 eV.\nStopping potential: eV₀ = K_max → V₀ = 2.70 V = 27 × 10⁻¹ V.\nAnswer: x = 27",
+        "hi": "फोटॉन की ऊर्जा: E = hc/λ = 1240/248 = 5.00 eV।\nआइंस्टीन का प्रकाश-विद्युत समीकरण: K_max = E − φ = 5.00 − 2.30 = 2.70 eV।\nनिरोधी विभव: eV₀ = K_max → V₀ = 2.70 V = 27 × 10⁻¹ V।\nउत्तर: x = 27"
+      }
+    },
+    {
+      "id": "wt1-c01",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The number of oxygen atoms present in 4.4 g of CO₂ is: (Nₐ = 6.022 × 10²³ mol⁻¹)",
+        "hi": "4.4 g CO₂ में उपस्थित ऑक्सीजन परमाणुओं की संख्या है: (Nₐ = 6.022 × 10²³ mol⁻¹)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "6.022 × 10²²",
+            "hi": "6.022 × 10²²"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1.204 × 10²³",
+            "hi": "1.204 × 10²³"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2.409 × 10²³",
+            "hi": "2.409 × 10²³"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3.011 × 10²³",
+            "hi": "3.011 × 10²³"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Molar mass of CO₂ = 12 + 2 × 16 = 44 g/mol.\nMoles of CO₂ = 4.4/44 = 0.1 mol.\nEach CO₂ molecule has 2 O atoms, so moles of O atoms = 0.2 mol.\nNumber of O atoms = 0.2 × 6.022 × 10²³ = 1.204 × 10²³.\nTrap: 6.022 × 10²² is the number of CO₂ molecules, not O atoms.",
+        "hi": "CO₂ का मोलर द्रव्यमान = 12 + 2 × 16 = 44 g/mol।\nCO₂ के मोल = 4.4/44 = 0.1 mol।\nप्रत्येक CO₂ अणु में 2 O परमाणु होते हैं, अतः O परमाणुओं के मोल = 0.2 mol।\nO परमाणुओं की संख्या = 0.2 × 6.022 × 10²³ = 1.204 × 10²³।\nसावधानी: 6.022 × 10²² CO₂ अणुओं की संख्या है, O परमाणुओं की नहीं।"
+      }
+    },
+    {
+      "id": "wt1-c02",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The number of radial nodes and angular nodes, respectively, in a 4d orbital are:",
+        "hi": "4d कक्षक में त्रिज्य नोडों और कोणीय नोडों की संख्या क्रमशः है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1 and 2",
+            "hi": "1 और 2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2 and 1",
+            "hi": "2 और 1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "0 and 2",
+            "hi": "0 और 2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1 and 3",
+            "hi": "1 और 3"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "For a 4d orbital: n = 4 and l = 2 (d orbital).\nRadial nodes = n − l − 1 = 4 − 2 − 1 = 1.\nAngular nodes = l = 2.\nTotal nodes = n − 1 = 3 ✓ (1 + 2).\nSo the answer is 1 radial and 2 angular nodes.",
+        "hi": "4d कक्षक के लिए: n = 4 और l = 2 (d कक्षक)।\nत्रिज्य नोड = n − l − 1 = 4 − 2 − 1 = 1।\nकोणीय नोड = l = 2।\nकुल नोड = n − 1 = 3 ✓ (1 + 2)।\nअतः उत्तर 1 त्रिज्य और 2 कोणीय नोड है।"
+      }
+    },
+    {
+      "id": "wt1-c03",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following molecules has a non-zero dipole moment?",
+        "hi": "निम्नलिखित में से किस अणु का द्विध्रुव आघूर्ण शून्य नहीं है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "BF₃",
+            "hi": "BF₃"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "CO₂",
+            "hi": "CO₂"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "NF₃",
+            "hi": "NF₃"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "CCl₄",
+            "hi": "CCl₄"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "A molecule has zero dipole moment when its bond dipoles cancel because of symmetry.\nBF₃: trigonal planar (120°) — bond dipoles cancel → μ = 0.\nCO₂: linear (180°) — the two C=O dipoles cancel → μ = 0.\nCCl₄: regular tetrahedral — the four C–Cl dipoles cancel → μ = 0.\nNF₃: trigonal pyramidal with one lone pair on N — the bond dipoles do not cancel → μ ≠ 0 (about 0.23 D).\nAnswer: NF₃.",
+        "hi": "जब सममिति के कारण आबंध द्विध्रुव एक-दूसरे को निरस्त कर देते हैं, तब अणु का द्विध्रुव आघूर्ण शून्य होता है।\nBF₃: त्रिकोणीय समतलीय (120°) — आबंध द्विध्रुव निरस्त → μ = 0।\nCO₂: रैखिक (180°) — दोनों C=O द्विध्रुव निरस्त → μ = 0।\nCCl₄: नियमित चतुष्फलकीय — चारों C–Cl द्विध्रुव निरस्त → μ = 0।\nNF₃: N पर एक एकाकी युग्म के साथ त्रिकोणीय पिरामिडी — आबंध द्विध्रुव निरस्त नहीं होते → μ ≠ 0 (लगभग 0.23 D)।\nउत्तर: NF₃।"
+      }
+    },
+    {
+      "id": "wt1-c04",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A buffer solution contains 0.2 M CH₃COOH and 0.1 M CH₃COONa. If the pKₐ of acetic acid is 4.74, the pH of the buffer is: (log 2 = 0.30)",
+        "hi": "एक बफ़र विलयन में 0.2 M CH₃COOH और 0.1 M CH₃COONa है। यदि ऐसीटिक अम्ल का pKₐ 4.74 है, तो बफ़र का pH है: (log 2 = 0.30)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5.04",
+            "hi": "5.04"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4.74",
+            "hi": "4.74"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "3.44",
+            "hi": "3.44"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "4.44",
+            "hi": "4.44"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Henderson–Hasselbalch equation for an acidic buffer: pH = pKₐ + log([salt]/[acid]).\npH = 4.74 + log(0.1/0.2) = 4.74 + log(1/2).\nlog(1/2) = −log 2 = −0.30.\npH = 4.74 − 0.30 = 4.44.\nCheck: there is more acid than salt, so pH must be below pKₐ — only 4.44 and 3.44 qualify, and 3.44 would need [acid]/[salt] = 20.",
+        "hi": "अम्लीय बफ़र के लिए हेंडरसन–हैसलबाख समीकरण: pH = pKₐ + log([लवण]/[अम्ल])।\npH = 4.74 + log(0.1/0.2) = 4.74 + log(1/2)।\nlog(1/2) = −log 2 = −0.30।\npH = 4.74 − 0.30 = 4.44।\nजाँच: लवण से अधिक अम्ल है, इसलिए pH, pKₐ से कम होना चाहिए — केवल 4.44 और 3.44 बचते हैं, और 3.44 के लिए [अम्ल]/[लवण] = 20 चाहिए।"
+      }
+    },
+    {
+      "id": "wt1-c05",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "For which of the following processes is the entropy change of the system (ΔS) positive?",
+        "hi": "निम्नलिखित में से किस प्रक्रम के लिए निकाय की एन्ट्रॉपी में परिवर्तन (ΔS) धनात्मक है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Freezing of water",
+            "hi": "जल का जमना"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "CaCO₃(s) → CaO(s) + CO₂(g)",
+            "hi": "CaCO₃(s) → CaO(s) + CO₂(g)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "N₂(g) + 3H₂(g) → 2NH₃(g)",
+            "hi": "N₂(g) + 3H₂(g) → 2NH₃(g)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Condensation of steam",
+            "hi": "भाप का संघनन"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Entropy measures disorder; it increases when the number of gas moles increases or when a substance goes to a less ordered phase.\nFreezing (liquid → solid): more order → ΔS < 0.\nCaCO₃(s) → CaO(s) + CO₂(g): a gas is formed from a solid (Δn_gas = +1) → ΔS > 0 ✓.\nN₂ + 3H₂ → 2NH₃: gas moles fall from 4 to 2 (Δn_gas = −2) → ΔS < 0.\nCondensation (gas → liquid): more order → ΔS < 0.\nAnswer: decomposition of CaCO₃.",
+        "hi": "एन्ट्रॉपी अव्यवस्था का माप है; यह तब बढ़ती है जब गैस के मोल बढ़ते हैं या पदार्थ कम व्यवस्थित अवस्था में जाता है।\nजमना (द्रव → ठोस): अधिक व्यवस्था → ΔS < 0।\nCaCO₃(s) → CaO(s) + CO₂(g): ठोस से गैस बनती है (Δn_gas = +1) → ΔS > 0 ✓।\nN₂ + 3H₂ → 2NH₃: गैस के मोल 4 से घटकर 2 (Δn_gas = −2) → ΔS < 0।\nसंघनन (गैस → द्रव): अधिक व्यवस्था → ΔS < 0।\nउत्तर: CaCO₃ का अपघटन।"
+      }
+    },
+    {
+      "id": "wt1-c06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For the Daniell cell Zn | Zn²⁺(1 M) || Cu²⁺(1 M) | Cu, E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V. The standard Gibbs energy change (ΔG°) of the cell reaction is: (F = 96500 C mol⁻¹)",
+        "hi": "डेनियल सेल Zn | Zn²⁺(1 M) || Cu²⁺(1 M) | Cu के लिए E°(Zn²⁺/Zn) = −0.76 V और E°(Cu²⁺/Cu) = +0.34 V है। सेल अभिक्रिया का मानक गिब्स ऊर्जा परिवर्तन (ΔG°) है: (F = 96500 C mol⁻¹)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "−106.2 kJ mol⁻¹",
+            "hi": "−106.2 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "+212.3 kJ mol⁻¹",
+            "hi": "+212.3 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "−81.1 kJ mol⁻¹",
+            "hi": "−81.1 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "−212.3 kJ mol⁻¹",
+            "hi": "−212.3 kJ mol⁻¹"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "E°cell = E°(cathode) − E°(anode) = 0.34 − (−0.76) = 1.10 V.\nCell reaction: Zn + Cu²⁺ → Zn²⁺ + Cu, so n = 2 electrons.\nΔG° = −nFE°cell = −2 × 96500 × 1.10 = −212300 J mol⁻¹ = −212.3 kJ mol⁻¹.\nThe negative sign confirms the cell reaction is spontaneous.\nTrap: −106.2 kJ comes from wrongly taking n = 1.",
+        "hi": "E°cell = E°(कैथोड) − E°(ऐनोड) = 0.34 − (−0.76) = 1.10 V।\nसेल अभिक्रिया: Zn + Cu²⁺ → Zn²⁺ + Cu, अतः n = 2 इलेक्ट्रॉन।\nΔG° = −nFE°cell = −2 × 96500 × 1.10 = −212300 J mol⁻¹ = −212.3 kJ mol⁻¹।\nऋणात्मक चिह्न दर्शाता है कि सेल अभिक्रिया स्वतः प्रवर्तित है।\nसावधानी: गलती से n = 1 लेने पर −106.2 kJ आता है।"
+      }
+    },
+    {
+      "id": "wt1-c07",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The spin-only magnetic moment of the complex ion [Fe(CN)₆]³⁻ is approximately:",
+        "hi": "संकुल आयन [Fe(CN)₆]³⁻ का केवल-चक्रण चुंबकीय आघूर्ण लगभग है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1.73 BM",
+            "hi": "1.73 BM"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "5.92 BM",
+            "hi": "5.92 BM"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "3.87 BM",
+            "hi": "3.87 BM"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "0 BM",
+            "hi": "0 BM"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Oxidation state of Fe: x + 6(−1) = −3 → x = +3. Fe³⁺ has the configuration [Ar] 3d⁵.\nCN⁻ is a strong-field ligand, so the electrons pair up in the lower t₂g level (low-spin complex): t₂g⁵ e_g⁰.\nNumber of unpaired electrons n = 1.\nSpin-only moment μ = √[n(n + 2)] = √3 ≈ 1.73 BM.\nTrap: 5.92 BM (n = 5) would be the high-spin value, e.g. for [FeF₆]³⁻ with the weak-field ligand F⁻.",
+        "hi": "Fe की ऑक्सीकरण अवस्था: x + 6(−1) = −3 → x = +3। Fe³⁺ का विन्यास [Ar] 3d⁵ है।\nCN⁻ प्रबल क्षेत्र लिगैंड है, इसलिए इलेक्ट्रॉन निचले t₂g स्तर में युग्मित होते हैं (निम्न-चक्रण संकुल): t₂g⁵ e_g⁰।\nअयुग्मित इलेक्ट्रॉनों की संख्या n = 1।\nकेवल-चक्रण आघूर्ण μ = √[n(n + 2)] = √3 ≈ 1.73 BM।\nसावधानी: 5.92 BM (n = 5) उच्च-चक्रण मान होगा, जैसे दुर्बल क्षेत्र लिगैंड F⁻ वाले [FeF₆]³⁻ में।"
+      }
+    },
+    {
+      "id": "wt1-c08",
+      "subject": "chemistry",
+      "chapter": "Organic Chemistry – Some Basic Principles",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Arrange the following in decreasing order of acidic strength:\n(I) Phenol  (II) Ethanol  (III) p-Nitrophenol  (IV) Acetic acid",
+        "hi": "निम्नलिखित को अम्लीय सामर्थ्य के घटते क्रम में व्यवस्थित कीजिए:\n(I) फ़ीनॉल  (II) एथेनॉल  (III) p-नाइट्रोफ़ीनॉल  (IV) ऐसीटिक अम्ल"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "III > IV > I > II",
+            "hi": "III > IV > I > II"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "IV > I > III > II",
+            "hi": "IV > I > III > II"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "IV > III > I > II",
+            "hi": "IV > III > I > II"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "III > I > IV > II",
+            "hi": "III > I > IV > II"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Acid strength depends on how stable the conjugate base (anion) is.\nAcetic acid (pKₐ ≈ 4.8): the carboxylate ion is stabilised by resonance over two equally electronegative O atoms → strongest.\np-Nitrophenol (pKₐ ≈ 7.2): the phenoxide ion is stabilised by resonance with the ring AND by the strong −R/−I effect of the NO₂ group at the para position.\nPhenol (pKₐ ≈ 10.0): phenoxide is resonance stabilised only through the ring.\nEthanol (pKₐ ≈ 16): ethoxide has no resonance, and the +I effect of the ethyl group destabilises it → weakest.\nOrder: IV > III > I > II.",
+        "hi": "अम्लीय सामर्थ्य संयुग्मी क्षारक (ऋणायन) के स्थायित्व पर निर्भर करता है।\nऐसीटिक अम्ल (pKₐ ≈ 4.8): कार्बोक्सिलेट आयन दो समान विद्युतऋणी O परमाणुओं पर अनुनाद से स्थायी → सबसे प्रबल।\np-नाइट्रोफ़ीनॉल (pKₐ ≈ 7.2): फ़ीनॉक्साइड आयन वलय के साथ अनुनाद और पैरा स्थिति पर NO₂ समूह के प्रबल −R/−I प्रभाव, दोनों से स्थायी।\nफ़ीनॉल (pKₐ ≈ 10.0): फ़ीनॉक्साइड केवल वलय के माध्यम से अनुनाद स्थायी।\nएथेनॉल (pKₐ ≈ 16): एथॉक्साइड में अनुनाद नहीं, और एथिल समूह का +I प्रभाव इसे अस्थायी बनाता है → सबसे दुर्बल।\nक्रम: IV > III > I > II।"
+      }
+    },
+    {
+      "id": "wt1-c09",
+      "subject": "chemistry",
+      "chapter": "Redox Reactions",
+      "difficulty": "medium",
+      "type": "numerical",
+      "question": {
+        "en": "The volume (in mL) of 0.1 M KMnO₄ solution required to completely oxidise 50 mL of 0.5 M FeSO₄ solution in acidic medium is ______.",
+        "hi": "अम्लीय माध्यम में 0.5 M FeSO₄ के 50 mL विलयन को पूर्णतः ऑक्सीकृत करने के लिए आवश्यक 0.1 M KMnO₄ विलयन का आयतन (mL में) ______ है।"
+      },
+      "correctAnswer": 50,
+      "solution": {
+        "en": "Balanced ionic equation: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O.\nMoles of Fe²⁺ = 0.5 × 0.050 = 0.025 mol.\nMoles of MnO₄⁻ needed = 0.025/5 = 0.005 mol.\nVolume of KMnO₄ = 0.005/0.1 = 0.05 L = 50 mL.\nEquivalent method: N₁V₁ = N₂V₂ → (0.1 × 5)V = (0.5 × 1) × 50 → V = 50 mL.\nAnswer: 50",
+        "hi": "संतुलित आयनिक समीकरण: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O।\nFe²⁺ के मोल = 0.5 × 0.050 = 0.025 mol।\nआवश्यक MnO₄⁻ के मोल = 0.025/5 = 0.005 mol।\nKMnO₄ का आयतन = 0.005/0.1 = 0.05 L = 50 mL।\nतुल्यांक विधि: N₁V₁ = N₂V₂ → (0.1 × 5)V = (0.5 × 1) × 50 → V = 50 mL।\nउत्तर: 50"
+      }
+    },
+    {
+      "id": "wt1-c10",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For a first-order reaction, the time required for 99.9% completion is x times its half-life. The value of x (nearest integer) is ______.",
+        "hi": "एक प्रथम कोटि की अभिक्रिया के लिए 99.9% पूर्णता में लगने वाला समय उसकी अर्धायु का x गुना है। x का मान (निकटतम पूर्णांक) ______ है।"
+      },
+      "correctAnswer": 10,
+      "solution": {
+        "en": "First-order integrated law: t = (2.303/k) log([A]₀/[A]).\n99.9% complete → [A] = 0.1% of [A]₀, so [A]₀/[A] = 1000 and log 1000 = 3.\nt₉₉.₉ = (2.303 × 3)/k = 6.909/k.\nHalf-life: t½ = 0.693/k.\nx = t₉₉.₉/t½ = 6.909/0.693 ≈ 9.97 ≈ 10.\nUseful fact: 99.9% completion takes about 10 half-lives (since (1/2)¹⁰ = 1/1024 ≈ 0.1%).\nAnswer: 10",
+        "hi": "प्रथम कोटि का समाकलित नियम: t = (2.303/k) log([A]₀/[A])।\n99.9% पूर्ण → [A] = [A]₀ का 0.1%, अतः [A]₀/[A] = 1000 और log 1000 = 3।\nt₉₉.₉ = (2.303 × 3)/k = 6.909/k।\nअर्धायु: t½ = 0.693/k।\nx = t₉₉.₉/t½ = 6.909/0.693 ≈ 9.97 ≈ 10।\nउपयोगी तथ्य: 99.9% पूर्णता में लगभग 10 अर्धायु लगती हैं (क्योंकि (1/2)¹⁰ = 1/1024 ≈ 0.1%)।\nउत्तर: 10"
+      }
+    },
+    {
+      "id": "wt1-m01",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If α and β are the roots of the equation x² − 5x + 3 = 0, then the value of α² + β² is:",
+        "hi": "यदि α और β समीकरण x² − 5x + 3 = 0 के मूल हैं, तो α² + β² का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "25",
+            "hi": "25"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "31",
+            "hi": "31"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "13",
+            "hi": "13"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "19",
+            "hi": "19"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "For ax² + bx + c = 0: sum of roots α + β = −b/a = 5 and product αβ = c/a = 3.\nα² + β² = (α + β)² − 2αβ.\n= 5² − 2 × 3 = 25 − 6 = 19.\nTrap: 31 comes from adding 2αβ instead of subtracting it.",
+        "hi": "ax² + bx + c = 0 के लिए: मूलों का योग α + β = −b/a = 5 और गुणनफल αβ = c/a = 3।\nα² + β² = (α + β)² − 2αβ।\n= 5² − 2 × 3 = 25 − 6 = 19।\nसावधानी: 2αβ घटाने के बजाय जोड़ने पर 31 आता है।"
+      }
+    },
+    {
+      "id": "wt1-m02",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If z = (1 + i)/(1 − i), where i = √−1, then z²⁰²⁶ is equal to:",
+        "hi": "यदि z = (1 + i)/(1 − i), जहाँ i = √−1, तो z²⁰²⁶ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1",
+            "hi": "1"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "−1",
+            "hi": "−1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "i",
+            "hi": "i"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "−i",
+            "hi": "−i"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Multiply numerator and denominator by the conjugate (1 + i): z = (1 + i)²/[(1 − i)(1 + i)].\n(1 + i)² = 1 + 2i + i² = 2i and (1 − i)(1 + i) = 1 − i² = 2.\nSo z = 2i/2 = i.\nPowers of i repeat every 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1.\n2026 = 4 × 506 + 2, so z²⁰²⁶ = i²⁰²⁶ = i² = −1.",
+        "hi": "अंश और हर को संयुग्मी (1 + i) से गुणा करें: z = (1 + i)²/[(1 − i)(1 + i)]।\n(1 + i)² = 1 + 2i + i² = 2i तथा (1 − i)(1 + i) = 1 − i² = 2।\nअतः z = 2i/2 = i।\ni की घातें हर 4 पर दोहराती हैं: i¹ = i, i² = −1, i³ = −i, i⁴ = 1।\n2026 = 4 × 506 + 2, अतः z²⁰²⁶ = i²⁰²⁶ = i² = −1।"
+      }
+    },
+    {
+      "id": "wt1-m03",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The 3rd term of an arithmetic progression is 7 and its 7th term is 19. The sum of its first 20 terms is:",
+        "hi": "एक समांतर श्रेढ़ी का तीसरा पद 7 और सातवाँ पद 19 है। इसके प्रथम 20 पदों का योग है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "590",
+            "hi": "590"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "610",
+            "hi": "610"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "570",
+            "hi": "570"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "600",
+            "hi": "600"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Let the first term be a and the common difference d.\na + 2d = 7 and a + 6d = 19.\nSubtracting: 4d = 12 → d = 3, and then a = 7 − 6 = 1.\nSₙ = (n/2)[2a + (n − 1)d], so S₂₀ = 10 × [2 + 19 × 3] = 10 × 59 = 590.",
+        "hi": "माना प्रथम पद a और सार्व अंतर d है।\na + 2d = 7 तथा a + 6d = 19।\nघटाने पर: 4d = 12 → d = 3, फिर a = 7 − 6 = 1।\nSₙ = (n/2)[2a + (n − 1)d], अतः S₂₀ = 10 × [2 + 19 × 3] = 10 × 59 = 590।"
+      }
+    },
+    {
+      "id": "wt1-m04",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The coefficient of x⁴ in the expansion of (1 + 2x)⁶ is:",
+        "hi": "(1 + 2x)⁶ के प्रसार में x⁴ का गुणांक है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "160",
+            "hi": "160"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "60",
+            "hi": "60"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "240",
+            "hi": "240"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "480",
+            "hi": "480"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "General term of (1 + 2x)⁶: Tᵣ₊₁ = ⁶Cᵣ (2x)ʳ = ⁶Cᵣ 2ʳ xʳ.\nFor x⁴ put r = 4: coefficient = ⁶C₄ × 2⁴.\n⁶C₄ = 15 and 2⁴ = 16.\nCoefficient = 15 × 16 = 240.\nTrap: 60 forgets to raise 2 to the power 4 (15 × 4).",
+        "hi": "(1 + 2x)⁶ का व्यापक पद: Tᵣ₊₁ = ⁶Cᵣ (2x)ʳ = ⁶Cᵣ 2ʳ xʳ।\nx⁴ के लिए r = 4 रखें: गुणांक = ⁶C₄ × 2⁴।\n⁶C₄ = 15 और 2⁴ = 16।\nगुणांक = 15 × 16 = 240।\nसावधानी: 2 की घात 4 न लेने पर (15 × 4) 60 आता है।"
+      }
+    },
+    {
+      "id": "wt1-m05",
+      "subject": "maths",
+      "chapter": "Matrices and Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Let A be a 3 × 3 matrix with |A| = 4. Then |adj(2A)| is equal to:",
+        "hi": "माना A एक 3 × 3 आव्यूह है जिसका |A| = 4 है। तब |adj(2A)| बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "256",
+            "hi": "256"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "64",
+            "hi": "64"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "512",
+            "hi": "512"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1024",
+            "hi": "1024"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Two standard results for an n × n matrix B: |kB| = kⁿ|B| and |adj B| = |B|ⁿ⁻¹.\nHere B = 2A and n = 3: |2A| = 2³ × |A| = 8 × 4 = 32.\n|adj(2A)| = |2A|³⁻¹ = 32² = 1024.\nTrap: 256 = (2 × 4)² comes from wrongly using |2A| = 2|A|.",
+        "hi": "n × n आव्यूह B के लिए दो मानक परिणाम: |kB| = kⁿ|B| तथा |adj B| = |B|ⁿ⁻¹।\nयहाँ B = 2A और n = 3: |2A| = 2³ × |A| = 8 × 4 = 32।\n|adj(2A)| = |2A|³⁻¹ = 32² = 1024।\nसावधानी: गलती से |2A| = 2|A| लेने पर 256 = (2 × 4)² आता है।"
+      }
+    },
+    {
+      "id": "wt1-m06",
+      "subject": "maths",
+      "chapter": "Limits and Derivatives",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "The value of lim (x → 0) of [(1 + x)^(1/x) − e] / x is:",
+        "hi": "lim (x → 0) [(1 + x)^(1/x) − e] / x का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "−e/2",
+            "hi": "−e/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "e/2",
+            "hi": "e/2"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "−e",
+            "hi": "−e"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "0",
+            "hi": "0"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Write (1 + x)^(1/x) = e^(ln(1 + x)/x).\nExpand: ln(1 + x) = x − x²/2 + x³/3 − …, so ln(1 + x)/x = 1 − x/2 + x²/3 − …\nTherefore (1 + x)^(1/x) = e × e^(−x/2 + x²/3 − …) = e(1 − x/2 + O(x²)).\nNumerator: (1 + x)^(1/x) − e = −(e/2)x + O(x²).\nDividing by x and letting x → 0: limit = −e/2.\nRemember this standard result — it appears often in JEE Main.",
+        "hi": "(1 + x)^(1/x) = e^(ln(1 + x)/x) लिखें।\nप्रसार: ln(1 + x) = x − x²/2 + x³/3 − …, अतः ln(1 + x)/x = 1 − x/2 + x²/3 − …\nइसलिए (1 + x)^(1/x) = e × e^(−x/2 + x²/3 − …) = e(1 − x/2 + O(x²))।\nअंश: (1 + x)^(1/x) − e = −(e/2)x + O(x²)।\nx से भाग देकर x → 0 करने पर: सीमा = −e/2।\nयह मानक परिणाम याद रखें — JEE मेन में अक्सर आता है।"
+      }
+    },
+    {
+      "id": "wt1-m07",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of the integral ∫₀^(π/2) sin x / (sin x + cos x) dx is:",
+        "hi": "समाकल ∫₀^(π/2) sin x / (sin x + cos x) dx का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "π/2",
+            "hi": "π/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "π/4",
+            "hi": "π/4"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "π/8",
+            "hi": "π/8"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1",
+            "hi": "1"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Let I = ∫₀^(π/2) sin x/(sin x + cos x) dx.\nUse the property ∫₀^a f(x) dx = ∫₀^a f(a − x) dx with a = π/2: sin(π/2 − x) = cos x and cos(π/2 − x) = sin x.\nSo I = ∫₀^(π/2) cos x/(cos x + sin x) dx.\nAdding the two forms: 2I = ∫₀^(π/2) (sin x + cos x)/(sin x + cos x) dx = ∫₀^(π/2) 1 dx = π/2.\nTherefore I = π/4.",
+        "hi": "माना I = ∫₀^(π/2) sin x/(sin x + cos x) dx।\nगुणधर्म ∫₀^a f(x) dx = ∫₀^a f(a − x) dx लगाएँ, a = π/2: sin(π/2 − x) = cos x और cos(π/2 − x) = sin x।\nअतः I = ∫₀^(π/2) cos x/(cos x + sin x) dx।\nदोनों रूपों को जोड़ने पर: 2I = ∫₀^(π/2) (sin x + cos x)/(sin x + cos x) dx = ∫₀^(π/2) 1 dx = π/2।\nअतः I = π/4।"
+      }
+    },
+    {
+      "id": "wt1-m08",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A bag contains 4 red and 6 black balls. A ball is drawn at random, its colour is noted, and it is returned to the bag together with 2 more balls of the same colour. A second ball is then drawn at random. The probability that the second ball is red is:",
+        "hi": "एक थैले में 4 लाल और 6 काली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है, उसका रंग नोट किया जाता है और उसे उसी रंग की 2 और गेंदों के साथ थैले में वापस डाल दिया जाता है। फिर यादृच्छया दूसरी गेंद निकाली जाती है। दूसरी गेंद के लाल होने की प्रायिकता है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1/3",
+            "hi": "1/3"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "7/15",
+            "hi": "7/15"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2/5",
+            "hi": "2/5"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3/10",
+            "hi": "3/10"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Use the theorem of total probability on the colour of the first ball.\nCase 1 — first ball red (probability 4/10): the bag then has 6 red, 6 black (12 balls), so P(second red) = 6/12.\nCase 2 — first ball black (probability 6/10): the bag then has 4 red, 8 black (12 balls), so P(second red) = 4/12.\nP(second red) = (4/10)(6/12) + (6/10)(4/12) = 24/120 + 24/120 = 48/120 = 2/5.\nInsight: the answer equals the original chance of red (4/10) — adding balls of the drawn colour does not change it on average.",
+        "hi": "पहली गेंद के रंग पर संपूर्ण प्रायिकता प्रमेय लगाएँ।\nस्थिति 1 — पहली गेंद लाल (प्रायिकता 4/10): तब थैले में 6 लाल, 6 काली (12 गेंदें), अतः P(दूसरी लाल) = 6/12।\nस्थिति 2 — पहली गेंद काली (प्रायिकता 6/10): तब थैले में 4 लाल, 8 काली (12 गेंदें), अतः P(दूसरी लाल) = 4/12।\nP(दूसरी लाल) = (4/10)(6/12) + (6/10)(4/12) = 24/120 + 24/120 = 48/120 = 2/5।\nअंतर्दृष्टि: उत्तर लाल की मूल प्रायिकता (4/10) के बराबर है — निकाले गए रंग की गेंदें जोड़ने से औसतन यह नहीं बदलती।"
+      }
+    },
+    {
+      "id": "wt1-m09",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "difficulty": "medium",
+      "type": "numerical",
+      "question": {
+        "en": "The area (in square units) of the parallelogram whose adjacent sides are given by the vectors a = î + 2ĵ + 2k̂ and b = 2î + ĵ − 2k̂ is ______.",
+        "hi": "उस समांतर चतुर्भुज का क्षेत्रफल (वर्ग इकाई में) ______ है जिसकी आसन्न भुजाएँ सदिश a = î + 2ĵ + 2k̂ और b = 2î + ĵ − 2k̂ हैं।"
+      },
+      "correctAnswer": 9,
+      "solution": {
+        "en": "Area of a parallelogram with adjacent sides a and b = |a × b|.\na × b = î(2 × (−2) − 2 × 1) − ĵ(1 × (−2) − 2 × 2) + k̂(1 × 1 − 2 × 2) = −6î + 6ĵ − 3k̂.\n|a × b| = √(36 + 36 + 9) = √81 = 9.\nQuick check: a · b = 2 + 2 − 4 = 0, so a ⊥ b and the figure is a rectangle with sides |a| = 3 and |b| = 3 → area = 9 ✓.\nAnswer: 9",
+        "hi": "आसन्न भुजाओं a और b वाले समांतर चतुर्भुज का क्षेत्रफल = |a × b|।\na × b = î(2 × (−2) − 2 × 1) − ĵ(1 × (−2) − 2 × 2) + k̂(1 × 1 − 2 × 2) = −6î + 6ĵ − 3k̂।\n|a × b| = √(36 + 36 + 9) = √81 = 9।\nत्वरित जाँच: a · b = 2 + 2 − 4 = 0, अतः a ⊥ b और आकृति आयत है जिसकी भुजाएँ |a| = 3 और |b| = 3 → क्षेत्रफल = 9 ✓।\nउत्तर: 9"
+      }
+    },
+    {
+      "id": "wt1-m10",
+      "subject": "maths",
+      "chapter": "Application of Integrals",
+      "difficulty": "medium",
+      "type": "numerical",
+      "question": {
+        "en": "The area of the region bounded by the curve y = x² and the line y = 4 is A square units. The value of 3A is ______.",
+        "hi": "वक्र y = x² और रेखा y = 4 से घिरे क्षेत्र का क्षेत्रफल A वर्ग इकाई है। 3A का मान ______ है।"
+      },
+      "correctAnswer": 32,
+      "solution": {
+        "en": "Points of intersection: x² = 4 → x = −2 and x = 2.\nBetween them the line y = 4 lies above the parabola, so A = ∫₋₂² (4 − x²) dx.\nThe integrand is even: A = 2∫₀² (4 − x²) dx = 2[4x − x³/3]₀² = 2(8 − 8/3) = 2 × 16/3 = 32/3.\n3A = 32.\nShortcut: the region between a parabola and a chord is 2/3 of the enclosing rectangle: (2/3) × (4 × 4) = 32/3 ✓.\nAnswer: 32",
+        "hi": "प्रतिच्छेद बिंदु: x² = 4 → x = −2 और x = 2।\nइनके बीच रेखा y = 4 परवलय के ऊपर है, अतः A = ∫₋₂² (4 − x²) dx।\nसमाकल्य सम फलन है: A = 2∫₀² (4 − x²) dx = 2[4x − x³/3]₀² = 2(8 − 8/3) = 2 × 16/3 = 32/3।\n3A = 32।\nशॉर्टकट: परवलय और जीवा के बीच का क्षेत्र घेरने वाले आयत का 2/3 होता है: (2/3) × (4 × 4) = 32/3 ✓।\nउत्तर: 32"
+      }
+    }
+  ]
+}
