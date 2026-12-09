@@ -1,0 +1,2610 @@
+{
+  "id": "wt-2026-12-13",
+  "number": 1,
+  "kind": "full",
+  "title": {
+    "en": "Weekly Test #1 · Full NTA Mock",
+    "hi": "साप्ताहिक टेस्ट #1 · फुल NTA मॉक"
+  },
+  "durationMin": 180,
+  "marking": {
+    "mcq": {
+      "correct": 4,
+      "wrong": -1
+    },
+    "numerical": {
+      "correct": 4,
+      "wrong": -1
+    }
+  },
+  "sections": [
+    {
+      "subject": "physics",
+      "name": {
+        "en": "Physics",
+        "hi": "भौतिकी"
+      }
+    },
+    {
+      "subject": "chemistry",
+      "name": {
+        "en": "Chemistry",
+        "hi": "रसायन विज्ञान"
+      }
+    },
+    {
+      "subject": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "wf1-p01",
+      "subject": "physics",
+      "chapter": "Units and Measurements",
+      "type": "mcq",
+      "question": {
+        "en": "The acceleration due to gravity is found using a simple pendulum from g = 4π²L/T². If the length L is measured with 1% error and the time period T with 2% error, the maximum percentage error in g is:",
+        "hi": "सरल लोलक से गुरुत्वीय त्वरण g = 4π²L/T² द्वारा ज्ञात किया जाता है। यदि लंबाई L के मापन में 1% और आवर्तकाल T के मापन में 2% त्रुटि है, तो g में अधिकतम प्रतिशत त्रुटि है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3%",
+            "hi": "3%"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "5%",
+            "hi": "5%"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4%",
+            "hi": "4%"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1%",
+            "hi": "1%"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p02",
+      "subject": "physics",
+      "chapter": "Motion in a Plane",
+      "type": "mcq",
+      "question": {
+        "en": "A projectile is launched such that its maximum height is equal to its horizontal range. The angle of projection with the horizontal is:",
+        "hi": "एक प्रक्षेप्य को इस प्रकार फेंका जाता है कि उसकी अधिकतम ऊँचाई उसकी क्षैतिज परास के बराबर हो। क्षैतिज से प्रक्षेपण कोण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "45°",
+            "hi": "45°"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "tan⁻¹(2)",
+            "hi": "tan⁻¹(2)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "tan⁻¹(4)",
+            "hi": "tan⁻¹(4)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "tan⁻¹(1/4)",
+            "hi": "tan⁻¹(1/4)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p03",
+      "subject": "physics",
+      "chapter": "Motion in a Plane",
+      "type": "mcq",
+      "question": {
+        "en": "A particle moves in a circle of radius 2 m. Its speed increases at a constant rate of 3 m/s². At the instant its speed is 4 m/s, the magnitude of its net acceleration is:",
+        "hi": "एक कण 2 m त्रिज्या के वृत्त में गति करता है। इसकी चाल 3 m/s² की नियत दर से बढ़ रही है। जिस क्षण इसकी चाल 4 m/s है, उस क्षण इसके कुल त्वरण का परिमाण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "√73 m/s²",
+            "hi": "√73 m/s²"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "11 m/s²",
+            "hi": "11 m/s²"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "8 m/s²",
+            "hi": "8 m/s²"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5 m/s²",
+            "hi": "5 m/s²"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p04",
+      "subject": "physics",
+      "chapter": "Laws of Motion",
+      "type": "mcq",
+      "question": {
+        "en": "A 5 kg block rests on a rough horizontal floor (μs = 0.4, μk = 0.3). A horizontal force of 15 N is applied on it. The frictional force acting on the block is: (g = 10 m/s²)",
+        "hi": "5 kg का एक गुटका खुरदरे क्षैतिज फ़र्श पर रखा है (μs = 0.4, μk = 0.3)। इस पर 15 N का क्षैतिज बल लगाया जाता है। गुटके पर लगने वाला घर्षण बल है: (g = 10 m/s²)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "20 N",
+            "hi": "20 N"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "0 N",
+            "hi": "0 N"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "15 N, kinetic",
+            "hi": "15 N, गतिज"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "15 N, static",
+            "hi": "15 N, स्थैतिक"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p05",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "type": "mcq",
+      "question": {
+        "en": "A block of mass 2 kg moving at 4 m/s on a smooth horizontal surface hits a light spring of spring constant 800 N/m. The maximum compression of the spring is:",
+        "hi": "चिकनी क्षैतिज सतह पर 4 m/s से गतिमान 2 kg द्रव्यमान का गुटका 800 N/m स्प्रिंग नियतांक वाली एक हल्की स्प्रिंग से टकराता है। स्प्रिंग का अधिकतम संपीडन है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "0.1 m",
+            "hi": "0.1 m"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "0.2 m",
+            "hi": "0.2 m"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "0.4 m",
+            "hi": "0.4 m"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "0.02 m",
+            "hi": "0.02 m"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p06",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "type": "mcq",
+      "question": {
+        "en": "A ball of mass m moving with speed v makes a head-on elastic collision with a stationary ball of mass 2m. The fraction of the initial kinetic energy transferred to the heavier ball is:",
+        "hi": "चाल v से गतिमान m द्रव्यमान की एक गेंद 2m द्रव्यमान की स्थिर गेंद से सीधी (आमने-सामने) प्रत्यास्थ टक्कर करती है। प्रारंभिक गतिज ऊर्जा का कितना भाग भारी गेंद को स्थानांतरित होता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "8/9",
+            "hi": "8/9"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1/9",
+            "hi": "1/9"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2/3",
+            "hi": "2/3"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/3",
+            "hi": "1/3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p07",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "type": "mcq",
+      "question": {
+        "en": "A uniform rod of length L is hinged at one end and held horizontal. It is released from rest. Its angular speed when it becomes vertical is:",
+        "hi": "L लंबाई की एक समरूप छड़ एक सिरे पर कब्ज़े से जुड़ी है और क्षैतिज रखी गई है। इसे विराम से छोड़ा जाता है। ऊर्ध्वाधर होने पर इसकी कोणीय चाल है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "√(g/L)",
+            "hi": "√(g/L)"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "√(2g/L)",
+            "hi": "√(2g/L)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "√(3g/L)",
+            "hi": "√(3g/L)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "√(6g/L)",
+            "hi": "√(6g/L)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p08",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "type": "mcq",
+      "question": {
+        "en": "If the radius of a planet's circular orbit around the Sun were made 4 times larger, its time period of revolution would become:",
+        "hi": "यदि सूर्य के चारों ओर किसी ग्रह की वृत्ताकार कक्षा की त्रिज्या 4 गुना कर दी जाए, तो उसका परिक्रमण काल हो जाएगा:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "4 times",
+            "hi": "4 गुना"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "16 times",
+            "hi": "16 गुना"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2 times",
+            "hi": "2 गुना"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "8 times",
+            "hi": "8 गुना"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p09",
+      "subject": "physics",
+      "chapter": "Semiconductor Electronics",
+      "type": "mcq",
+      "question": {
+        "en": "The output of a two-input NOR gate is 1 (HIGH) only when:",
+        "hi": "दो-निवेशी NOR गेट का निर्गत 1 (HIGH) केवल तब होता है जब:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "both inputs are 0",
+            "hi": "दोनों निवेश 0 हों"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "both inputs are 1",
+            "hi": "दोनों निवेश 1 हों"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "exactly one input is 1",
+            "hi": "ठीक एक निवेश 1 हो"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "at least one input is 1",
+            "hi": "कम से कम एक निवेश 1 हो"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p10",
+      "subject": "physics",
+      "chapter": "Mechanical Properties of Fluids",
+      "type": "mcq",
+      "question": {
+        "en": "Eight identical rain drops, each falling with terminal velocity v, coalesce to form one big drop. The terminal velocity of the big drop is:",
+        "hi": "आठ एकसमान वर्षा की बूँदें, जिनमें से प्रत्येक सीमांत वेग v से गिर रही है, मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का सीमांत वेग है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2v",
+            "hi": "2v"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4v",
+            "hi": "4v"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "8v",
+            "hi": "8v"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "v",
+            "hi": "v"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p11",
+      "subject": "physics",
+      "chapter": "Kinetic Theory",
+      "type": "mcq",
+      "question": {
+        "en": "At what temperature will the rms speed of oxygen (O₂) molecules be equal to the rms speed of hydrogen (H₂) molecules at 300 K?",
+        "hi": "किस ताप पर ऑक्सीजन (O₂) अणुओं की वर्ग-माध्य-मूल (rms) चाल, 300 K पर हाइड्रोजन (H₂) अणुओं की rms चाल के बराबर होगी?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "600 K",
+            "hi": "600 K"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1200 K",
+            "hi": "1200 K"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4800 K",
+            "hi": "4800 K"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "2400 K",
+            "hi": "2400 K"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p12",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "type": "mcq",
+      "question": {
+        "en": "A particle executes simple harmonic motion with amplitude A. When its displacement from the mean position is A/2, the ratio of its kinetic energy to potential energy is:",
+        "hi": "एक कण A आयाम से सरल आवर्त गति करता है। जब माध्य स्थिति से इसका विस्थापन A/2 है, तब इसकी गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1 : 3",
+            "hi": "1 : 3"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1 : 1",
+            "hi": "1 : 1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2 : 1",
+            "hi": "2 : 1"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3 : 1",
+            "hi": "3 : 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p13",
+      "subject": "physics",
+      "chapter": "Waves",
+      "type": "mcq",
+      "question": {
+        "en": "A string of length 1 m is fixed at both ends. The speed of transverse waves on it is 200 m/s. The frequency of its third harmonic is:",
+        "hi": "1 m लंबी एक डोरी दोनों सिरों पर बँधी है। इस पर अनुप्रस्थ तरंगों की चाल 200 m/s है। इसकी तीसरी संनादी की आवृत्ति है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "300 Hz",
+            "hi": "300 Hz"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "100 Hz",
+            "hi": "100 Hz"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "600 Hz",
+            "hi": "600 Hz"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "200 Hz",
+            "hi": "200 Hz"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p14",
+      "subject": "physics",
+      "chapter": "Electric Charges and Fields",
+      "type": "mcq",
+      "question": {
+        "en": "A point charge q is placed at the centre of a cube. The electric flux through any one face of the cube is:",
+        "hi": "एक बिंदु आवेश q एक घन के केंद्र पर रखा है। घन के किसी एक फलक से गुज़रने वाला विद्युत फ्लक्स है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "q/ε₀",
+            "hi": "q/ε₀"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "q/(6ε₀)",
+            "hi": "q/(6ε₀)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "q/(8ε₀)",
+            "hi": "q/(8ε₀)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "6q/ε₀",
+            "hi": "6q/ε₀"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p15",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "type": "mcq",
+      "question": {
+        "en": "In a metre bridge, an unknown resistance X is in the left gap and a 60 Ω resistor is in the right gap. The balance point is found at 40 cm from the left end. The value of X is:",
+        "hi": "एक मीटर सेतु में अज्ञात प्रतिरोध X बाएँ अंतराल में और 60 Ω का प्रतिरोधक दाएँ अंतराल में है। संतुलन बिंदु बाएँ सिरे से 40 cm पर मिलता है। X का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "90 Ω",
+            "hi": "90 Ω"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "24 Ω",
+            "hi": "24 Ω"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "40 Ω",
+            "hi": "40 Ω"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "60 Ω",
+            "hi": "60 Ω"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p16",
+      "subject": "physics",
+      "chapter": "Moving Charges and Magnetism",
+      "type": "mcq",
+      "question": {
+        "en": "A proton and an alpha particle enter a uniform magnetic field perpendicular to it with the SAME kinetic energy. The ratio of the radii of their circular paths (r_proton : r_alpha) is:",
+        "hi": "एक प्रोटॉन और एक ऐल्फ़ा कण समान गतिज ऊर्जा के साथ एकसमान चुंबकीय क्षेत्र में उसके लंबवत प्रवेश करते हैं। उनके वृत्तीय पथों की त्रिज्याओं का अनुपात (r_प्रोटॉन : r_ऐल्फ़ा) है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1 : 2",
+            "hi": "1 : 2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2 : 1",
+            "hi": "2 : 1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "1 : √2",
+            "hi": "1 : √2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1 : 1",
+            "hi": "1 : 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p17",
+      "subject": "physics",
+      "chapter": "Alternating Current",
+      "type": "mcq",
+      "question": {
+        "en": "A series LCR circuit with R = 10 Ω, X_L = 30 Ω and X_C = 20 Ω is connected to a 100 V (rms) AC source. The average power dissipated in the circuit is:",
+        "hi": "R = 10 Ω, X_L = 30 Ω और X_C = 20 Ω वाले एक श्रेणी LCR परिपथ को 100 V (rms) AC स्रोत से जोड़ा जाता है। परिपथ में क्षयित औसत शक्ति है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "500 W",
+            "hi": "500 W"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1000 W",
+            "hi": "1000 W"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "250 W",
+            "hi": "250 W"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "707 W",
+            "hi": "707 W"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p18",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "type": "mcq",
+      "question": {
+        "en": "A convex lens of focal length 20 cm is placed in contact with a concave lens of focal length 30 cm. The combination behaves as:",
+        "hi": "20 cm फोकस दूरी के उत्तल लेंस को 30 cm फोकस दूरी के अवतल लेंस के संपर्क में रखा जाता है। यह संयोजन किस प्रकार व्यवहार करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "a diverging lens of focal length 60 cm",
+            "hi": "60 cm फोकस दूरी का अपसारी लेंस"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "a converging lens of focal length 60 cm",
+            "hi": "60 cm फोकस दूरी का अभिसारी लेंस"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "a converging lens of focal length 12 cm",
+            "hi": "12 cm फोकस दूरी का अभिसारी लेंस"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "a diverging lens of focal length 12 cm",
+            "hi": "12 cm फोकस दूरी का अपसारी लेंस"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p19",
+      "subject": "physics",
+      "chapter": "Wave Optics",
+      "type": "mcq",
+      "question": {
+        "en": "In Young's double-slit experiment, λ = 600 nm, slit separation d = 0.5 mm and screen distance D = 1 m. If the whole apparatus is immersed in water (refractive index 4/3), the new fringe width is:",
+        "hi": "यंग के द्वि-झिरी प्रयोग में λ = 600 nm, झिरियों के बीच दूरी d = 0.5 mm और पर्दे की दूरी D = 1 m है। यदि पूरा उपकरण जल (अपवर्तनांक 4/3) में डुबो दिया जाए, तो नई फ्रिंज चौड़ाई है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1.2 mm",
+            "hi": "1.2 mm"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1.6 mm",
+            "hi": "1.6 mm"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "0.9 mm",
+            "hi": "0.9 mm"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "0.45 mm",
+            "hi": "0.45 mm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p20",
+      "subject": "physics",
+      "chapter": "Atoms",
+      "type": "mcq",
+      "question": {
+        "en": "The ratio of the wavelength of the first line of the Lyman series to that of the first line of the Balmer series in the hydrogen spectrum is:",
+        "hi": "हाइड्रोजन स्पेक्ट्रम में लाइमन श्रेणी की पहली रेखा की तरंगदैर्ध्य और बामर श्रेणी की पहली रेखा की तरंगदैर्ध्य का अनुपात है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "27 : 5",
+            "hi": "27 : 5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4 : 9",
+            "hi": "4 : 9"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "3 : 4",
+            "hi": "3 : 4"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5 : 27",
+            "hi": "5 : 27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-p21",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "type": "numerical",
+      "question": {
+        "en": "A Carnot engine has an efficiency of 40% when its sink is at 300 K. The temperature of its source (in K) is ______.",
+        "hi": "एक कार्नो इंजन की दक्षता 40% है जब इसका अभिगम (सिंक) 300 K पर है। इसके स्रोत का ताप (K में) ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-p22",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "type": "numerical",
+      "question": {
+        "en": "Three capacitors of capacitance 2 μF, 3 μF and 6 μF are connected in series to a 12 V battery. The charge (in μC) on the 3 μF capacitor is ______.",
+        "hi": "2 μF, 3 μF और 6 μF धारिता वाले तीन संधारित्र श्रेणी क्रम में 12 V बैटरी से जुड़े हैं। 3 μF संधारित्र पर आवेश (μC में) ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-p23",
+      "subject": "physics",
+      "chapter": "Electric Charges and Fields",
+      "type": "numerical",
+      "question": {
+        "en": "Point charges +4 μC and −1 μC are placed 3 cm apart on a line. The electric field is zero at a point on this line at a distance of ______ cm from the +4 μC charge.",
+        "hi": "+4 μC और −1 μC के बिंदु आवेश एक रेखा पर 3 cm की दूरी पर रखे हैं। इस रेखा पर +4 μC आवेश से ______ cm दूरी पर स्थित बिंदु पर विद्युत क्षेत्र शून्य है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-p24",
+      "subject": "physics",
+      "chapter": "Nuclei",
+      "type": "numerical",
+      "question": {
+        "en": "The half-life of a radioactive isotope is 10 days. The time (in days) after which its activity falls to 1/16 of the initial value is ______.",
+        "hi": "एक रेडियोऐक्टिव समस्थानिक की अर्धायु 10 दिन है। कितने समय (दिनों में) के बाद इसकी सक्रियता प्रारंभिक मान की 1/16 रह जाएगी? ______"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-p25",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "type": "numerical",
+      "question": {
+        "en": "The moment of inertia of a uniform disc of mass 2 kg and radius 0.5 m about an axis passing through a point on its rim and perpendicular to its plane is x × 10⁻² kg m². The value of x is ______.",
+        "hi": "2 kg द्रव्यमान और 0.5 m त्रिज्या वाली एक समरूप चकती का, उसकी परिधि के किसी बिंदु से गुज़रने वाली और उसके तल के लंबवत अक्ष के परितः जड़त्व आघूर्ण x × 10⁻² kg m² है। x का मान ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-c01",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "type": "mcq",
+      "question": {
+        "en": "An organic compound contains 40% carbon, 6.67% hydrogen and the rest oxygen (by mass). Its empirical formula is:",
+        "hi": "एक कार्बनिक यौगिक में द्रव्यमान के अनुसार 40% कार्बन, 6.67% हाइड्रोजन और शेष ऑक्सीजन है। इसका मूलानुपाती सूत्र है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "CH₂O",
+            "hi": "CH₂O"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "CHO",
+            "hi": "CHO"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "CH₃O",
+            "hi": "CH₃O"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "C₂H₄O",
+            "hi": "C₂H₄O"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c02",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "type": "mcq",
+      "question": {
+        "en": "An electron and a proton have the same kinetic energy. The ratio of their de Broglie wavelengths (λ_electron/λ_proton) is: (mₑ = mass of electron, mₚ = mass of proton)",
+        "hi": "एक इलेक्ट्रॉन और एक प्रोटॉन की गतिज ऊर्जा समान है। उनकी दे ब्रॉग्ली तरंगदैर्ध्यों का अनुपात (λ_इलेक्ट्रॉन/λ_प्रोटॉन) है: (mₑ = इलेक्ट्रॉन का द्रव्यमान, mₚ = प्रोटॉन का द्रव्यमान)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "mₑ/mₚ",
+            "hi": "mₑ/mₚ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "√(mₚ/mₑ)",
+            "hi": "√(mₚ/mₑ)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "mₚ/mₑ",
+            "hi": "mₚ/mₑ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "√(mₑ/mₚ)",
+            "hi": "√(mₑ/mₚ)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c03",
+      "subject": "chemistry",
+      "chapter": "Classification of Elements and Periodicity",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of first ionisation enthalpy is:",
+        "hi": "प्रथम आयनन एन्थैल्पी का सही क्रम है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "B < C < N < O",
+            "hi": "B < C < N < O"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "C < B < O < N",
+            "hi": "C < B < O < N"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "B < C < O < N",
+            "hi": "B < C < O < N"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "O < N < C < B",
+            "hi": "O < N < C < B"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "type": "mcq",
+      "question": {
+        "en": "The hybridisation of Xe and the shape of XeF₄ are, respectively:",
+        "hi": "XeF₄ में Xe का संकरण और XeF₄ की आकृति क्रमशः हैं:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "sp³, tetrahedral",
+            "hi": "sp³, चतुष्फलकीय"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "sp³d, see-saw",
+            "hi": "sp³d, सी-सॉ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "sp³d², octahedral",
+            "hi": "sp³d², अष्टफलकीय"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "sp³d², square planar",
+            "hi": "sp³d², वर्ग समतलीय"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c05",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following species has a bond order of 2.5 and is paramagnetic?",
+        "hi": "निम्नलिखित में से किस स्पीशीज़ की आबंध कोटि 2.5 है और वह अनुचुंबकीय है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "O₂⁺",
+            "hi": "O₂⁺"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "O₂",
+            "hi": "O₂"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "O₂²⁻",
+            "hi": "O₂²⁻"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "N₂",
+            "hi": "N₂"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c06",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "type": "mcq",
+      "question": {
+        "en": "Given: C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ mol⁻¹ and CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ mol⁻¹. The standard enthalpy of formation of CO(g) is:",
+        "hi": "दिया है: C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ mol⁻¹ तथा CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ mol⁻¹। CO(g) की मानक संभवन एन्थैल्पी है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "−676.5 kJ mol⁻¹",
+            "hi": "−676.5 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "−110.5 kJ mol⁻¹",
+            "hi": "−110.5 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "+110.5 kJ mol⁻¹",
+            "hi": "+110.5 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "−283.0 kJ mol⁻¹",
+            "hi": "−283.0 kJ mol⁻¹"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c07",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "type": "mcq",
+      "question": {
+        "en": "For the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the relation between Kp and Kc is:",
+        "hi": "अभिक्रिया N₂(g) + 3H₂(g) ⇌ 2NH₃(g) के लिए Kp और Kc के बीच संबंध है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Kp = Kc(RT)²",
+            "hi": "Kp = Kc(RT)²"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kp = Kc",
+            "hi": "Kp = Kc"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Kp = Kc(RT)⁻²",
+            "hi": "Kp = Kc(RT)⁻²"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Kp = Kc(RT)⁻¹",
+            "hi": "Kp = Kc(RT)⁻¹"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c08",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following 0.1 molal aqueous solutions has the highest boiling point? (assume complete dissociation of electrolytes)",
+        "hi": "निम्नलिखित में से किस 0.1 मोलल जलीय विलयन का क्वथनांक सबसे अधिक है? (विद्युत-अपघट्यों का पूर्ण वियोजन मानें)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Glucose",
+            "hi": "ग्लूकोस"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "NaCl",
+            "hi": "NaCl"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "CaCl₂",
+            "hi": "CaCl₂"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "K₄[Fe(CN)₆]",
+            "hi": "K₄[Fe(CN)₆]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c09",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "type": "mcq",
+      "question": {
+        "en": "For the cell Zn | Zn²⁺(0.1 M) || Cu²⁺(0.01 M) | Cu, E°cell = 1.10 V. The emf of the cell at 298 K is approximately: (2.303RT/F = 0.059 V)",
+        "hi": "सेल Zn | Zn²⁺(0.1 M) || Cu²⁺(0.01 M) | Cu के लिए E°cell = 1.10 V है। 298 K पर सेल का विद्युत वाहक बल लगभग है: (2.303RT/F = 0.059 V)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "1.07 V",
+            "hi": "1.07 V"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1.13 V",
+            "hi": "1.13 V"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "1.10 V",
+            "hi": "1.10 V"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1.04 V",
+            "hi": "1.04 V"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c10",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "type": "mcq",
+      "question": {
+        "en": "The rate of a reaction doubles when the temperature is raised from 300 K to 310 K. The activation energy of the reaction is approximately: (R = 8.314 J K⁻¹ mol⁻¹, ln 2 = 0.693)",
+        "hi": "ताप 300 K से 310 K करने पर एक अभिक्रिया का वेग दोगुना हो जाता है। अभिक्रिया की सक्रियण ऊर्जा लगभग है: (R = 8.314 J K⁻¹ mol⁻¹, ln 2 = 0.693)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "26.8 kJ mol⁻¹",
+            "hi": "26.8 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "53.6 kJ mol⁻¹",
+            "hi": "53.6 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "107.2 kJ mol⁻¹",
+            "hi": "107.2 kJ mol⁻¹"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5.36 kJ mol⁻¹",
+            "hi": "5.36 kJ mol⁻¹"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c11",
+      "subject": "chemistry",
+      "chapter": "p-Block Elements",
+      "type": "mcq",
+      "question": {
+        "en": "The number of P–H bonds in hypophosphorous acid (H₃PO₂) is:",
+        "hi": "हाइपोफ़ॉस्फ़ोरस अम्ल (H₃PO₂) में P–H आबंधों की संख्या है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "0",
+            "hi": "0"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1",
+            "hi": "1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2",
+            "hi": "2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3",
+            "hi": "3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c12",
+      "subject": "chemistry",
+      "chapter": "d- and f-Block Elements",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following ions is colourless in aqueous solution?",
+        "hi": "निम्नलिखित में से कौन-सा आयन जलीय विलयन में रंगहीन है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Ti³⁺",
+            "hi": "Ti³⁺"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Cu²⁺",
+            "hi": "Cu²⁺"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "V³⁺",
+            "hi": "V³⁺"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Sc³⁺",
+            "hi": "Sc³⁺"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c13",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "type": "mcq",
+      "question": {
+        "en": "The total number of stereoisomers possible for the complex ion [Co(en)₂Cl₂]⁺ is: (en = ethylenediamine)",
+        "hi": "संकुल आयन [Co(en)₂Cl₂]⁺ के लिए संभव त्रिविम समावयवों की कुल संख्या है: (en = एथिलीनडाइऐमीन)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3",
+            "hi": "3"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2",
+            "hi": "2"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1",
+            "hi": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c14",
+      "subject": "chemistry",
+      "chapter": "Organic Chemistry – Some Basic Principles",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of stability of the following carbocations is:",
+        "hi": "निम्नलिखित कार्बोकैटायनों के स्थायित्व का सही क्रम है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "CH₃⁺ > CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺",
+            "hi": "CH₃⁺ > CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "(CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺",
+            "hi": "(CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "(CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃CH₂⁺ > CH₃⁺",
+            "hi": "(CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃CH₂⁺ > CH₃⁺"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "CH₃CH₂⁺ > CH₃⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺",
+            "hi": "CH₃CH₂⁺ > CH₃⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c15",
+      "subject": "chemistry",
+      "chapter": "Hydrocarbons",
+      "type": "mcq",
+      "question": {
+        "en": "Propene reacts with HBr in the presence of benzoyl peroxide. The major product is:",
+        "hi": "बेंज़ॉयल पेरॉक्साइड की उपस्थिति में प्रोपीन HBr से अभिक्रिया करता है। मुख्य उत्पाद है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2-Bromopropane",
+            "hi": "2-ब्रोमोप्रोपेन"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1,2-Dibromopropane",
+            "hi": "1,2-डाइब्रोमोप्रोपेन"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "1-Bromopropane",
+            "hi": "1-ब्रोमोप्रोपेन"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Propan-2-ol",
+            "hi": "प्रोपेन-2-ऑल"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c16",
+      "subject": "chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following undergoes an S_N2 reaction fastest?",
+        "hi": "निम्नलिखित में से कौन S_N2 अभिक्रिया सबसे तेज़ी से करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "(CH₃)₃CBr",
+            "hi": "(CH₃)₃CBr"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "(CH₃)₂CHBr",
+            "hi": "(CH₃)₂CHBr"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "CH₃CH₂Br",
+            "hi": "CH₃CH₂Br"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "CH₃Br",
+            "hi": "CH₃Br"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c17",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "type": "mcq",
+      "question": {
+        "en": "Phenol is heated with chloroform and aqueous NaOH, followed by acidification. The major product is:",
+        "hi": "फ़ीनॉल को क्लोरोफ़ॉर्म और जलीय NaOH के साथ गर्म करके फिर अम्लीकृत किया जाता है। मुख्य उत्पाद है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Salicylaldehyde (2-hydroxybenzaldehyde)",
+            "hi": "सैलिसिलऐल्डिहाइड (2-हाइड्रॉक्सीबेन्ज़ैल्डिहाइड)"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Salicylic acid",
+            "hi": "सैलिसिलिक अम्ल"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Benzaldehyde",
+            "hi": "बेन्ज़ैल्डिहाइड"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Chlorobenzene",
+            "hi": "क्लोरोबेन्ज़ीन"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c18",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following gives a positive iodoform test?",
+        "hi": "निम्नलिखित में से कौन आयोडोफ़ॉर्म परीक्षण धनात्मक देता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Methanol",
+            "hi": "मेथेनॉल"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Ethanol",
+            "hi": "एथेनॉल"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Propanal",
+            "hi": "प्रोपेनैल"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Pentan-3-one",
+            "hi": "पेन्टेन-3-ओन"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c19",
+      "subject": "chemistry",
+      "chapter": "Amines",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of basic strength of the following in aqueous solution is:",
+        "hi": "जलीय विलयन में निम्नलिखित के क्षारकीय सामर्थ्य का सही क्रम है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃",
+            "hi": "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "NH₃ > CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N",
+            "hi": "NH₃ > CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃",
+            "hi": "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "CH₃NH₂ > (CH₃)₂NH > NH₃ > (CH₃)₃N",
+            "hi": "CH₃NH₂ > (CH₃)₂NH > NH₃ > (CH₃)₃N"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c20",
+      "subject": "chemistry",
+      "chapter": "Biomolecules",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is a non-reducing sugar?",
+        "hi": "निम्नलिखित में से कौन-सी अनपचायी (non-reducing) शर्करा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Glucose",
+            "hi": "ग्लूकोस"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Maltose",
+            "hi": "माल्टोस"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Lactose",
+            "hi": "लैक्टोस"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Sucrose",
+            "hi": "सुक्रोस"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-c21",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "type": "numerical",
+      "question": {
+        "en": "4 g of NaOH is dissolved in water to make 250 mL of solution. The molarity of the solution is x × 10⁻¹ M. The value of x is ______. (Molar mass of NaOH = 40 g mol⁻¹)",
+        "hi": "4 g NaOH को जल में घोलकर 250 mL विलयन बनाया जाता है। विलयन की मोलरता x × 10⁻¹ M है। x का मान ______ है। (NaOH का मोलर द्रव्यमान = 40 g mol⁻¹)"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-c22",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "type": "numerical",
+      "question": {
+        "en": "In a sample of hydrogen atoms, electrons fall from the n = 5 level to the ground state. The maximum number of different spectral lines that can be observed is ______.",
+        "hi": "हाइड्रोजन परमाणुओं के एक नमूने में इलेक्ट्रॉन n = 5 स्तर से मूल अवस्था में आते हैं। देखी जा सकने वाली भिन्न स्पेक्ट्रमी रेखाओं की अधिकतम संख्या ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-c23",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "type": "numerical",
+      "question": {
+        "en": "2 mol of an ideal gas expand isothermally and reversibly at 300 K from 10 L to 100 L. The magnitude of work done by the gas, to the nearest integer in kJ, is ______. (R = 8.314 J K⁻¹ mol⁻¹, log 10 = 1)",
+        "hi": "एक आदर्श गैस के 2 mol, 300 K पर समतापीय और उत्क्रमणीय रूप से 10 L से 100 L तक प्रसारित होते हैं। गैस द्वारा किए गए कार्य का परिमाण, निकटतम पूर्णांक kJ में, ______ है। (R = 8.314 J K⁻¹ mol⁻¹, log 10 = 1)"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-c24",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "type": "numerical",
+      "question": {
+        "en": "100 mL of 0.1 M HCl is mixed with 100 mL of 0.08 M NaOH. The pH of the resulting solution is ______.",
+        "hi": "0.1 M HCl के 100 mL को 0.08 M NaOH के 100 mL के साथ मिलाया जाता है। परिणामी विलयन का pH ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-c25",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "type": "numerical",
+      "question": {
+        "en": "A current of 2 A is passed through aqueous CuSO₄ solution for 965 s. The mass of copper deposited at the cathode (in mg) is ______. (Atomic mass of Cu = 63.5 g mol⁻¹, F = 96500 C mol⁻¹)",
+        "hi": "जलीय CuSO₄ विलयन में 965 s तक 2 A धारा प्रवाहित की जाती है। कैथोड पर निक्षेपित कॉपर का द्रव्यमान (mg में) ______ है। (Cu का परमाणु द्रव्यमान = 63.5 g mol⁻¹, F = 96500 C mol⁻¹)"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-m01",
+      "subject": "maths",
+      "chapter": "Sets, Relations and Functions",
+      "type": "mcq",
+      "question": {
+        "en": "The number of relations that can be defined on a set A having 3 elements is:",
+        "hi": "3 अवयवों वाले समुच्चय A पर परिभाषित किए जा सकने वाले संबंधों की संख्या है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "512",
+            "hi": "512"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "64",
+            "hi": "64"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "9",
+            "hi": "9"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "729",
+            "hi": "729"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m02",
+      "subject": "maths",
+      "chapter": "Sets, Relations and Functions",
+      "type": "mcq",
+      "question": {
+        "en": "The domain of the real function f(x) = √(x² − 5x + 6) is:",
+        "hi": "वास्तविक फलन f(x) = √(x² − 5x + 6) का प्रांत है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "[2, 3]",
+            "hi": "[2, 3]"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "(−∞, 2] ∪ [3, ∞)",
+            "hi": "(−∞, 2] ∪ [3, ∞)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "(2, 3)",
+            "hi": "(2, 3)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "(−∞, 2) ∪ (3, ∞)",
+            "hi": "(−∞, 2) ∪ (3, ∞)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m03",
+      "subject": "maths",
+      "chapter": "Trigonometric Functions",
+      "type": "mcq",
+      "question": {
+        "en": "If sin θ + cos θ = 1/5 and 0 < θ < π, then tan θ is equal to:",
+        "hi": "यदि sin θ + cos θ = 1/5 तथा 0 < θ < π, तो tan θ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "−3/4",
+            "hi": "−3/4"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4/3",
+            "hi": "4/3"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "−4/3",
+            "hi": "−4/3"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3/4",
+            "hi": "3/4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m04",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "mcq",
+      "question": {
+        "en": "The locus of the complex number z = x + iy satisfying |z − 2| = |z + 2i| is:",
+        "hi": "|z − 2| = |z + 2i| को संतुष्ट करने वाली सम्मिश्र संख्या z = x + iy का बिंदुपथ है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "a circle with centre (2, −2)",
+            "hi": "केंद्र (2, −2) वाला वृत्त"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "the line x − y = 0",
+            "hi": "रेखा x − y = 0"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "the line x + y = 2",
+            "hi": "रेखा x + y = 2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "the line x + y = 0",
+            "hi": "रेखा x + y = 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m05",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "mcq",
+      "question": {
+        "en": "The set of all real values of k for which both roots of the equation x² − 2kx + k² + k − 5 = 0 are real and less than 5 is:",
+        "hi": "k के उन सभी वास्तविक मानों का समुच्चय, जिनके लिए समीकरण x² − 2kx + k² + k − 5 = 0 के दोनों मूल वास्तविक और 5 से कम हों, है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "(−∞, 4)",
+            "hi": "(−∞, 4)"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "(4, 5]",
+            "hi": "(4, 5]"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "[5, ∞)",
+            "hi": "[5, ∞)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "(−∞, 5]",
+            "hi": "(−∞, 5]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m06",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "type": "mcq",
+      "question": {
+        "en": "The number of distinct arrangements of all the letters of the word JEEMAIN is:",
+        "hi": "शब्द JEEMAIN के सभी अक्षरों की भिन्न व्यवस्थाओं की संख्या है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5040",
+            "hi": "5040"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2520",
+            "hi": "2520"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "1260",
+            "hi": "1260"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "720",
+            "hi": "720"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m07",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "type": "mcq",
+      "question": {
+        "en": "The term independent of x in the expansion of (x² + 1/x)⁹ is:",
+        "hi": "(x² + 1/x)⁹ के प्रसार में x से स्वतंत्र पद है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "36",
+            "hi": "36"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "126",
+            "hi": "126"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "84",
+            "hi": "84"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "9",
+            "hi": "9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m08",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "type": "mcq",
+      "question": {
+        "en": "The sum of the infinite series 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + … is:",
+        "hi": "अनंत श्रेणी 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + … का योग है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2",
+            "hi": "2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "3",
+            "hi": "3"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "8",
+            "hi": "8"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m09",
+      "subject": "maths",
+      "chapter": "Straight Lines",
+      "type": "mcq",
+      "question": {
+        "en": "The distance between the parallel lines 3x + 4y = 5 and 6x + 8y = 25 is:",
+        "hi": "समांतर रेखाओं 3x + 4y = 5 और 6x + 8y = 25 के बीच की दूरी है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3/2",
+            "hi": "3/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "5/2",
+            "hi": "5/2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/2",
+            "hi": "1/2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m10",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "type": "mcq",
+      "question": {
+        "en": "The equation of the circle with centre (2, −3) which touches the x-axis is:",
+        "hi": "केंद्र (2, −3) वाले उस वृत्त का समीकरण जो x-अक्ष को स्पर्श करता है, है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "x² + y² − 4x + 6y + 9 = 0",
+            "hi": "x² + y² − 4x + 6y + 9 = 0"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "x² + y² − 4x + 6y + 4 = 0",
+            "hi": "x² + y² − 4x + 6y + 4 = 0"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "x² + y² + 4x − 6y + 4 = 0",
+            "hi": "x² + y² + 4x − 6y + 4 = 0"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "x² + y² − 4x + 6y = 0",
+            "hi": "x² + y² − 4x + 6y = 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m11",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "type": "mcq",
+      "question": {
+        "en": "The eccentricity of the ellipse 9x² + 25y² = 225 is:",
+        "hi": "दीर्घवृत्त 9x² + 25y² = 225 की उत्केंद्रता है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3/5",
+            "hi": "3/5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "5/4",
+            "hi": "5/4"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4/5",
+            "hi": "4/5"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "3/4",
+            "hi": "3/4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m12",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "type": "mcq",
+      "question": {
+        "en": "The length of the focal chord of the parabola y² = 8x which makes an angle of 45° with the x-axis is:",
+        "hi": "परवलय y² = 8x की उस नाभीय जीवा की लंबाई जो x-अक्ष से 45° का कोण बनाती है, है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "8",
+            "hi": "8"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "8√2",
+            "hi": "8√2"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "32",
+            "hi": "32"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "16",
+            "hi": "16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m13",
+      "subject": "maths",
+      "chapter": "Matrices and Determinants",
+      "type": "mcq",
+      "question": {
+        "en": "If A = [[1, 2], [3, 4]] (rows written in order) and I is the 2 × 2 identity matrix, then A⁻¹ is equal to:",
+        "hi": "यदि A = [[1, 2], [3, 4]] (पंक्तियाँ क्रम से लिखी गई हैं) और I, 2 × 2 तत्समक आव्यूह है, तो A⁻¹ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "(A − 5I)/2",
+            "hi": "(A − 5I)/2"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "(5I − A)/2",
+            "hi": "(5I − A)/2"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "(A + 5I)/2",
+            "hi": "(A + 5I)/2"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "2(A − 5I)",
+            "hi": "2(A − 5I)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m14",
+      "subject": "maths",
+      "chapter": "Matrices and Determinants",
+      "type": "mcq",
+      "question": {
+        "en": "The system of equations x + y + z = 1, x + 2y + 3z = 2, x + 3y + kz = 4 has NO solution when k equals:",
+        "hi": "समीकरण निकाय x + y + z = 1, x + 2y + 3z = 2, x + 3y + kz = 4 का कोई हल नहीं है जब k बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "3",
+            "hi": "3"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "6",
+            "hi": "6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m15",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "type": "mcq",
+      "question": {
+        "en": "The function f(x) = |x − 1| + |x − 2| is:",
+        "hi": "फलन f(x) = |x − 1| + |x − 2|:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "differentiable everywhere",
+            "hi": "सर्वत्र अवकलनीय है"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "not continuous at x = 1 and x = 2",
+            "hi": "x = 1 और x = 2 पर संतत नहीं है"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "continuous everywhere but not differentiable at exactly two points",
+            "hi": "सर्वत्र संतत है परंतु ठीक दो बिंदुओं पर अवकलनीय नहीं है"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "not differentiable at exactly one point",
+            "hi": "ठीक एक बिंदु पर अवकलनीय नहीं है"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m16",
+      "subject": "maths",
+      "chapter": "Application of Derivatives",
+      "type": "mcq",
+      "question": {
+        "en": "The maximum value of the function f(x) = x·e⁻ˣ for x > 0 is:",
+        "hi": "x > 0 के लिए फलन f(x) = x·e⁻ˣ का अधिकतम मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "e",
+            "hi": "e"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1",
+            "hi": "1"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2/e²",
+            "hi": "2/e²"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/e",
+            "hi": "1/e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m17",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "type": "mcq",
+      "question": {
+        "en": "∫ dx/(x² + 4x + 13) is equal to: (C is a constant of integration)",
+        "hi": "∫ dx/(x² + 4x + 13) बराबर है: (C समाकलन अचर है)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "(1/3) tan⁻¹((x + 2)/3) + C",
+            "hi": "(1/3) tan⁻¹((x + 2)/3) + C"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "tan⁻¹((x + 2)/3) + C",
+            "hi": "tan⁻¹((x + 2)/3) + C"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "(1/3) tan⁻¹((x − 2)/3) + C",
+            "hi": "(1/3) tan⁻¹((x − 2)/3) + C"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "(1/6) log|(x − 1)/(x + 5)| + C",
+            "hi": "(1/6) log|(x − 1)/(x + 5)| + C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m18",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "type": "mcq",
+      "question": {
+        "en": "The general solution of the differential equation dy/dx + y/x = x² (x > 0) is:",
+        "hi": "अवकल समीकरण dy/dx + y/x = x² (x > 0) का व्यापक हल है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "y = x³/3 + C/x",
+            "hi": "y = x³/3 + C/x"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "y = x³/4 + C/x",
+            "hi": "y = x³/4 + C/x"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "y = x³/4 + Cx",
+            "hi": "y = x³/4 + Cx"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "xy = x³/3 + C",
+            "hi": "xy = x³/3 + C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m19",
+      "subject": "maths",
+      "chapter": "Three Dimensional Geometry",
+      "type": "mcq",
+      "question": {
+        "en": "The angle between the planes 2x − y + z = 6 and x + y + 2z = 7 is:",
+        "hi": "समतलों 2x − y + z = 6 और x + y + 2z = 7 के बीच का कोण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "π/6",
+            "hi": "π/6"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "π/4",
+            "hi": "π/4"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "π/3",
+            "hi": "π/3"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "π/2",
+            "hi": "π/2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m20",
+      "subject": "maths",
+      "chapter": "Statistics",
+      "type": "mcq",
+      "question": {
+        "en": "The variance of the first 10 natural numbers is:",
+        "hi": "प्रथम 10 प्राकृत संख्याओं का प्रसरण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "9.25",
+            "hi": "9.25"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "5.5",
+            "hi": "5.5"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2.87",
+            "hi": "2.87"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "8.25",
+            "hi": "8.25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf1-m21",
+      "subject": "maths",
+      "chapter": "Limits and Derivatives",
+      "type": "numerical",
+      "question": {
+        "en": "If L = lim (x → ∞) (1 + 3/x)^(2x), then the value of ln L is ______.",
+        "hi": "यदि L = lim (x → ∞) (1 + 3/x)^(2x), तो ln L का मान ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-m22",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "type": "numerical",
+      "question": {
+        "en": "The value of ∫₀³ [x] dx, where [x] denotes the greatest integer less than or equal to x, is ______.",
+        "hi": "∫₀³ [x] dx का मान ______ है, जहाँ [x], x से छोटा या बराबर महत्तम पूर्णांक है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-m23",
+      "subject": "maths",
+      "chapter": "Probability",
+      "type": "numerical",
+      "question": {
+        "en": "Bag I contains 3 red and 2 black balls; Bag II contains 2 red and 3 black balls. A bag is chosen at random and a ball drawn from it is found to be red. If p is the probability that it was drawn from Bag I, then 10p is ______.",
+        "hi": "थैले I में 3 लाल और 2 काली गेंदें हैं; थैले II में 2 लाल और 3 काली गेंदें हैं। यादृच्छया एक थैला चुनकर उसमें से निकाली गई गेंद लाल पाई जाती है। यदि p इसके थैले I से निकाली जाने की प्रायिकता है, तो 10p ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-m24",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "type": "numerical",
+      "question": {
+        "en": "If |a| = 2, |b| = 3 and a · b = 3, then |a + b|² is equal to ______.",
+        "hi": "यदि |a| = 2, |b| = 3 और a · b = 3, तो |a + b|² बराबर ______ है।"
+      },
+      "options": []
+    },
+    {
+      "id": "wf1-m25",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "type": "numerical",
+      "question": {
+        "en": "The number of 4-digit numbers, divisible by 5, that can be formed using the digits 0, 1, 2, 3, 4, 5 without repetition is ______.",
+        "hi": "अंकों 0, 1, 2, 3, 4, 5 का बिना पुनरावृत्ति प्रयोग करके बनाई जा सकने वाली 5 से विभाज्य 4-अंकीय संख्याओं की संख्या ______ है।"
+      },
+      "options": []
+    }
+  ]
+}

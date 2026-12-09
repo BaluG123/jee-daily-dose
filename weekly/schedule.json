@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T06:08:25.522Z",
+  "updatedAt": "2026-12-09T06:50:29.786Z",
   "examDate": "2027-01-20T09:00:00+05:30",
   "examName": {
     "en": "JEE Main 2027 · Session 1",
@@ -8,12 +8,39 @@
   },
   "tests": [
     {
-      "id": "wt-2026-12-16",
+      "id": "wt-2026-12-13",
       "number": 1,
+      "kind": "full",
+      "title": {
+        "en": "Weekly Test #1 · Full NTA Mock",
+        "hi": "साप्ताहिक टेस्ट #1 · फुल NTA मॉक"
+      },
+      "subtitle": {
+        "en": "75 questions · 3 hours · 300 marks · NTA pattern",
+        "hi": "75 प्रश्न · 3 घंटे · 300 अंक · NTA पैटर्न"
+      },
+      "syllabus": {
+        "en": "Full syllabus (Class 11 + 12): Physics, Chemistry, Mathematics — every major chapter, exactly like JEE Main",
+        "hi": "पूरा पाठ्यक्रम (कक्षा 11 + 12): भौतिकी, रसायन, गणित — हर मुख्य अध्याय, बिल्कुल JEE मेन जैसा"
+      },
+      "durationMin": 180,
+      "questions": 75,
+      "maxMarks": 300,
+      "perSubject": {
+        "mcq": 20,
+        "numerical": 5
+      },
+      "opensAt": "2026-12-13T06:00:00+05:30",
+      "closesAt": "2026-12-13T23:59:00+05:30",
+      "resultAt": "2026-12-14T18:00:00+05:30"
+    },
+    {
+      "id": "wt-2026-12-16",
+      "number": 2,
       "kind": "mini",
       "title": {
-        "en": "Weekly Test #1 · Mini Mock",
-        "hi": "साप्ताहिक टेस्ट #1 · मिनी मॉक"
+        "en": "Weekly Test #2 · Mini Mock",
+        "hi": "साप्ताहिक टेस्ट #2 · मिनी मॉक"
       },
       "subtitle": {
         "en": "30 questions · 60 minutes · NTA pattern",
