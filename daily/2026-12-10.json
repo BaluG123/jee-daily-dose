@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-10",
+  "questions": [
+    {
+      "id": "dd-2026-12-10-01",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "An astronaut inside a satellite orbiting the Earth feels weightless because:",
+        "hi": "पृथ्वी की परिक्रमा कर रहे उपग्रह के अंदर एक अंतरिक्ष यात्री भारहीनता अनुभव करता है क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "There is no gravity at that height", "hi": "उस ऊँचाई पर गुरुत्व नहीं होता"}},
+        {"id": "B", "text": {"en": "The satellite is outside the Earth's atmosphere", "hi": "उपग्रह पृथ्वी के वायुमंडल से बाहर है"}},
+        {"id": "C", "text": {"en": "The centrifugal force exceeds gravity", "hi": "अपकेंद्री बल गुरुत्व से अधिक है"}},
+        {"id": "D", "text": {"en": "The astronaut and the satellite are both in free fall with the same acceleration", "hi": "अंतरिक्ष यात्री और उपग्रह दोनों समान त्वरण से मुक्त पतन में हैं"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Gravity at a few hundred km is still about 90% of its surface value — it is what keeps the satellite in orbit. Both astronaut and satellite fall towards the Earth with the same acceleration $g_h$, so the floor pushes on the astronaut with zero normal force. Weightlessness means zero apparent weight, not zero gravity. Revision points: (1) orbital speed $v_o = \\sqrt{\\frac{GM}{r}}$ does not depend on the satellite's mass; (2) a pendulum would not oscillate inside, but a spring balance still measures mass via oscillation; (3) the same feeling occurs in a freely falling lift; (4) on the Moon, objects are not weightless — they just weigh about $\\frac{1}{6}$ as much.",
+        "hi": "कुछ सौ km ऊँचाई पर गुरुत्व अब भी सतह के मान का लगभग 90% होता है — यही उपग्रह को कक्षा में बनाए रखता है। अंतरिक्ष यात्री और उपग्रह दोनों समान त्वरण $g_h$ से पृथ्वी की ओर गिरते हैं, अतः फ़र्श अंतरिक्ष यात्री पर शून्य अभिलंब बल लगाता है। भारहीनता का अर्थ शून्य आभासी भार है, शून्य गुरुत्व नहीं। पुनरावृत्ति बिंदु: (1) कक्षीय चाल $v_o = \\sqrt{\\frac{GM}{r}}$ उपग्रह के द्रव्यमान पर निर्भर नहीं करती; (2) अंदर लोलक दोलन नहीं करेगा, परंतु स्प्रिंग दोलन से द्रव्यमान मापा जा सकता है; (3) मुक्त रूप से गिरती लिफ़्ट में भी यही अनुभव होता है; (4) चंद्रमा पर वस्तुएँ भारहीन नहीं होतीं — उनका भार लगभग $\\frac{1}{6}$ होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-02",
+      "subject": "physics",
+      "chapter": "Wave Optics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "In Young's double-slit experiment, monochromatic light is replaced by white light. The pattern observed is:",
+        "hi": "यंग के द्वि-झिरी प्रयोग में एकवर्णी प्रकाश को श्वेत प्रकाश से बदल दिया जाता है। दिखाई देने वाला पैटर्न है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "All fringes white", "hi": "सभी फ्रिंजें श्वेत"}},
+        {"id": "B", "text": {"en": "A dark central fringe with coloured fringes", "hi": "रंगीन फ्रिंजों के साथ एक अदीप्त केंद्रीय फ्रिंज"}},
+        {"id": "C", "text": {"en": "A white central fringe surrounded by a few coloured fringes", "hi": "कुछ रंगीन फ्रिंजों से घिरी एक श्वेत केंद्रीय फ्रिंज"}},
+        {"id": "D", "text": {"en": "No fringes at all", "hi": "कोई फ्रिंज नहीं"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "At the centre, the path difference is zero for every wavelength, so all colours interfere constructively there — the central fringe is white. Elsewhere, fringe width $\\beta = \\frac{\\lambda D}{d}$ differs for each colour, so the fringes separate into colours (violet, with the smallest $\\lambda$, closest to the centre), and after a few orders they overlap into uniform white. Revision points: (1) this is how the central fringe is identified in experiments; (2) the first dark band is nearest the centre for violet; (3) covering one slit leaves only a single-slit diffraction pattern; (4) inserting a thin transparent sheet of thickness $t$ in one path shifts the whole pattern by $\\frac{(\\mu - 1)tD}{d}$ towards that slit, without changing fringe width.",
+        "hi": "केंद्र पर हर तरंगदैर्ध्य के लिए पथांतर शून्य होता है, अतः सभी रंग वहाँ संपोषी व्यतिकरण करते हैं — केंद्रीय फ्रिंज श्वेत होती है। अन्यत्र फ्रिंज चौड़ाई $\\beta = \\frac{\\lambda D}{d}$ प्रत्येक रंग के लिए भिन्न है, अतः फ्रिंजें रंगों में बँट जाती हैं (सबसे छोटे $\\lambda$ वाला बैंगनी केंद्र के सबसे निकट), और कुछ कोटियों के बाद वे अतिव्यापित होकर एकसमान श्वेत हो जाती हैं। पुनरावृत्ति बिंदु: (1) प्रयोगों में केंद्रीय फ्रिंज इसी से पहचानी जाती है; (2) प्रथम अदीप्त पट्टी बैंगनी के लिए केंद्र के सबसे निकट होती है; (3) एक झिरी ढकने पर केवल एकल-झिरी विवर्तन पैटर्न बचता है; (4) एक पथ में $t$ मोटाई की पतली पारदर्शी पट्टिका डालने से पूरा पैटर्न उस झिरी की ओर $\\frac{(\\mu - 1)tD}{d}$ खिसक जाता है, फ्रिंज चौड़ाई नहीं बदलती।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-03",
+      "subject": "physics",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The current in a coil of self-inductance 0.5 H falls steadily from 4 A to zero in 0.02 s. Find the magnitude of the average self-induced emf (in V).",
+        "hi": "0.5 H स्वप्रेरकत्व वाली एक कुंडली में धारा 0.02 s में 4 A से एकसमान रूप से शून्य हो जाती है। औसत स्वप्रेरित विद्युत वाहक बल का परिमाण (V में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 100,
+      "solution": {
+        "en": "$|\\varepsilon| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right| = 0.5 \\times \\frac{4}{0.02} = 100$ V — far larger than a typical supply voltage. By Lenz's law, the induced emf tries to keep the current flowing, i.e. it acts in the same direction as the original current. Revision points: (1) this is why switches spark when a circuit with a big inductor (motor, transformer) is broken; (2) energy stored before switching off: $\\frac{1}{2}LI^2 = 4$ J, which is dumped in the spark; (3) inductance opposes changes in current, like mass opposes changes in velocity (electrical inertia); (4) for a solenoid $L = \\frac{\\mu_0N^2A}{l}$, increased by an iron core.",
+        "hi": "$|\\varepsilon| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right| = 0.5 \\times \\frac{4}{0.02} = 100$ V — सामान्य आपूर्ति वोल्टता से कहीं अधिक। लेंज़ नियम से प्रेरित विद्युत वाहक बल धारा को बहते रहने देने का प्रयास करता है, अर्थात मूल धारा की ही दिशा में कार्य करता है। पुनरावृत्ति बिंदु: (1) इसी कारण बड़े प्रेरक (मोटर, ट्रांसफ़ॉर्मर) वाले परिपथ को तोड़ने पर स्विच में चिंगारी निकलती है; (2) बंद करने से पहले संचित ऊर्जा: $\\frac{1}{2}LI^2 = 4$ J, जो चिंगारी में मुक्त होती है; (3) प्रेरकत्व धारा परिवर्तन का विरोध करता है, जैसे द्रव्यमान वेग परिवर्तन का (विद्युत जड़त्व); (4) परिनालिका के लिए $L = \\frac{\\mu_0N^2A}{l}$, लोहे के क्रोड से बढ़ता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-04",
+      "subject": "chemistry",
+      "chapter": "p-Block Elements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which allotrope of carbon is a good conductor of electricity?",
+        "hi": "कार्बन का कौन-सा अपररूप विद्युत का अच्छा चालक है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Diamond", "hi": "हीरा"}},
+        {"id": "B", "text": {"en": "Graphite", "hi": "ग्रेफ़ाइट"}},
+        {"id": "C", "text": {"en": "Charcoal powder only", "hi": "केवल चारकोल चूर्ण"}},
+        {"id": "D", "text": {"en": "None of the allotropes", "hi": "कोई भी अपररूप नहीं"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "In graphite each carbon is sp² hybridised and bonded to three others in flat hexagonal layers. The fourth electron of each carbon is delocalised over the layer, so it can carry current within the layers. Revision points: (1) diamond is sp³ with all four electrons in σ bonds — an insulator and the hardest natural substance; (2) graphite layers are held by weak van der Waals forces, so they slide — used as a dry lubricant and in pencils; (3) fullerenes (C₆₀, 'buckyballs') are another allotrope with sp² carbons; (4) graphite is thermodynamically more stable than diamond, so it is the reference state ($\\Delta_fH^\\circ = 0$).",
+        "hi": "ग्रेफ़ाइट में प्रत्येक कार्बन sp² संकरित है और समतल षट्कोणीय परतों में तीन अन्य से जुड़ा है। प्रत्येक कार्बन का चौथा इलेक्ट्रॉन परत पर विस्थानीकृत होता है, अतः यह परतों के भीतर धारा ले जा सकता है। पुनरावृत्ति बिंदु: (1) हीरा sp³ है जिसके चारों इलेक्ट्रॉन σ आबंधों में हैं — विद्युतरोधी और सबसे कठोर प्राकृतिक पदार्थ; (2) ग्रेफ़ाइट की परतें दुर्बल वान्डरवाल्स बलों से जुड़ी हैं, अतः फिसलती हैं — शुष्क स्नेहक और पेंसिल में प्रयुक्त; (3) फ़ुलरीन (C₆₀, 'बकीबॉल') sp² कार्बनों वाला एक और अपररूप है; (4) ग्रेफ़ाइट ऊष्मागतिकीय रूप से हीरे से अधिक स्थायी है, अतः यह संदर्भ अवस्था है ($\\Delta_fH^\\circ = 0$)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "According to the spectrochemical series, which of the following ligands produces the largest crystal field splitting?",
+        "hi": "स्पेक्ट्रमी रासायनिक श्रेणी के अनुसार निम्नलिखित में से कौन-सा लिगैंड सबसे अधिक क्रिस्टल क्षेत्र विपाटन उत्पन्न करता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "CO", "hi": "CO"}},
+        {"id": "B", "text": {"en": "NH₃", "hi": "NH₃"}},
+        {"id": "C", "text": {"en": "H₂O", "hi": "H₂O"}},
+        {"id": "D", "text": {"en": "Cl⁻", "hi": "Cl⁻"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Spectrochemical series (NCERT): I⁻ < Br⁻ < SCN⁻ < Cl⁻ < S²⁻ < F⁻ < OH⁻ < C₂O₄²⁻ < H₂O < NCS⁻ < edta⁴⁻ < NH₃ < en < CN⁻ < CO. CO and CN⁻ are strong-field ligands because, besides donating a σ pair, they accept electron density back from the metal (π back-bonding). Revision points: (1) strong-field ligands give low-spin complexes when $\\Delta_o > P$ (pairing energy); (2) halides are weak-field and give high-spin complexes; (3) larger $\\Delta_o$ means absorption of shorter wavelengths, changing the colour; (4) the series is experimental — it cannot be fully predicted from simple crystal field theory.",
+        "hi": "स्पेक्ट्रमी रासायनिक श्रेणी (NCERT): I⁻ < Br⁻ < SCN⁻ < Cl⁻ < S²⁻ < F⁻ < OH⁻ < C₂O₄²⁻ < H₂O < NCS⁻ < edta⁴⁻ < NH₃ < en < CN⁻ < CO। CO और CN⁻ प्रबल क्षेत्र लिगैंड हैं क्योंकि σ युग्म दान करने के साथ वे धातु से इलेक्ट्रॉन घनत्व वापस भी ग्रहण करते हैं (π पश्च आबंधन)। पुनरावृत्ति बिंदु: (1) प्रबल क्षेत्र लिगैंड $\\Delta_o > P$ (युग्मन ऊर्जा) होने पर निम्न-चक्रण संकुल देते हैं; (2) हैलाइड दुर्बल क्षेत्र हैं और उच्च-चक्रण संकुल देते हैं; (3) बड़े $\\Delta_o$ का अर्थ छोटी तरंगदैर्ध्य का अवशोषण, जिससे रंग बदलता है; (4) यह श्रेणी प्रायोगिक है — इसे सरल क्रिस्टल क्षेत्र सिद्धांत से पूर्णतः नहीं बताया जा सकता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-06",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The enthalpy change for the atomisation CH₄(g) → C(g) + 4H(g) is 1664 kJ mol⁻¹. Find the average C–H bond enthalpy (in kJ mol⁻¹).",
+        "hi": "परमाणुकरण CH₄(g) → C(g) + 4H(g) का एन्थैल्पी परिवर्तन 1664 kJ mol⁻¹ है। औसत C–H आबंध एन्थैल्पी (kJ mol⁻¹ में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 416,
+      "solution": {
+        "en": "Atomisation breaks all four C–H bonds, so the average C–H bond enthalpy $= \\frac{1664}{4} = 416$ kJ mol⁻¹. It is an average: breaking the four bonds one at a time actually needs different amounts (427, 439, 452 and 347 kJ/mol). Revision points: (1) reaction enthalpy ≈ Σ(bonds broken) − Σ(bonds formed), valid for gaseous reactions; (2) bond breaking is always endothermic and bond formation exothermic; (3) for diatomic molecules, bond enthalpy equals bond dissociation enthalpy exactly; (4) values from average bond enthalpies are approximate — standard enthalpies of formation give exact results.",
+        "hi": "परमाणुकरण चारों C–H आबंध तोड़ता है, अतः औसत C–H आबंध एन्थैल्पी $= \\frac{1664}{4} = 416$ kJ mol⁻¹। यह औसत है: चारों आबंधों को एक-एक करके तोड़ने में वास्तव में भिन्न मात्राएँ लगती हैं (427, 439, 452 और 347 kJ/mol)। पुनरावृत्ति बिंदु: (1) अभिक्रिया एन्थैल्पी ≈ Σ(टूटे आबंध) − Σ(बने आबंध), गैसीय अभिक्रियाओं के लिए मान्य; (2) आबंध टूटना सदैव ऊष्माशोषी और आबंध बनना ऊष्माक्षेपी होता है; (3) द्विपरमाणुक अणुओं के लिए आबंध एन्थैल्पी ठीक आबंध वियोजन एन्थैल्पी के बराबर होती है; (4) औसत आबंध एन्थैल्पियों से प्राप्त मान सन्निकट होते हैं — मानक संभवन एन्थैल्पियाँ सटीक परिणाम देती हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-07",
+      "subject": "maths",
+      "chapter": "Trigonometric Functions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The fundamental period of $f(x) = |\\sin x|$ is:",
+        "hi": "$f(x) = |\\sin x|$ का मूल आवर्तकाल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2π", "hi": "2π"}},
+        {"id": "B", "text": {"en": "π", "hi": "π"}},
+        {"id": "C", "text": {"en": "π/2", "hi": "π/2"}},
+        {"id": "D", "text": {"en": "4π", "hi": "4π"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$\\sin x$ has period $2\\pi$, but the modulus flips the negative half-wave (from $\\pi$ to $2\\pi$) upwards, making it identical to the first half. So the graph repeats every $\\pi$. Revision points: (1) $|\\cos x|$, $\\sin^2x$ and $\\cos^2x$ also have period $\\pi$; (2) $|\\sin x| + |\\cos x|$ has period $\\frac{\\pi}{2}$; (3) $\\tan x$ has period $\\pi$, and $|\\tan x|$ is still $\\pi$; (4) the period of $\\sin(ax + b)$ is $\\frac{2\\pi}{|a|}$.",
+        "hi": "$\\sin x$ का आवर्तकाल $2\\pi$ है, परंतु मापांक ऋणात्मक अर्ध-तरंग ($\\pi$ से $2\\pi$) को ऊपर पलट देता है, जिससे वह पहले अर्ध के समान हो जाती है। अतः ग्राफ़ हर $\\pi$ पर दोहराता है। पुनरावृत्ति बिंदु: (1) $|\\cos x|$, $\\sin^2x$ और $\\cos^2x$ का आवर्तकाल भी $\\pi$ है; (2) $|\\sin x| + |\\cos x|$ का आवर्तकाल $\\frac{\\pi}{2}$ है; (3) $\\tan x$ का आवर्तकाल $\\pi$ है, और $|\\tan x|$ का भी $\\pi$; (4) $\\sin(ax + b)$ का आवर्तकाल $\\frac{2\\pi}{|a|}$ है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-08",
+      "subject": "maths",
+      "chapter": "Relations and Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $f(x) = \\frac{x - 1}{x + 1}$ (for $x \\ne -1, 0$), then $f(f(x))$ is equal to:",
+        "hi": "यदि $f(x) = \\frac{x - 1}{x + 1}$ ($x \\ne -1, 0$ के लिए) है, तो $f(f(x))$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x", "hi": "x"}},
+        {"id": "B", "text": {"en": "1/x", "hi": "1/x"}},
+        {"id": "C", "text": {"en": "−1/x", "hi": "−1/x"}},
+        {"id": "D", "text": {"en": "−x", "hi": "−x"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$f(f(x)) = \\frac{f(x) - 1}{f(x) + 1} = \\frac{\\frac{x - 1}{x + 1} - 1}{\\frac{x - 1}{x + 1} + 1} = \\frac{(x - 1) - (x + 1)}{(x - 1) + (x + 1)} = \\frac{-2}{2x} = -\\frac{1}{x}$. Check with $x = 2$: $f(2) = \\frac{1}{3}$, $f\\left(\\frac{1}{3}\\right) = \\frac{-2/3}{4/3} = -\\frac{1}{2}$ ✓. Revision points: (1) multiply numerator and denominator by $(x + 1)$ to clear nested fractions; (2) applying $f$ four times gives back $x$ here ($f \\circ f \\circ f \\circ f = I$); (3) composition is generally not commutative: $f \\circ g \\ne g \\circ f$; (4) always test the answer with one easy value.",
+        "hi": "$f(f(x)) = \\frac{f(x) - 1}{f(x) + 1} = \\frac{\\frac{x - 1}{x + 1} - 1}{\\frac{x - 1}{x + 1} + 1} = \\frac{(x - 1) - (x + 1)}{(x - 1) + (x + 1)} = \\frac{-2}{2x} = -\\frac{1}{x}$। $x = 2$ से जाँच: $f(2) = \\frac{1}{3}$, $f\\left(\\frac{1}{3}\\right) = \\frac{-2/3}{4/3} = -\\frac{1}{2}$ ✓। पुनरावृत्ति बिंदु: (1) नीडित भिन्न हटाने के लिए अंश और हर को $(x + 1)$ से गुणा करें; (2) यहाँ $f$ को चार बार लगाने पर $x$ वापस मिलता है ($f \\circ f \\circ f \\circ f = I$); (3) संयोजन सामान्यतः क्रमविनिमेय नहीं होता: $f \\circ g \\ne g \\circ f$; (4) उत्तर को सदैव एक आसान मान से जाँचें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-09",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \\cup B) = 0.7$, then events $A$ and $B$ are:",
+        "hi": "यदि $P(A) = 0.4$, $P(B) = 0.5$ और $P(A \\cup B) = 0.7$ है, तो घटनाएँ $A$ और $B$ हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Mutually exclusive", "hi": "परस्पर अपवर्जी"}},
+        {"id": "B", "text": {"en": "Exhaustive", "hi": "निःशेष"}},
+        {"id": "C", "text": {"en": "Complementary", "hi": "पूरक"}},
+        {"id": "D", "text": {"en": "Independent", "hi": "स्वतंत्र"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.4 + 0.5 - 0.7 = 0.2$, and $P(A)P(B) = 0.4 \\times 0.5 = 0.2$. Since $P(A \\cap B) = P(A)P(B)$, they are independent. Not mutually exclusive ($P(A \\cap B) \\ne 0$), not exhaustive ($P(A \\cup B) \\ne 1$). Revision points: (1) independence means knowing one doesn't change the other's probability: $P(A|B) = P(A)$; (2) if $A$, $B$ are independent, so are $A'$ and $B'$ — check: $P(A' \\cap B') = 1 - 0.7 = 0.3 = 0.6 \\times 0.5$ ✓; (3) mutually exclusive events with non-zero probabilities are always dependent; (4) for three events, pairwise independence does not guarantee mutual independence.",
+        "hi": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.4 + 0.5 - 0.7 = 0.2$, और $P(A)P(B) = 0.4 \\times 0.5 = 0.2$। चूँकि $P(A \\cap B) = P(A)P(B)$, वे स्वतंत्र हैं। परस्पर अपवर्जी नहीं ($P(A \\cap B) \\ne 0$), निःशेष नहीं ($P(A \\cup B) \\ne 1$)। पुनरावृत्ति बिंदु: (1) स्वतंत्रता का अर्थ है एक के ज्ञान से दूसरे की प्रायिकता नहीं बदलती: $P(A|B) = P(A)$; (2) यदि $A$, $B$ स्वतंत्र हैं, तो $A'$ और $B'$ भी — जाँच: $P(A' \\cap B') = 1 - 0.7 = 0.3 = 0.6 \\times 0.5$ ✓; (3) अशून्य प्रायिकता वाली परस्पर अपवर्जी घटनाएँ सदैव आश्रित होती हैं; (4) तीन घटनाओं के लिए युग्मवार स्वतंत्रता परस्पर स्वतंत्रता की गारंटी नहीं देती।"
+      }
+    },
+    {
+      "id": "dd-2026-12-10-10",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Evaluate $\\int_{-2}^{2}|x^2 - 1|\\,dx$.",
+        "hi": "$\\int_{-2}^{2}|x^2 - 1|\\,dx$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "The integrand is even, so $I = 2\\int_0^2|x^2 - 1|\\,dx$. Split at the zero $x = 1$: on $[0, 1]$, $|x^2 - 1| = 1 - x^2$, giving $\\left[x - \\frac{x^3}{3}\\right]_0^1 = \\frac{2}{3}$; on $[1, 2]$, $|x^2 - 1| = x^2 - 1$, giving $\\left[\\frac{x^3}{3} - x\\right]_1^2 = \\frac{2}{3} + \\frac{2}{3} = \\frac{4}{3}$. So $I = 2\\left(\\frac{2}{3} + \\frac{4}{3}\\right) = 4$. Revision points: (1) use symmetry first — even: $2\\int_0^a$, odd: 0; (2) split at every zero of the expression inside the modulus; (3) without the modulus the answer would be $2\\left(\\frac{8}{3} - 2\\right) = \\frac{4}{3}$ — a common wrong answer; (4) geometrically, this is the total area between the curve and the x-axis, always positive.",
+        "hi": "समाकल्य सम है, अतः $I = 2\\int_0^2|x^2 - 1|\\,dx$। शून्य $x = 1$ पर विभाजित करें: $[0, 1]$ पर $|x^2 - 1| = 1 - x^2$, जिससे $\\left[x - \\frac{x^3}{3}\\right]_0^1 = \\frac{2}{3}$; $[1, 2]$ पर $|x^2 - 1| = x^2 - 1$, जिससे $\\left[\\frac{x^3}{3} - x\\right]_1^2 = \\frac{2}{3} + \\frac{2}{3} = \\frac{4}{3}$। अतः $I = 2\\left(\\frac{2}{3} + \\frac{4}{3}\\right) = 4$। पुनरावृत्ति बिंदु: (1) पहले सममिति का प्रयोग करें — सम: $2\\int_0^a$, विषम: 0; (2) मापांक के भीतर के व्यंजक के हर शून्य पर विभाजित करें; (3) मापांक के बिना उत्तर $2\\left(\\frac{8}{3} - 2\\right) = \\frac{4}{3}$ होता — एक सामान्य गलत उत्तर; (4) ज्यामितीय रूप से यह वक्र और x-अक्ष के बीच कुल क्षेत्रफल है, सदैव धनात्मक।"
+      }
+    }
+  ]
+}
