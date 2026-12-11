@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-11",
+  "questions": [
+    {
+      "id": "dd-2026-12-11-01",
+      "subject": "physics",
+      "chapter": "Moving Charges and Magnetism",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A charged particle moves in a uniform magnetic field (no electric field present). Which quantity always remains constant?",
+        "hi": "एक आवेशित कण एकसमान चुंबकीय क्षेत्र में गति करता है (कोई विद्युत क्षेत्र नहीं)। कौन-सी राशि सदैव नियत रहती है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Its velocity", "hi": "उसका वेग"}},
+        {"id": "B", "text": {"en": "Its kinetic energy (speed)", "hi": "उसकी गतिज ऊर्जा (चाल)"}},
+        {"id": "C", "text": {"en": "Its linear momentum", "hi": "उसका रैखिक संवेग"}},
+        {"id": "D", "text": {"en": "Its acceleration vector", "hi": "उसका त्वरण सदिश"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The magnetic force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$, so it does no work: the speed and kinetic energy never change. It only changes the direction of motion, so velocity, momentum and the acceleration vector all keep changing direction. Revision points: (1) $\\vec{v} \\perp \\vec{B}$: circle of radius $r = \\frac{mv}{qB}$; (2) $\\vec{v}$ at an angle to $\\vec{B}$: a helix with pitch $\\frac{2\\pi m v\\cos\\theta}{qB}$; (3) $\\vec{v} \\parallel \\vec{B}$: no force, straight line; (4) a magnetic field alone can never speed up a charge — a cyclotron uses an electric field in the gap for that.",
+        "hi": "चुंबकीय बल $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ सदैव $\\vec{v}$ के लंबवत होता है, अतः यह कार्य नहीं करता: चाल और गतिज ऊर्जा कभी नहीं बदलतीं। यह केवल गति की दिशा बदलता है, अतः वेग, संवेग और त्वरण सदिश सभी की दिशा बदलती रहती है। पुनरावृत्ति बिंदु: (1) $\\vec{v} \\perp \\vec{B}$: त्रिज्या $r = \\frac{mv}{qB}$ का वृत्त; (2) $\\vec{v}$, $\\vec{B}$ से किसी कोण पर: हेलिक्स, जिसका पिच $\\frac{2\\pi m v\\cos\\theta}{qB}$; (3) $\\vec{v} \\parallel \\vec{B}$: कोई बल नहीं, सरल रेखा; (4) केवल चुंबकीय क्षेत्र कभी आवेश की चाल नहीं बढ़ा सकता — साइक्लोट्रॉन इसके लिए अंतराल में विद्युत क्षेत्र का प्रयोग करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-02",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A spring–mass system has a time period $T$ on the Earth. If it is taken to the Moon (where $g$ is about one-sixth), its time period becomes:",
+        "hi": "पृथ्वी पर एक स्प्रिंग–द्रव्यमान निकाय का आवर्तकाल $T$ है। यदि इसे चंद्रमा पर ले जाया जाए (जहाँ $g$ लगभग छठा भाग है), तो इसका आवर्तकाल हो जाता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "√6 T", "hi": "√6 T"}},
+        {"id": "B", "text": {"en": "T/√6", "hi": "T/√6"}},
+        {"id": "C", "text": {"en": "6T", "hi": "6T"}},
+        {"id": "D", "text": {"en": "T (unchanged)", "hi": "T (अपरिवर्तित)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ depends only on mass and spring constant, not on $g$ — even for a vertical spring, gravity only shifts the equilibrium position by $\\frac{mg}{k}$. Revision points: (1) a simple pendulum, by contrast, has $T = 2\\pi\\sqrt{\\frac{l}{g}}$, so on the Moon it becomes $\\sqrt{6}\\,T$; (2) springs in parallel: $k = k_1 + k_2$; in series: $\\frac{1}{k} = \\frac{1}{k_1} + \\frac{1}{k_2}$; (3) a spring–mass system can measure mass even in orbit; (4) in a lift accelerating up, a spring–mass period is unchanged while a pendulum's period decreases.",
+        "hi": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ केवल द्रव्यमान और स्प्रिंग नियतांक पर निर्भर करता है, $g$ पर नहीं — ऊर्ध्वाधर स्प्रिंग के लिए भी गुरुत्व केवल साम्य स्थिति को $\\frac{mg}{k}$ खिसकाता है। पुनरावृत्ति बिंदु: (1) इसके विपरीत सरल लोलक के लिए $T = 2\\pi\\sqrt{\\frac{l}{g}}$, अतः चंद्रमा पर यह $\\sqrt{6}\\,T$ हो जाता है; (2) समांतर स्प्रिंग: $k = k_1 + k_2$; श्रेणी में: $\\frac{1}{k} = \\frac{1}{k_1} + \\frac{1}{k_2}$; (3) स्प्रिंग–द्रव्यमान निकाय कक्षा में भी द्रव्यमान माप सकता है; (4) ऊपर त्वरित लिफ़्ट में स्प्रिंग–द्रव्यमान का आवर्तकाल अपरिवर्तित रहता है जबकि लोलक का घटता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-03",
+      "subject": "physics",
+      "chapter": "Motion in a Straight Line",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A ball is dropped from rest from the top of a 100 m tall tower. At the same instant, another ball is thrown vertically upward from the foot of the tower with a speed of 25 m/s. After how many seconds do the two balls meet? (Take $g = 10$ m/s²)",
+        "hi": "100 m ऊँची मीनार के शिखर से एक गेंद विराम से गिराई जाती है। उसी क्षण मीनार के आधार से दूसरी गेंद 25 m/s की चाल से ऊर्ध्वाधर ऊपर फेंकी जाती है। दोनों गेंदें कितने सेकंड बाद मिलेंगी? ($g = 10$ m/s² लीजिए)"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "Use relative motion: both balls have the same acceleration $g$ downward, so relative to each other there is no acceleration. They approach at a constant relative speed of 25 m/s, so $t = \\frac{100}{25} = 4$ s. Check: the dropped ball falls $\\frac{1}{2}(10)(16) = 80$ m; the other rises $25(4) - 80 = 20$ m; $80 + 20 = 100$ ✓. Revision points: (1) in a uniform gravitational field, relative acceleration between two freely moving bodies is zero; (2) the upward ball reaches its top at $\\frac{u}{g} = 2.5$ s — so at 4 s it is already falling, but they still meet at 20 m height; (3) $s = ut + \\frac{1}{2}at^2$ works with consistent signs; (4) relative-motion tricks also simplify river–boat and rain–umbrella problems.",
+        "hi": "सापेक्ष गति का प्रयोग करें: दोनों गेंदों का त्वरण समान, नीचे की ओर $g$, है, अतः एक-दूसरे के सापेक्ष कोई त्वरण नहीं। वे 25 m/s की नियत सापेक्ष चाल से पास आती हैं, अतः $t = \\frac{100}{25} = 4$ s। जाँच: गिराई गई गेंद $\\frac{1}{2}(10)(16) = 80$ m गिरती है; दूसरी $25(4) - 80 = 20$ m ऊपर जाती है; $80 + 20 = 100$ ✓। पुनरावृत्ति बिंदु: (1) एकसमान गुरुत्वीय क्षेत्र में दो मुक्त रूप से चलते पिंडों के बीच सापेक्ष त्वरण शून्य होता है; (2) ऊपर फेंकी गेंद $\\frac{u}{g} = 2.5$ s पर शीर्ष पर पहुँचती है — अतः 4 s पर वह नीचे आ रही होती है, फिर भी वे 20 m ऊँचाई पर मिलती हैं; (3) $s = ut + \\frac{1}{2}at^2$ संगत चिह्नों के साथ काम करता है; (4) सापेक्ष गति की तरकीबें नदी–नाव और वर्षा–छाता प्रश्न भी सरल करती हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-04",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of reactivity of alcohols towards metallic sodium is:",
+        "hi": "धात्विक सोडियम के प्रति ऐल्कोहॉलों की क्रियाशीलता का सही क्रम है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1° > 2° > 3°", "hi": "1° > 2° > 3°"}},
+        {"id": "B", "text": {"en": "3° > 2° > 1°", "hi": "3° > 2° > 1°"}},
+        {"id": "C", "text": {"en": "2° > 1° > 3°", "hi": "2° > 1° > 3°"}},
+        {"id": "D", "text": {"en": "All react equally", "hi": "सभी समान रूप से अभिक्रिया करते हैं"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "2R–OH + 2Na → 2R–ONa + H₂. This depends on the acidity of the O–H bond. Alkyl groups (+I effect) push electron density onto oxygen, making the alkoxide less stable and the alcohol less acidic; a 3° alcohol has three alkyl groups, so it reacts slowest. Revision points: (1) the Lucas test (via carbocations) follows the opposite order: 3° > 2° > 1°; (2) phenol is more acidic than alcohols because the phenoxide ion is resonance-stabilised — phenol reacts with NaOH, ethanol does not; (3) H₂ evolution with Na is a test for an –OH group; (4) acidity: water > ethanol, so sodium ethoxide is a strong base and is hydrolysed by water.",
+        "hi": "2R–OH + 2Na → 2R–ONa + H₂। यह O–H आबंध की अम्लता पर निर्भर करता है। ऐल्किल समूह (+I प्रभाव) ऑक्सीजन पर इलेक्ट्रॉन घनत्व बढ़ाते हैं, जिससे ऐल्कॉक्साइड कम स्थायी और ऐल्कोहॉल कम अम्लीय होता है; 3° ऐल्कोहॉल में तीन ऐल्किल समूह होते हैं, अतः यह सबसे धीमी अभिक्रिया करता है। पुनरावृत्ति बिंदु: (1) ल्यूकास परीक्षण (कार्बधनायन द्वारा) उलटे क्रम का पालन करता है: 3° > 2° > 1°; (2) फ़ीनॉल ऐल्कोहॉलों से अधिक अम्लीय है क्योंकि फ़ीनॉक्साइड आयन अनुनाद से स्थायी है — फ़ीनॉल NaOH से अभिक्रिया करता है, एथेनॉल नहीं; (3) Na के साथ H₂ निकलना –OH समूह का परीक्षण है; (4) अम्लता: जल > एथेनॉल, अतः सोडियम एथॉक्साइड प्रबल क्षारक है और जल द्वारा जल-अपघटित होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-05",
+      "subject": "chemistry",
+      "chapter": "d- and f-Block Elements",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The actinoid contraction is greater from element to element than the lanthanoid contraction. This is because:",
+        "hi": "एक तत्व से दूसरे तत्व तक ऐक्टिनॉइड आकुंचन, लैंथेनॉइड आकुंचन से अधिक है। इसका कारण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "5f orbitals are smaller than 4f orbitals", "hi": "5f कक्षक, 4f कक्षकों से छोटे हैं"}},
+        {"id": "B", "text": {"en": "Actinoids have fewer electrons", "hi": "ऐक्टिनॉइडों में कम इलेक्ट्रॉन होते हैं"}},
+        {"id": "C", "text": {"en": "Actinoids are all non-radioactive", "hi": "सभी ऐक्टिनॉइड अरेडियोधर्मी हैं"}},
+        {"id": "D", "text": {"en": "5f electrons shield the nuclear charge even more poorly than 4f electrons", "hi": "5f इलेक्ट्रॉन, 4f इलेक्ट्रॉनों से भी अधिक दुर्बल रूप से नाभिकीय आवेश का परिरक्षण करते हैं"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Across each series, nuclear charge rises by one and the added electron enters an inner f subshell that shields poorly, so the outer electrons are pulled in and size shrinks. 5f orbitals are more diffuse than 4f, so they shield even less effectively, giving a larger contraction. Revision points: (1) lanthanoid contraction makes 4d and 5d pairs (Zr/Hf, Nb/Ta) nearly equal in size; (2) actinoids show more oxidation states (up to +7 for Np/Pu) because 5f, 6d and 7s energies are close; (3) all actinoids are radioactive; (4) the common oxidation state of lanthanoids is +3.",
+        "hi": "प्रत्येक श्रेणी में नाभिकीय आवेश एक-एक बढ़ता है और जुड़ा इलेक्ट्रॉन आंतरिक f उपकोश में जाता है जो दुर्बल परिरक्षण करता है, अतः बाहरी इलेक्ट्रॉन भीतर खिंचते हैं और आकार घटता है। 5f कक्षक, 4f से अधिक विसरित हैं, अतः वे और भी कम प्रभावी परिरक्षण करते हैं, जिससे आकुंचन अधिक होता है। पुनरावृत्ति बिंदु: (1) लैंथेनॉइड आकुंचन के कारण 4d और 5d युग्म (Zr/Hf, Nb/Ta) लगभग समान आकार के होते हैं; (2) ऐक्टिनॉइड अधिक ऑक्सीकरण अवस्थाएँ दर्शाते हैं (Np/Pu के लिए +7 तक) क्योंकि 5f, 6d और 7s की ऊर्जाएँ निकट हैं; (3) सभी ऐक्टिनॉइड रेडियोधर्मी हैं; (4) लैंथेनॉइडों की सामान्य ऑक्सीकरण अवस्था +3 है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the molality (in mol kg⁻¹) of a 20% (w/w) aqueous solution of NaOH. (Molar mass of NaOH = 40 g/mol)",
+        "hi": "NaOH के 20% (w/w) जलीय विलयन की मोललता (mol kg⁻¹ में) ज्ञात कीजिए। (NaOH का मोलर द्रव्यमान = 40 g/mol)"
+      },
+      "options": [],
+      "correctAnswer": 6.25,
+      "solution": {
+        "en": "20% w/w means 20 g NaOH in 100 g of solution, i.e. in $100 - 20 = 80$ g of water. Moles $= \\frac{20}{40} = 0.5$. Molality $= \\frac{0.5}{0.080} = 6.25$ mol kg⁻¹. Trap: dividing by 100 g (solution) instead of 80 g (solvent) gives 5 — molality uses mass of solvent. Revision points: (1) molarity needs the solution's density to convert; (2) mole fraction of NaOH here $= \\frac{0.5}{0.5 + 80/18} \\approx 0.101$; (3) molality and mole fraction are temperature-independent; (4) ppm $= \\frac{\\text{mass of solute}}{\\text{mass of solution}} \\times 10^6$, used for very dilute solutions.",
+        "hi": "20% w/w का अर्थ है 100 g विलयन में, अर्थात $100 - 20 = 80$ g जल में, 20 g NaOH। मोल $= \\frac{20}{40} = 0.5$। मोललता $= \\frac{0.5}{0.080} = 6.25$ mol kg⁻¹। ध्यान दें: 80 g (विलायक) के स्थान पर 100 g (विलयन) से भाग देने पर 5 आता है — मोललता में विलायक का द्रव्यमान लिया जाता है। पुनरावृत्ति बिंदु: (1) मोलरता में बदलने के लिए विलयन का घनत्व चाहिए; (2) यहाँ NaOH का मोल अंश $= \\frac{0.5}{0.5 + 80/18} \\approx 0.101$; (3) मोललता और मोल अंश ताप से स्वतंत्र हैं; (4) ppm $= \\frac{\\text{mass of solute}}{\\text{mass of solution}} \\times 10^6$, बहुत तनु विलयनों के लिए प्रयुक्त।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-07",
+      "subject": "maths",
+      "chapter": "Applications of Derivatives",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "For the function $f(x) = x^3$, the point $x = 0$ is:",
+        "hi": "फलन $f(x) = x^3$ के लिए बिंदु $x = 0$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "A point of inflection, not an extremum", "hi": "नति परिवर्तन बिंदु, चरम बिंदु नहीं"}},
+        {"id": "B", "text": {"en": "A point of local maximum", "hi": "स्थानीय उच्चतम का बिंदु"}},
+        {"id": "C", "text": {"en": "A point of local minimum", "hi": "स्थानीय निम्नतम का बिंदु"}},
+        {"id": "D", "text": {"en": "A point where f is not differentiable", "hi": "वह बिंदु जहाँ f अवकलनीय नहीं है"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$f'(x) = 3x^2 = 0$ at $x = 0$, so it is a critical point. But $f'$ does not change sign there ($f' > 0$ on both sides), so $f$ keeps increasing — no maximum or minimum. The curve changes from concave down to concave up ($f'' = 6x$ changes sign), so it is a point of inflection. Revision points: (1) $f'(c) = 0$ is necessary, not sufficient, for an extremum; (2) first derivative test: sign of $f'$ changes from + to − → max, − to + → min; (3) second derivative test fails when $f''(c) = 0$ — fall back to the first derivative test; (4) $x^3$ is strictly increasing on $\\mathbb{R}$ even though $f'(0) = 0$.",
+        "hi": "$x = 0$ पर $f'(x) = 3x^2 = 0$, अतः यह क्रांतिक बिंदु है। परंतु वहाँ $f'$ का चिह्न नहीं बदलता (दोनों ओर $f' > 0$), अतः $f$ बढ़ता रहता है — कोई उच्चतम या निम्नतम नहीं। वक्र अवतल नीचे से अवतल ऊपर बदलता है ($f'' = 6x$ का चिह्न बदलता है), अतः यह नति परिवर्तन बिंदु है। पुनरावृत्ति बिंदु: (1) चरम के लिए $f'(c) = 0$ आवश्यक है, पर्याप्त नहीं; (2) प्रथम अवकलज परीक्षण: $f'$ का चिह्न + से − → उच्चतम, − से + → निम्नतम; (3) $f''(c) = 0$ होने पर द्वितीय अवकलज परीक्षण विफल — प्रथम अवकलज परीक्षण पर लौटें; (4) $f'(0) = 0$ होने पर भी $x^3$, $\\mathbb{R}$ पर निरंतर वर्धमान है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-08",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $A$ is an invertible square matrix of order 3, then $\\text{adj}(\\text{adj } A)$ is equal to:",
+        "hi": "यदि $A$ कोटि 3 का व्युत्क्रमणीय वर्ग आव्यूह है, तो $\\text{adj}(\\text{adj } A)$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "|A|² A", "hi": "|A|² A"}},
+        {"id": "B", "text": {"en": "A", "hi": "A"}},
+        {"id": "C", "text": {"en": "|A| A", "hi": "|A| A"}},
+        {"id": "D", "text": {"en": "A/|A|", "hi": "A/|A|"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "For an $n \\times n$ invertible matrix, $\\text{adj}(\\text{adj }A) = |A|^{n-2}A$. With $n = 3$: $|A|^1A = |A|A$. Derivation: $\\text{adj }A = |A|A^{-1}$, so $\\text{adj}(\\text{adj }A) = |\\text{adj }A|(\\text{adj }A)^{-1} = |A|^2 \\cdot \\frac{A}{|A|} = |A|A$. Revision points: (1) $|\\text{adj }A| = |A|^{n-1}$; (2) $|\\text{adj}(\\text{adj }A)| = |A|^{(n-1)^2}$; (3) $A(\\text{adj }A) = (\\text{adj }A)A = |A|I$; (4) for $n = 2$, $\\text{adj}(\\text{adj }A) = A$ exactly.",
+        "hi": "$n \\times n$ व्युत्क्रमणीय आव्यूह के लिए $\\text{adj}(\\text{adj }A) = |A|^{n-2}A$। $n = 3$ के साथ: $|A|^1A = |A|A$। व्युत्पत्ति: $\\text{adj }A = |A|A^{-1}$, अतः $\\text{adj}(\\text{adj }A) = |\\text{adj }A|(\\text{adj }A)^{-1} = |A|^2 \\cdot \\frac{A}{|A|} = |A|A$। पुनरावृत्ति बिंदु: (1) $|\\text{adj }A| = |A|^{n-1}$; (2) $|\\text{adj}(\\text{adj }A)| = |A|^{(n-1)^2}$; (3) $A(\\text{adj }A) = (\\text{adj }A)A = |A|I$; (4) $n = 2$ के लिए ठीक $\\text{adj}(\\text{adj }A) = A$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-09",
+      "subject": "maths",
+      "chapter": "Straight Lines",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The equation of the line passing through the point of intersection of $x + y = 3$ and $x - y = 1$, and parallel to the y-axis, is:",
+        "hi": "$x + y = 3$ और $x - y = 1$ के प्रतिच्छेद बिंदु से गुजरने वाली तथा y-अक्ष के समांतर रेखा का समीकरण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "y = 1", "hi": "y = 1"}},
+        {"id": "B", "text": {"en": "x = 2", "hi": "x = 2"}},
+        {"id": "C", "text": {"en": "x = 1", "hi": "x = 1"}},
+        {"id": "D", "text": {"en": "y = 2", "hi": "y = 2"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Adding the equations: $2x = 4 \\Rightarrow x = 2$, then $y = 1$, so they meet at $(2, 1)$. A line parallel to the y-axis has the form $x = $ constant, so it is $x = 2$. Revision points: (1) the family of lines through the intersection of $L_1 = 0$ and $L_2 = 0$ is $L_1 + \\lambda L_2 = 0$; (2) lines parallel to the x-axis are $y = $ constant (slope 0); (3) lines parallel to the y-axis have undefined slope; (4) three lines are concurrent if the intersection of two of them satisfies the third.",
+        "hi": "समीकरणों को जोड़ने पर: $2x = 4 \\Rightarrow x = 2$, फिर $y = 1$, अतः वे $(2, 1)$ पर मिलती हैं। y-अक्ष के समांतर रेखा का रूप $x = $ अचर है, अतः यह $x = 2$ है। पुनरावृत्ति बिंदु: (1) $L_1 = 0$ और $L_2 = 0$ के प्रतिच्छेद से गुजरने वाली रेखाओं का कुल $L_1 + \\lambda L_2 = 0$ है; (2) x-अक्ष के समांतर रेखाएँ $y = $ अचर हैं (ढाल 0); (3) y-अक्ष के समांतर रेखाओं का ढाल अपरिभाषित है; (4) तीन रेखाएँ संगामी हैं यदि उनमें से दो का प्रतिच्छेद तीसरी को संतुष्ट करे।"
+      }
+    },
+    {
+      "id": "dd-2026-12-11-10",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A fair die is thrown 4 times. If $P$ is the probability of getting at least one six, find $1296P$.",
+        "hi": "एक निष्पक्ष पासा 4 बार फेंका जाता है। यदि कम से कम एक छह आने की प्रायिकता $P$ है, तो $1296P$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 671,
+      "solution": {
+        "en": "Use the complement: $P(\\text{no six in 4 throws}) = \\left(\\frac{5}{6}\\right)^4 = \\frac{625}{1296}$. So $P = 1 - \\frac{625}{1296} = \\frac{671}{1296}$ and $1296P = 671$ (about 51.8%). Revision points: (1) 'at least one' problems are almost always easiest via $1 - P(\\text{none})$; (2) this is a binomial setting with $n = 4$, $p = \\frac{1}{6}$; (3) trap: adding $\\frac{1}{6}$ four times gives $\\frac{2}{3}$, which double-counts overlaps; (4) this is the historic 'de Méré problem' that helped start probability theory.",
+        "hi": "पूरक का प्रयोग करें: $P(\\text{4 फेंकों में कोई छह नहीं}) = \\left(\\frac{5}{6}\\right)^4 = \\frac{625}{1296}$। अतः $P = 1 - \\frac{625}{1296} = \\frac{671}{1296}$ और $1296P = 671$ (लगभग 51.8%)। पुनरावृत्ति बिंदु: (1) 'कम से कम एक' वाले प्रश्न लगभग सदैव $1 - P(\\text{कोई नहीं})$ से सबसे आसान होते हैं; (2) यह $n = 4$, $p = \\frac{1}{6}$ वाली द्विपद स्थिति है; (3) ध्यान दें: $\\frac{1}{6}$ को चार बार जोड़ने पर $\\frac{2}{3}$ आता है, जो अतिव्यापन को दो बार गिनता है; (4) यह ऐतिहासिक 'दे मेरे समस्या' है जिसने प्रायिकता सिद्धांत की शुरुआत में मदद की।"
+      }
+    }
+  ]
+}
