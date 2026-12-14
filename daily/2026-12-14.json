@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "id": "dd-2026-12-14-01",
+      "subject": "physics",
+      "chapter": "Semiconductor Electronics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A logic circuit is constructed using three NAND gates as shown: inputs $A$ and $B$ are each fed into separate NAND gates (with tied inputs) to produce $\\bar{A}$ and $\\bar{B}$, which are then fed into a third NAND gate to produce output $Y$. Which single logic gate is this circuit equivalent to?",
+        "hi": "तीन NAND गेटों का उपयोग करके एक लॉजिक परिपथ बनाया गया है: निवेश $A$ और $B$ को अलग-अलग NAND गेटों (जिनके निवेश आपस में जुड़े हैं) में दिया जाता है जिससे $\\bar{A}$ और $\\bar{B}$ प्राप्त होते हैं, जिन्हें फिर तीसरे NAND गेट में देकर निर्गत $Y$ प्राप्त किया जाता है। यह परिपथ किस एकल लॉजिक गेट के समतुल्य है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "AND gate",
+            "hi": "AND गेट"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "OR gate",
+            "hi": "OR गेट"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "NOR gate",
+            "hi": "NOR गेट"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "XOR gate",
+            "hi": "XOR गेट"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The output of the third NAND gate is $Y = \\overline{\\bar{A} \\cdot \\bar{B}}$. By De Morgan's theorem, $\\overline{\\bar{A} \\cdot \\bar{B}} = \\overline{\\bar{A}} + \\overline{\\bar{B}} = A + B$, which is the Boolean expression for an **OR gate** (also called a bubbled-AND gate). Revision points: (1) Universal gates are NAND and NOR — any Boolean function can be built using only one type; (2) Minimum NAND gates needed: NOT ($1$), AND ($2$), OR ($3$), NOR ($4$), XOR ($4$); (3) Minimum NOR gates needed: NOT ($1$), OR ($2$), AND ($3$), NAND ($4$); (4) De Morgan's laws: $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$ and $\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$.",
+        "hi": "तीसरे NAND गेट का निर्गत $Y = \\overline{\\bar{A} \\cdot \\bar{B}}$ है। डी-मॉर्गन प्रमेय से, $\\overline{\\bar{A} \\cdot \\bar{B}} = A + B$, जो **OR गेट** का बूलियन व्यंजक है। पुनरावृत्ति बिंदु: (1) NAND और NOR सार्वत्रिक गेट हैं; (2) आवश्यक न्यूनतम NAND गेट: NOT ($1$), AND ($2$), OR ($3$), NOR ($4$), XOR ($4$); (3) आवश्यक न्यूनतम NOR गेट: NOT ($1$), OR ($2$), AND ($3$), NAND ($4$); (4) डी-मॉर्गन नियम: $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$ और $\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-02",
+      "subject": "physics",
+      "chapter": "Alternating Current",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "In a series $LCR$ circuit connected to an AC source of $220\\text{ V}$, $50\\text{ Hz}$, the inductive reactance is $X_L = 40\\,\\Omega$, capacitive reactance is $X_C = 10\\,\\Omega$, and resistance is $R = 40\\,\\Omega$. What is the power factor of the circuit?",
+        "hi": "$220\\text{ V}$, $50\\text{ Hz}$ के AC स्रोत से जुड़े एक श्रेणी $LCR$ परिपथ में प्रेरकीय प्रतिघात $X_L = 40\\,\\Omega$, धारितीय प्रतिघात $X_C = 10\\,\\Omega$, और प्रतिरोध $R = 40\\,\\Omega$ है। परिपथ का शक्ति गुणांक क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$0.6$",
+            "hi": "$0.6$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$0.8$",
+            "hi": "$0.8$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1.0$",
+            "hi": "$1.0$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0.75$",
+            "hi": "$0.75$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (40 - 10)^2} = \\sqrt{1600 + 900} = 50\\,\\Omega$. Power factor $\\cos\\phi = \\frac{R}{Z} = \\frac{40}{50} = 0.8$. Revision points: (1) Since $X_L > X_C$, the circuit is inductive and voltage leads current by $\\phi = \\tan^{-1}\\left(\\frac{X_L - X_C}{R}\\right) = 37^\\circ$; (2) At resonance ($X_L = X_C$), $Z = R$ (minimum), current is maximum, and power factor $\\cos\\phi = 1$; (3) Average power consumed $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ — pure inductors and capacitors consume zero average power (wattless current); (4) Quality factor $Q = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ measures sharpness of resonance.",
+        "hi": "प्रतिबाधा $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (40 - 10)^2} = 50\\,\\Omega$। शक्ति गुणांक $\\cos\\phi = \\frac{R}{Z} = \\frac{40}{50} = 0.8$। पुनरावृत्ति बिंदु: (1) चूँकि $X_L > X_C$, परिपथ प्रेरकीय है और वोल्टता धारा से $37^\\circ$ अग्रगामी है; (2) अनुनाद पर ($X_L = X_C$), $Z = R$ (न्यूनतम), धारा अधिकतम और शक्ति गुणांक $\\cos\\phi = 1$ होता है; (3) औसत शक्ति $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ — शुद्ध प्रेरक और संधारित्र शून्य औसत शक्ति व्यय करते हैं (वाटहीन धारा); (4) विशेषता गुणांक $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ अनुनाद की तीक्ष्णता मापता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-03",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "At what height $h$ (in km) above the Earth's surface does the acceleration due to gravity decrease to $25\\%$ of its value on the surface? (Take radius of Earth $R = 6400\\text{ km}$)",
+        "hi": "पृथ्वी की सतह से कितनी ऊँचाई $h$ (km में) पर गुरुत्वीय त्वरण घटकर सतह पर इसके मान का $25\\%$ रह जाता है? (पृथ्वी की त्रिज्या $R = 6400\\text{ km}$ लीजिए)"
+      },
+      "options": [],
+      "correctAnswer": 6400,
+      "solution": {
+        "en": "Exact formula for variation of $g$ with altitude: $g' = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^2}$. Given $g' = 0.25g = \\frac{g}{4}$, we get $\\left(1 + \\frac{h}{R}\\right)^2 = 4 \\Rightarrow 1 + \\frac{h}{R} = 2 \\Rightarrow h = R = 6400\\text{ km}$. Trap: Do NOT use the approximation $g' \\approx g(1 - 2h/R)$, which is valid only when $h \\ll R$. Revision points: (1) Variation with depth $d$: $g' = g\\left(1 - \\frac{d}{R}\\right)$ (exact at all depths; $g = 0$ at Earth's center); (2) Escape velocity $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} \\approx 11.2\\text{ km/s}$ is independent of the mass and angle of projection; (3) Orbital velocity near surface $v_o = \\sqrt{gR} \\approx 7.9\\text{ km/s}$, so $v_e = \\sqrt{2}\\,v_o$; (4) Total mechanical energy of an orbiting satellite is $E = -\\frac{GMm}{2r} = -K = \\frac{U}{2}$.",
+        "hi": "ऊँचाई के साथ $g$ में परिवर्तन का सटीक सूत्र: $g' = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^2}$। $g' = \\frac{g}{4}$ रखने पर, $\\left(1 + \\frac{h}{R}\\right)^2 = 4 \\Rightarrow h = R = 6400\\text{ km}$। ध्यान दें: $g' \\approx g(1 - 2h/R)$ का उपयोग न करें क्योंकि यह केवल $h \\ll R$ के लिए मान्य है। पुनरावृत्ति बिंदु: (1) गहराई $d$ के साथ परिवर्तन: $g' = g\\left(1 - \\frac{d}{R}\\right)$ (पृथ्वी के केंद्र पर $g = 0$); (2) पलायन वेग $v_e = \\sqrt{2gR} \\approx 11.2\\text{ km/s}$ प्रक्षेपण के द्रव्यमान और कोण से स्वतंत्र होता है; (3) कक्षीय वेग $v_o = \\sqrt{gR}$, अतः $v_e = \\sqrt{2}\\,v_o$; (4) उपग्रह की कुल ऊर्जा $E = -\\frac{GMm}{2r} = -K = \\frac{U}{2}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-04",
+      "subject": "chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is a **non-reducing** sugar?",
+        "hi": "निम्नलिखित में से कौन-सी एक **अनअपचायक (non-reducing)** शर्करा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Maltose",
+            "hi": "माल्टोज"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Lactose",
+            "hi": "लैक्टोज"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Sucrose",
+            "hi": "सुक्रोज"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Glucose",
+            "hi": "ग्लूकोज"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Sucrose is formed by a glycosidic linkage between $C_1$ of $\\alpha$-D-glucose and $C_2$ of $\\beta$-D-fructose. Because both anomeric carbons are locked in the glycosidic bond, there is no free hemiacetal/hemiketal group to open into an aldehyde, making sucrose a **non-reducing sugar** (it also does not show mutarotation). Revision points: (1) All monosaccharides (glucose, fructose, galactose) and disaccharides like maltose and lactose have a free hemiacetal carbon and are **reducing sugars**; (2) Sucrose is dextrorotatory ($+66.5^\\circ$), but upon hydrolysis gives an equimolar mixture of D-glucose ($+52.5^\\circ$) and D-fructose ($-92.4^\\circ$), turning the net rotation levorotatory — hence called **invert sugar**; (3) Cellulose is a polymer of $\\beta$-D-glucose ($C_1\\text{–}C_4$ linkage), whereas starch and glycogen are polymers of $\\alpha$-D-glucose; (4) DNA has thymine while RNA has uracil; adenine pairs with thymine via $2$ H-bonds and guanine with cytosine via $3$ H-bonds.",
+        "hi": "सुक्रोज $\\alpha$-D-ग्लूकोज के $C_1$ और $\\beta$-D-फ्रक्टोज के $C_2$ के बीच ग्लाइकोसिडिक बंध द्वारा बनता है। दोनों एनोमेरिक कार्बन बंधे होने के कारण कोई मुक्त हेमीऐसीटल समूह नहीं बचता, इसलिए सुक्रोज एक **अनअपचायक शर्करा** है (यह परिवर्ती ध्रुवण घूर्णन भी नहीं दर्शाता)। पुनरावृत्ति बिंदु: (1) सभी मोनोसैकेराइड तथा माल्टोज और लैक्टोज **अपचायक शर्करा** हैं; (2) सुक्रोज दक्षिणध्रुवण घूर्णक है, लेकिन जल-अपघटन पर वामध्रुवण घूर्णक मिश्रण देता है — इसे **प्रतीप शर्करा (invert sugar)** कहते हैं; (3) सेलुलोज $\\beta$-D-ग्लूकोज का बहुलक है, जबकि स्टार्च और ग्लाइकोजन $\\alpha$-D-ग्लूकोज के बहुलक हैं; (4) DNA में थाइमीन होता है जबकि RNA में यूरेसिल; A-T में $2$ और G-C में $3$ हाइड्रोजन आबंध होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-05",
+      "subject": "chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following alkyl halides undergoes $\\text{S}_\\text{N}1$ solvolysis in aqueous ethanol at the fastest rate?",
+        "hi": "निम्नलिखित में से कौन-सा ऐल्किल हैलाइड जलीय एथेनॉल में सबसे तीव्र दर से $\\text{S}_\\text{N}1$ विलायक-अपघटन करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Cl}$",
+            "hi": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Cl}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$(\\text{CH}_3)_3\\text{C–Br}$",
+            "hi": "$(\\text{CH}_3)_3\\text{C–Br}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Br}$",
+            "hi": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Br}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\text{CH}_2=\\text{CH–Br}$",
+            "hi": "$\\text{CH}_2=\\text{CH–Br}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$\\text{S}_\\text{N}1$ rate depends directly on carbocation stability and leaving group ability. The $3^\\circ$ butyl carbocation $(\\text{CH}_3)_3\\text{C}^+$ is stabilized by $9$ hyperconjugative $\\alpha$-H atoms, making it even more stable than the primary benzyl carbocation ($\\text{C}_6\\text{H}_5\\text{CH}_2^+$). Vinyl bromide ($\\text{CH}_2=\\text{CH–Br}$) does not undergo $\\text{S}_\\text{N}1$ or $\\text{S}_\\text{N}2$ due to partial double-bond character from resonance. Revision points: (1) Carbocation stability order: $(\\text{C}_6\\text{H}_5)_3\\text{C}^+ > (\\text{C}_6\\text{H}_5)_2\\text{CH}^+ > (\\text{CH}_3)_3\\text{C}^+ > \\text{C}_6\\text{H}_5\\text{CH}_2^+ \\approx \\text{CH}_2=\\text{CH–CH}_2^+ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$; (2) $\\text{S}_\\text{N}1$ gives **racemization** (with slight excess of inversion due to ion-pair shielding) and favors polar protic solvents; (3) $\\text{S}_\\text{N}2$ reactivity is $1^\\circ > 2^\\circ > 3^\\circ$, gives **$100\\%$ Walden inversion**, and favors polar aprotic solvents (DMSO, DMF, acetone); (4) Leaving group ability: $\\text{I}^- > \\text{Br}^- > \\text{Cl}^- > \\text{F}^-$.",
+        "hi": "$\\text{S}_\\text{N}1$ अभिक्रिया की दर कार्बधनायन के स्थायित्व पर निर्भर करती है। तृतीयक ब्यूटिल कार्बधनायन $(\\text{CH}_3)_3\\text{C}^+$ में $9$ अतिसंयुग्मी $\\alpha$-H परमाणु होते हैं, जो इसे प्राथमिक बेंजिल कार्बधनायन ($\\text{C}_6\\text{H}_5\\text{CH}_2^+$) से भी अधिक स्थायी बनाते हैं। विनाइल ब्रोमाइड अनुनाद के कारण आंशिक द्वि-आबंध लक्षण रखता है और नाभिकरागी प्रतिस्थापन नहीं देता। पुनरावृत्ति बिंदु: (1) कार्बधनायन स्थायित्व क्रम: $(\\text{C}_6\\text{H}_5)_3\\text{C}^+ > (\\text{C}_6\\text{H}_5)_2\\text{CH}^+ > (\\text{CH}_3)_3\\text{C}^+ > \\text{C}_6\\text{H}_5\\text{CH}_2^+ > 2^\\circ > 1^\\circ$; (2) $\\text{S}_\\text{N}1$ में **रेसिमीकरण** होता है और यह ध्रुवीय प्रोटिक विलायक पसंद करता है; (3) $\\text{S}_\\text{N}2$ की क्रियाशीलता $1^\\circ > 2^\\circ > 3^\\circ$ होती है, यह **$100\\%$ वाल्डेन प्रतिलोमन** देता है, और ध्रुवीय अप्रोटिक विलायक (DMSO, DMF) पसंद करता है; (4) अवशिष्ट समूह क्षमता: $\\text{I}^- > \\text{Br}^- > \\text{Cl}^- > \\text{F}^-$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-06",
+      "subject": "chemistry",
+      "chapter": "Ionic Equilibrium",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The solubility product ($K_{sp}$) of $\\text{Ag}_2\\text{CrO}_4$ in pure water at $298\\text{ K}$ is $4 \\times 10^{-12}$. If its molar solubility in pure water is $s \\times 10^{-4}\\text{ mol L}^{-1}$, find the value of $s$.",
+        "hi": "$298\\text{ K}$ पर शुद्ध जल में $\\text{Ag}_2\\text{CrO}_4$ का विलेयता गुणनफल ($K_{sp}$) $4 \\times 10^{-12}$ है। यदि शुद्ध जल में इसकी मोलर विलेयता $s \\times 10^{-4}\\text{ mol L}^{-1}$ है, तो $s$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 1,
+      "solution": {
+        "en": "$\\text{Ag}_2\\text{CrO}_4(s) \\rightleftharpoons 2\\text{Ag}^+(aq) + \\text{CrO}_4^{2-}(aq)$. If molar solubility is $S$, then $[\\text{Ag}^+] = 2S$ and $[\\text{CrO}_4^{2-}] = S$. Thus, $K_{sp} = (2S)^2(S) = 4S^3$. Equating $4S^3 = 4 \\times 10^{-12} \\Rightarrow S^3 = 10^{-12} \\Rightarrow S = 10^{-4}\\text{ mol L}^{-1} = 1 \\times 10^{-4}\\text{ mol L}^{-1}$, so $s = 1$. Revision points: (1) General $K_{sp}$ formulas for $A_x B_y$: $K_{sp} = x^x y^y S^{x+y}$ — so $AB \\to S^2$, $AB_2/A_2B \\to 4S^3$, $AB_3 \\to 27S^4$, $A_3B_2 \\to 108S^5$; (2) Common ion effect: adding $\\text{AgNO}_3$ or $\\text{K}_2\\text{CrO}_4$ suppresses the solubility of $\\text{Ag}_2\\text{CrO}_4$, though $K_{sp}$ remains unchanged (depends only on temperature); (3) Precipitation occurs only when Ionic Product ($Q_{ip}$) $> K_{sp}$; (4) Never compare solubilities of two salts directly via $K_{sp}$ unless they have the same stoichiometry ($x+y$).",
+        "hi": "$\\text{Ag}_2\\text{CrO}_4(s) \\rightleftharpoons 2\\text{Ag}^+(aq) + \\text{CrO}_4^{2-}(aq)$। यदि मोलर विलेयता $S$ है, तो $K_{sp} = (2S)^2(S) = 4S^3$। $4S^3 = 4 \\times 10^{-12} \\Rightarrow S^3 = 10^{-12} \\Rightarrow S = 1 \\times 10^{-4}\\text{ mol L}^{-1}$, अतः $s = 1$। पुनरावृत्ति बिंदु: (1) $A_x B_y$ लवण के लिए सामान्य सूत्र $K_{sp} = x^x y^y S^{x+y}$: $AB \\to S^2$, $AB_2/A_2B \\to 4S^3$, $AB_3 \\to 27S^4$, $A_3B_2 \\to 108S^5$; (2) सम-आयन प्रभाव: $\\text{AgNO}_3$ मिलाने पर विलेयता घटती है, लेकिन $K_{sp}$ अपरिवर्तित रहता है; (3) अवक्षेपण तभी होता है जब आयनिक गुणनफल ($Q_{ip}$) $> K_{sp}$; (4) भिन्न रससमीकरणमिति वाले लवणों की विलेयता की सीधे $K_{sp}$ से तुलना न करें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-07",
+      "subject": "maths",
+      "chapter": "3D Geometry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The shortest distance between the skew lines $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ and $\\frac{x - 2}{3} = \\frac{y - 4}{4} = \\frac{z - 5}{5}$ is:",
+        "hi": "विषमतलीय रेखाओं $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ और $\\frac{x - 2}{3} = \\frac{y - 4}{4} = \\frac{z - 5}{5}$ के बीच की न्यूनतम दूरी है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{1}{\\sqrt{6}}$",
+            "hi": "$\\frac{1}{\\sqrt{6}}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{2}{\\sqrt{6}}$",
+            "hi": "$\\frac{2}{\\sqrt{6}}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{1}{\\sqrt{3}}$",
+            "hi": "$\\frac{1}{\\sqrt{3}}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0$",
+            "hi": "$0$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Points on lines: $\\vec{a}_1 = (1, 2, 3)$, $\\vec{a}_2 = (2, 4, 5) \\Rightarrow \\vec{a}_2 - \\vec{a}_1 = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. Direction vectors: $\\vec{b}_1 = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}$ and $\\vec{b}_2 = 3\\hat{i} + 4\\hat{j} + 5\\hat{k}$. Cross product $\\vec{b}_1 \\times \\vec{b}_2 = -\\hat{i} + 2\\hat{j} - \\hat{k}$, so $|\\vec{b}_1 \\times \\vec{b}_2| = \\sqrt{1 + 4 + 1} = \\sqrt{6}$. Dot product $(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2) = 1(-1) + 2(2) + 2(-1) = 1$. Shortest distance $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|} = \\frac{1}{\\sqrt{6}}$. Revision points: (1) If the numerator scalar triple product $[\\vec{a}_2 - \\vec{a}_1 \\; \\vec{b}_1 \\; \\vec{b}_2] = 0$, the lines are **coplanar** (either intersecting or parallel); (2) Distance between two **parallel** lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}$ is $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$; (3) Always ensure line equations are in standard symmetric form $\\frac{x - x_1}{a} = \\frac{y - y_1}{b} = \\frac{z - z_1}{c}$ with coefficients of $x, y, z$ equal to $+1$; (4) Direction cosines $(l, m, n)$ always satisfy $l^2 + m^2 + n^2 = 1$.",
+        "hi": "रेखाओं पर बिंदु: $\\vec{a}_1 = (1, 2, 3)$, $\\vec{a}_2 = (2, 4, 5) \\Rightarrow \\vec{a}_2 - \\vec{a}_1 = \\hat{i} + 2\\hat{j} + 2\\hat{k}$। दिक्-सदिश: $\\vec{b}_1 = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}$ और $\\vec{b}_2 = 3\\hat{i} + 4\\hat{j} + 5\\hat{k}$। $\\vec{b}_1 \\times \\vec{b}_2 = -\\hat{i} + 2\\hat{j} - \\hat{k}$, जिसका परिमाण $\\sqrt{6}$ है। न्यूनतम दूरी $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|} = \\frac{1}{\\sqrt{6}}$। पुनरावृत्ति बिंदु: (1) यदि $[\\vec{a}_2 - \\vec{a}_1 \\; \\vec{b}_1 \\; \\vec{b}_2] = 0$, तो रेखाएँ **समतलीय** (प्रतिच्छेदी या समांतर) होती हैं; (2) दो **समांतर** रेखाओं के बीच की दूरी $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$ होती है; (3) सदैव सुनिश्चित करें कि समीकरण में $x, y, z$ के गुणांक $+1$ हों; (4) दिक्-कोज्याओं के लिए $l^2 + m^2 + n^2 = 1$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-08",
+      "subject": "maths",
+      "chapter": "Complex Numbers",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\omega$ is a non-real cube root of unity, then the value of $(1 + \\omega - \\omega^2)^7 + (1 - \\omega + \\omega^2)^7$ is:",
+        "hi": "यदि $\\omega$ इकाई का एक अवास्तविक घनमूल है, तो $(1 + \\omega - \\omega^2)^7 + (1 - \\omega + \\omega^2)^7$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$128$",
+            "hi": "$128$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$-128$",
+            "hi": "$-128$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$64$",
+            "hi": "$64$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0$",
+            "hi": "$0$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Using the fundamental identities $1 + \\omega + \\omega^2 = 0$ and $\\omega^3 = 1$: we have $1 + \\omega = -\\omega^2$ and $1 + \\omega^2 = -\\omega$. Substitute these in: $(-\\omega^2 - \\omega^2)^7 + (-\\omega - \\omega)^7 = (-2\\omega^2)^7 + (-2\\omega)^7 = -128\\omega^{14} - 128\\omega^7$. Since $\\omega^{14} = (\\omega^3)^4\\omega^2 = \\omega^2$ and $\\omega^7 = (\\omega^3)^2\\omega = \\omega$, the expression becomes $-128(\\omega^2 + \\omega) = -128(-1) = 128$. Revision points: (1) Cube roots of unity are $1, \\omega = \\frac{-1 + i\\sqrt{3}}{2} = e^{i2\\pi/3}, \\omega^2 = \\frac{-1 - i\\sqrt{3}}{2} = e^{i4\\pi/3}$; (2) Note that $\\bar{\\omega} = \\omega^2$ and $\\frac{1}{\\omega} = \\omega^2$; (3) $1 + \\omega^n + \\omega^{2n}$ equals $3$ if $n$ is a multiple of $3$, and $0$ otherwise; (4) Geometrically, $|z - z_1| = |z - z_2|$ represents the perpendicular bisector of $z_1$ and $z_2$, while $|z - z_0| = r$ is a circle.",
+        "hi": "मूलभूत सर्वसमिकाओं $1 + \\omega + \\omega^2 = 0$ और $\\omega^3 = 1$ का उपयोग करने पर: $1 + \\omega = -\\omega^2$ और $1 + \\omega^2 = -\\omega$। मान रखने पर: $(-2\\omega^2)^7 + (-2\\omega)^7 = -128\\omega^{14} - 128\\omega^7 = -128(\\omega^2 + \\omega) = -128(-1) = 128$। पुनरावृत्ति बिंदु: (1) इकाई के घनमूल $1, \\omega = e^{i2\\pi/3}, \\omega^2 = e^{i4\\pi/3}$ हैं; (2) $\\bar{\\omega} = \\omega^2$ और $\\frac{1}{\\omega} = \\omega^2$; (3) $1 + \\omega^n + \\omega^{2n}$ का मान $3$ होता है यदि $n$, $3$ का गुणज है, अन्यथा $0$; (4) $|z - z_1| = |z - z_2|$ रेखाखंड $z_1z_2$ के लंब समद्विभाजक को निरूपित करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-09",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The total number of words (with or without meaning) that can be formed using all the letters of the word **MISSISSIPPI** such that no two I's are adjacent is:",
+        "hi": "**MISSISSIPPI** शब्द के सभी अक्षरों का उपयोग करके कुल कितने शब्द (सार्थक या निरर्थक) बनाए जा सकते हैं ताकि कोई भी दो I एक साथ न आएं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$7350$",
+            "hi": "$7350$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$840$",
+            "hi": "$840$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$6300$",
+            "hi": "$6300$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$34650$",
+            "hi": "$34650$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Use the **Gap Method**: MISSISSIPPI has $11$ letters: four I's, four S's, two P's, and one M. First arrange the $7$ non-I letters ($\\text{M, S, S, S, S, P, P}$): number of ways $= \\frac{7!}{4!\\,2!} = \\frac{5040}{24 \\times 2} = 105$. These $7$ letters create $8$ gaps around and between them. Choose $4$ gaps for the four identical I's in $\\binom{8}{4} = 70$ ways. Total words $= 105 \\times 70 = 7350$. Revision points: (1) **Gap Method** is always used for 'no two together', whereas **String/Tie Method** is used for 'all together'; (2) Number of ways to distribute $n$ identical objects into $r$ distinct boxes (empty allowed) is $\\binom{n+r-1}{r-1}$ (Stars and Bars); (3) Derangement of $n$ objects (none in original place): $D_3 = 2$, $D_4 = 9$, $D_5 = 44$; (4) Total divisors of $N = p^a q^b r^c$ is $(a+1)(b+1)(c+1)$.",
+        "hi": "**अंतराल विधि (Gap Method)** का उपयोग करें: MISSISSIPPI में $11$ अक्षर हैं: चार I, चार S, दो P और एक M। पहले $7$ गैर-I अक्षरों को व्यवस्थित करें: $\\frac{7!}{4!\\,2!} = 105$ तरीके। ये $7$ अक्षर $8$ रिक्त स्थान (gaps) बनाते हैं। चार समान I के लिए $4$ स्थान चुनने के तरीके $= \\binom{8}{4} = 70$। कुल शब्द $= 105 \\times 70 = 7350$। पुनरावृत्ति बिंदु: (1) 'कोई दो साथ न हों' के लिए सदैव **अंतराल विधि** और 'सभी साथ हों' के लिए **रस्सी विधि (Tie Method)** का उपयोग करें; (2) $n$ समान वस्तुओं को $r$ भिन्न डिब्बों में बाँटने के तरीके $= \\binom{n+r-1}{r-1}$; (3) अव्यवस्था (Derangement) मान: $D_3 = 2$, $D_4 = 9$, $D_5 = 44$; (4) $N = p^a q^b r^c$ के कुल भाजकों की संख्या $(a+1)(b+1)(c+1)$ होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-14-10",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If the system of linear equations $x + y + z = 6$, $x + 2y + 3z = 10$, and $x + 2y + \\lambda z = \\mu$ has **infinitely many solutions**, find the value of $\\lambda + \\mu$.",
+        "hi": "यदि रैखिक समीकरणों के निकाय $x + y + z = 6$, $x + 2y + 3z = 10$, और $x + 2y + \\lambda z = \\mu$ के **अनंत रूप से अनेक हल** हैं, तो $\\lambda + \\mu$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 13,
+      "solution": {
+        "en": "By Cramer's rule, for infinitely many solutions we need $\\Delta = 0$ and $\\Delta_1 = \\Delta_2 = \\Delta_3 = 0$. Notice equations (2) and (3): $x + 2y + 3z = 10$ and $x + 2y + \\lambda z = \\mu$. Subtracting them gives $(3 - \\lambda)z = 10 - \\mu$. For infinitely many solutions, both sides must vanish identically (making the two planes coincident), so $\\lambda = 3$ and $\\mu = 10$. (Check: $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 2 & 3 \\end{vmatrix} = 0$). Hence $\\lambda + \\mu = 3 + 10 = 13$. Revision points: (1) Cramer's Rule summary: $\\Delta \\ne 0 \\Rightarrow$ unique solution; $\\Delta = 0$ and at least one $\\Delta_i \\ne 0 \\Rightarrow$ no solution (inconsistent); $\\Delta = \\Delta_1 = \\Delta_2 = \\Delta_3 = 0 \\Rightarrow$ infinitely many solutions (except parallel planes case, which has no solution); (2) For a **homogeneous** system ($AX = 0$), $X = 0$ is always a trivial solution; non-trivial solutions exist iff $|A| = 0$; (3) $|kA| = k^n |A|$ for an $n \\times n$ matrix; (4) Area of triangle with vertices $(x_i, y_i)$ is $\\frac{1}{2}\\left|\\det\\right|$.",
+        "hi": "क्रेमर नियम से, अनंत हलों के लिए $\\Delta = 0$ और $\\Delta_1 = \\Delta_2 = \\Delta_3 = 0$ होना चाहिए। समीकरण (2) और (3) की तुलना करने पर: $x + 2y + 3z = 10$ और $x + 2y + \\lambda z = \\mu$। दोनों समतलों के संपाती होने के लिए $\\lambda = 3$ और $\\mu = 10$ होना आवश्यक है। अतः $\\lambda + \\mu = 3 + 10 = 13$। पुनरावृत्ति बिंदु: (1) क्रेमर नियम: $\\Delta \\ne 0 \\Rightarrow$ अद्वितीय हल; $\\Delta = 0$ और कोई एक $\\Delta_i \\ne 0 \\Rightarrow$ कोई हल नहीं; $\\Delta = \\Delta_1 = \\Delta_2 = \\Delta_3 = 0 \\Rightarrow$ अनंत हल; (2) **समघातीय** निकाय ($AX = 0$) के अतुच्छ हल (non-trivial) तभी होते हैं जब $|A| = 0$; (3) $n \\times n$ आव्यूह के लिए $|kA| = k^n |A|$।"
+      }
+    }
+  ]
+}

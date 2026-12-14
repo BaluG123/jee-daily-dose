@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-12",
+  "questions": [
+    {
+      "id": "dd-2026-12-12-01",
+      "subject": "physics",
+      "chapter": "Electrostatics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A point charge $q$ is placed at the center of a hollow uncharged conducting spherical shell of inner radius $R_1$ and outer radius $R_2$. What is the electric field at a distance $r$ ($R_1 < r < R_2$) and at $r > R_2$ respectively?",
+        "hi": "एक बिंदु आवेश $q$ को आंतरिक त्रिज्या $R_1$ और बाहरी त्रिज्या $R_2$ वाले एक खोखले अनावेशित चालक गोलीय कोश के केंद्र पर रखा गया है। क्रमशः दूरी $r$ ($R_1 < r < R_2$) और $r > R_2$ पर विद्युत क्षेत्र क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "0 and $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$",
+            "hi": "0 और $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$ and 0",
+            "hi": "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$ और 0"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "0 and 0",
+            "hi": "0 और 0"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{R_1^2}$ and $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{R_2^2}$",
+            "hi": "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{R_1^2}$ और $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{R_2^2}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Inside the conducting material ($R_1 < r < R_2$), the electrostatic field is strictly zero because free electrons redistribute until internal field cancels out. This induces $-q$ on the inner surface and $+q$ on the outer surface. For $r > R_2$, Gauss's law gives $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$. Revision points: (1) Electrostatic shielding: external fields cannot penetrate a closed conductor cavity; (2) If the shell is grounded, the outer charge $+q$ flows to earth, making $E = 0$ for $r > R_2$ as well; (3) Potential inside a conducting shell is constant and equal to the surface potential $V = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{R_1} - \\frac{q}{R_1} + \\frac{q}{R_2}\\right) = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{R_2}$ (for the conductor body); (4) Surface charge density is inversely proportional to radius of curvature ($\\sigma \\propto 1/R$) for conductors at the same potential.",
+        "hi": "चालक पदार्थ के भीतर ($R_1 < r < R_2$), स्थिरवैद्युत क्षेत्र शून्य होता है क्योंकि मुक्त इलेक्ट्रॉन तब तक पुनर्वितरित होते हैं जब तक आंतरिक क्षेत्र निरस्त न हो जाए। इससे आंतरिक सतह पर $-q$ और बाहरी सतह पर $+q$ प्रेरित होता है। $r > R_2$ के लिए, गॉस नियम से $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$। पुनरावृत्ति बिंदु: (1) स्थिरवैद्युत परिरक्षण: बाहरी क्षेत्र बंद चालक गुहा में प्रवेश नहीं कर सकते; (2) यदि कोश को भूसंपर्कित (grounded) किया जाए, तो बाहरी आवेश $+q$ पृथ्वी में चला जाता है, जिससे $r > R_2$ के लिए भी $E = 0$ हो जाता है; (3) चालक के भीतर विभव नियत रहता है और सतह के विभव के बराबर होता है; (4) समान विभव वाले चालकों के लिए पृष्ठीय आवेश घनत्व वक्रता त्रिज्या के व्युत्क्रमानुपाती ($\\sigma \\propto 1/R$) होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-02",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A wire of resistance $R$ is stretched uniformly until its length increases by $20\\%$. What is the percentage increase in its electrical resistance?",
+        "hi": "$R$ प्रतिरोध के एक तार को एकसमान रूप से तब तक खींचा जाता है जब तक कि उसकी लंबाई $20\\%$ न बढ़ जाए। इसके विद्युत प्रतिरोध में प्रतिशत वृद्धि क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "20%",
+            "hi": "20%"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "40%",
+            "hi": "40%"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "44%",
+            "hi": "44%"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "21%",
+            "hi": "21%"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "When a wire is stretched, its volume $V = A \\cdot l$ remains constant. Since $R = \\rho\\frac{l}{A} = \\rho\\frac{l^2}{V}$, we get $R \\propto l^2$. New length $l' = 1.2l$, so $R' = (1.2)^2 R = 1.44R$, which is a $44\\%$ increase. Revision points: (1) In terms of radius/diameter, $R = \\rho\\frac{V}{\\pi^2 r^4} \\propto \\frac{1}{r^4}$; (2) For small percentage changes ($<5\\%$), use binomial approximation: $\\frac{\\Delta R}{R} = 2\\frac{\\Delta l}{l} = -4\\frac{\\Delta r}{r}$; (3) Stretching changes resistance, NOT resistivity ($\\rho$), which depends only on material and temperature; (4) For metals, resistivity increases with temperature ($\\rho_T = \\rho_0[1 + \\alpha\\Delta T]$), while for semiconductors $\\alpha$ is negative.",
+        "hi": "जब किसी तार को खींचा जाता है, तो उसका आयतन $V = A \\cdot l$ नियत रहता है। चूँकि $R = \\rho\\frac{l}{A} = \\rho\\frac{l^2}{V}$, इसलिए $R \\propto l^2$। नई लंबाई $l' = 1.2l$, अतः $R' = (1.2)^2 R = 1.44R$, जो $44\\%$ की वृद्धि है। पुनरावृत्ति बिंदु: (1) त्रिज्या/व्यास के पदों में, $R \\propto \\frac{1}{r^4}$; (2) छोटे प्रतिशत परिवर्तनों ($<5\\%$) के लिए द्विपद सन्निकटन का उपयोग करें: $\\frac{\\Delta R}{R} = 2\\frac{\\Delta l}{l} = -4\\frac{\\Delta r}{r}$; (3) खींचने से प्रतिरोध बदलता है, प्रतिरोधकता ($\\rho$) नहीं, जो केवल पदार्थ और ताप पर निर्भर करती है; (4) धातुओं के लिए प्रतिरोधकता ताप के साथ बढ़ती है ($\\alpha > 0$), जबकि अर्धचालकों के लिए $\\alpha$ ऋणात्मक होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-03",
+      "subject": "physics",
+      "chapter": "Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A uniform solid cylinder and a uniform thin ring, both having the same mass and radius, are released simultaneously from rest at the top of an inclined plane of height $h$. Both roll down without slipping. If the ratio of the square of the translational speed of the cylinder to that of the ring at the bottom is $x : y$ (in simplest integer form), find $x + y$.",
+        "hi": "समान द्रव्यमान और त्रिज्या वाले एक एकसमान ठोस बेलन और एक एकसमान पतले वलय को $h$ ऊँचाई के आनत तल के शीर्ष से एक साथ विराम से छोड़ा जाता है। दोनों बिना फिसले नीचे लुढ़कते हैं। यदि तल पर बेलन की स्थानांतरीय चाल के वर्ग और वलय की स्थानांतरीय चाल के वर्ग का अनुपात $x : y$ (सरलतम पूर्णांक रूप में) है, तो $x + y$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 7,
+      "solution": {
+        "en": "For pure rolling down height $h$, $mgh = \\frac{1}{2}mv^2\\left(1 + \\frac{I}{mR^2}\\right) \\Rightarrow v^2 = \\frac{2gh}{1 + K^2/R^2}$. For a solid cylinder, $I = \\frac{1}{2}mR^2 \\Rightarrow \\frac{K^2}{R^2} = \\frac{1}{2}$, so $v_{\\text{cyl}}^2 = \\frac{2gh}{1.5} = \\frac{4}{3}gh$. For a ring, $I = mR^2 \\Rightarrow \\frac{K^2}{R^2} = 1$, so $v_{\\text{ring}}^2 = \\frac{2gh}{2} = gh$. Ratio $\\frac{v_{\\text{cyl}}^2}{v_{\\text{ring}}^2} = \\frac{4/3}{1} = \\frac{4}{3}$, giving $x + y = 4 + 3 = 7$. Revision points: (1) Rolling acceleration down an incline of angle $\\theta$: $a = \\frac{g\\sin\\theta}{1 + K^2/R^2}$; (2) Minimum friction coefficient required to prevent slipping: $\\mu_{\\min} = \\frac{\\tan\\theta}{1 + mR^2/I}$; (3) Race order from fastest to slowest: Solid Sphere ($K^2/R^2 = 2/5$) > Solid Cylinder ($1/2$) > Hollow Sphere ($2/3$) > Ring ($1$); (4) Static friction does zero work in pure rolling, so mechanical energy is conserved.",
+        "hi": "$h$ ऊँचाई से शुद्ध लोटनिक गति के लिए, $mgh = \\frac{1}{2}mv^2\\left(1 + \\frac{I}{mR^2}\\right) \\Rightarrow v^2 = \\frac{2gh}{1 + K^2/R^2}$। ठोस बेलन के लिए, $\\frac{K^2}{R^2} = \\frac{1}{2}$, अतः $v_{\\text{cyl}}^2 = \\frac{4}{3}gh$। वलय के लिए, $\\frac{K^2}{R^2} = 1$, अतः $v_{\\text{ring}}^2 = gh$। अनुपात $\\frac{v_{\\text{cyl}}^2}{v_{\\text{ring}}^2} = \\frac{4}{3}$, जिससे $x + y = 4 + 3 = 7$। पुनरावृत्ति बिंदु: (1) $\\theta$ कोण वाले आनत तल पर लोटनिक त्वरण: $a = \\frac{g\\sin\\theta}{1 + K^2/R^2}$; (2) फिसलने से रोकने के लिए न्यूनतम घर्षण गुणांक: $\\mu_{\\min} = \\frac{\\tan\\theta}{1 + mR^2/I}$; (3) सबसे तेज से सबसे धीमे का क्रम: ठोस गोला ($2/5$) > ठोस बेलन ($1/2$) > खोखला गोला ($2/3$) > वलय ($1$); (4) शुद्ध लोटनिक गति में स्थैतिक घर्षण शून्य कार्य करता है, अतः यांत्रिक ऊर्जा संरक्षित रहती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-04",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following complexes exhibits optical isomerism?",
+        "hi": "निम्नलिखित में से कौन-सा उपसहसंयोजन यौगिक प्रकाशिक समावयवता दर्शाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\text{trans-}[\\text{Co(en)}_2\\text{Cl}_2]^+$",
+            "hi": "$\\text{trans-}[\\text{Co(en)}_2\\text{Cl}_2]^+$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\text{cis-}[\\text{Co(en)}_2\\text{Cl}_2]^+$",
+            "hi": "$\\text{cis-}[\\text{Co(en)}_2\\text{Cl}_2]^+$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$",
+            "hi": "$[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$[\\text{Ni(CN)}_4]^{2-}$",
+            "hi": "$[\\text{Ni(CN)}_4]^{2-}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$\\text{cis-}[\\text{Co(en)}_2\\text{Cl}_2]^+$ lacks any plane of symmetry (POS) or center of symmetry (COS), making its mirror image non-superimposable (chiral). $\\text{trans-}[\\text{Co(en)}_2\\text{Cl}_2]^+$ has a plane of symmetry passing through the two $\\text{en}$ rings and Co, so it is optically inactive. Revision points: (1) Square planar complexes like $[\\text{Ni(CN)}_4]^{2-}$ rarely show optical isomerism because the molecular plane itself is a plane of symmetry; (2) Facial (fac) and meridional (mer) isomerism occurs in octahedral complexes of type $[\\text{Ma}_3\\text{b}_3]$ (both are optically inactive); (3) $[\\text{M(AA)}_3]$ type complexes (e.g., $[\\text{Co(ox)}_3]^{3-}$) are always optically active; (4) Linkage isomerism occurs with ambidentate ligands like $\\text{NO}_2^-$, $\\text{SCN}^-$, and $\\text{CN}^-$.",
+        "hi": "$\\text{cis-}[\\text{Co(en)}_2\\text{Cl}_2]^+$ में सममिति तल (POS) या सममिति केंद्र (COS) अनुपस्थित होता है, जिससे इसका दर्पण प्रतिबिंब अध्यारोपित नहीं होता (किरल)। $\\text{trans-}[\\text{Co(en)}_2\\text{Cl}_2]^+$ में सममिति तल उपस्थित होता है, अतः यह प्रकाशिक अक्रिय है। पुनरावृत्ति बिंदु: (1) वर्ग समतलीय संकुल जैसे $[\\text{Ni(CN)}_4]^{2-}$ सामान्यतः प्रकाशिक समावयवता नहीं दर्शाते क्योंकि अणु का तल स्वयं सममिति तल होता है; (2) फलकीय (fac) और रेखांशिक (mer) समावयवता $[\\text{Ma}_3\\text{b}_3]$ प्रकार के अष्टफलकीय संकुलों में होती है; (3) $[\\text{M(AA)}_3]$ प्रकार के संकुल सदैव प्रकाशिक सक्रिय होते हैं; (4) बंधनी समावयवता उभयदंती लिगैंड जैसे $\\text{NO}_2^-$, $\\text{SCN}^-$ के साथ होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-05",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following compounds will undergo Cannizzaro reaction when treated with $50\\%$ aqueous $\\text{NaOH}$, and also give a positive Tollens' test?",
+        "hi": "निम्नलिखित में से कौन-सा यौगिक $50\\%$ जलीय $\\text{NaOH}$ के साथ अभिक्रिया करने पर कैनिजारो अभिक्रिया देगा, और धनात्मक टॉलेन परीक्षण भी देगा?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Acetaldehyde ($\\text{CH}_3\\text{CHO}$)",
+            "hi": "ऐसीटैल्डिहाइड ($\\text{CH}_3\\text{CHO}$)"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$)",
+            "hi": "बेंजैल्डिहाइड ($\\text{C}_6\\text{H}_5\\text{CHO}$)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Acetone ($\\text{CH}_3\\text{COCH}_3$)",
+            "hi": "ऐसीटोन ($\\text{CH}_3\\text{COCH}_3$)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "2-Methylpropanal ($(\\text{CH}_3)_2\\text{CHCHO}$)",
+            "hi": "2-मेथिलप्रोपेनैल ($(\\text{CH}_3)_2\\text{CHCHO}$)"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Cannizzaro reaction requires aldehydes WITHOUT an $\\alpha$-hydrogen. Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) has no $\\alpha$-H, so it disproportionates into benzyl alcohol and sodium benzoate. Being an aldehyde, it also reduces Tollens' reagent to a silver mirror. Acetaldehyde and 2-methylpropanal have $\\alpha$-H, so they undergo Aldol condensation instead. Revision points: (1) Exception alert: 2-methylpropanal has one $\\alpha$-H, yet with strong base it can sometimes show disproportionation, though standard JEE tests stick to zero $\\alpha$-H (HCHO, $\\text{C}_6\\text{H}_5\\text{CHO}$, $\\text{R}_3\\text{C-CHO}$); (2) Benzaldehyde gives a positive Tollens' test, but FAILS Fehling's and Benedict's tests (aromatic aldehydes do not react with Fehling's); (3) In crossed Cannizzaro between HCHO and $\\text{C}_6\\text{H}_5\\text{CHO}$, HCHO is always oxidized to formate ($\\text{HCOO}^-$) because it is more reactive towards nucleophilic attack; (4) Formic acid ($\text{HCOOH}$) also gives a positive Tollens' test due to its aldehydic $-\\text{CHO}$ group.",
+        "hi": "कैनिजारो अभिक्रिया के लिए बिना $\\alpha$-हाइड्रोजन वाले ऐल्डिहाइड आवश्यक हैं। बेंजैल्डिहाइड ($\\text{C}_6\\text{H}_5\\text{CHO}$) में कोई $\\alpha$-H नहीं है, अतः यह असमानुपातन द्वारा बेंजिल ऐल्कोहॉल और सोडियम बेंजोएट बनाता है। ऐल्डिहाइड होने के कारण यह धनात्मक टॉलेन परीक्षण भी देता है। ऐसीटैल्डिहाइड और 2-मेथिलप्रोपेनैल में $\\alpha$-H है, अतः वे ऐल्डोल संघनन करते हैं। पुनरावृत्ति बिंदु: (1) मानक कैनिजारो उदाहरण: $\\text{HCHO}$, $\\text{C}_6\\text{H}_5\\text{CHO}$, $\\text{CCl}_3\\text{CHO}$; (2) बेंजैल्डिहाइड टॉलेन परीक्षण देता है, लेकिन फेहलिंग परीक्षण नहीं देता (ऐरोमैटिक ऐल्डिहाइड फेहलिंग विलयन से अभिक्रिया नहीं करते); (3) $\\text{HCHO}$ और $\\text{C}_6\\text{H}_5\\text{CHO}$ के बीच क्रॉस कैनिजारो में, $\\text{HCHO}$ सदैव ऑक्सीकृत होकर फॉर्मेट आयन बनाता है; (4) फॉर्मिक अम्ल ($\\text{HCOOH}$) भी धनात्मक टॉलेन परीक्षण देता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-06",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For a first-order reaction, the time required for $99.9\\%$ completion is $x$ times the half-life ($t_{1/2}$) of the reaction. Find the nearest integer value of $x$.",
+        "hi": "प्रथम कोटि की अभिक्रिया के लिए, $99.9\\%$ पूर्ण होने में लगने वाला समय अभिक्रिया की अर्ध-आयु ($t_{1/2}$) का $x$ गुना है। $x$ का निकटतम पूर्णांक मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 10,
+      "solution": {
+        "en": "For a first-order reaction, $t = \\frac{2.303}{k}\\log\\left(\\frac{100}{100 - 99.9}\\right) = \\frac{2.303}{k}\\log(1000) = \\frac{3 \\times 2.303}{k}$. Since $t_{1/2} = \\frac{0.693}{k} = \\frac{2.303 \\times 0.3010}{k}$, the ratio $\\frac{t_{99.9\\%}}{t_{1/2}} = \\frac{3}{0.3010} \\approx 9.966 \\approx 10$. Revision points: (1) Key first-order landmarks to memorize: $t_{75\\%} = 2t_{1/2}$, $t_{87.5\\%} = 3t_{1/2}$, $t_{90\\%} \\approx 3.32t_{1/2}$, $t_{99\\%} \\approx 6.64t_{1/2}$, $t_{99.9\\%} \\approx 10t_{1/2}$; (2) Half-life independence: for $n^{\\text{th}}$ order, $t_{1/2} \\propto [A]_0^{1-n}$ (so for $n=1$, $t_{1/2}$ is independent of initial concentration); (3) Zero-order completion time: $t_{100\\%} = 2t_{1/2} = \\frac{[A]_0}{k}$, whereas a first-order reaction theoretically never reaches $100\\%$ completion; (4) Unit of rate constant $k$ for $n^{\\text{th}}$ order is $\\text{mol}^{1-n}\\text{L}^{n-1}\\text{s}^{-1}$.",
+        "hi": "प्रथम कोटि की अभिक्रिया के लिए, $t = \\frac{2.303}{k}\\log\\left(\\frac{100}{100 - 99.9}\\right) = \\frac{3 \\times 2.303}{k}$। चूँकि $t_{1/2} = \\frac{2.303 \\times 0.3010}{k}$, अनुपात $\\frac{t_{99.9\\%}}{t_{1/2}} = \\frac{3}{0.3010} \\approx 9.966 \\approx 10$। पुनरावृत्ति बिंदु: (1) याद रखने योग्य प्रमुख मान: $t_{75\\%} = 2t_{1/2}$, $t_{87.5\\%} = 3t_{1/2}$, $t_{90\\%} \\approx 3.32t_{1/2}$, $t_{99\\%} \\approx 6.64t_{1/2}$, $t_{99.9\\%} \\approx 10t_{1/2}$; (2) $n$-वीं कोटि के लिए, $t_{1/2} \\propto [A]_0^{1-n}$ (प्रथम कोटि के लिए $t_{1/2}$ प्रारंभिक सांद्रता से स्वतंत्र होता है); (3) शून्य कोटि की पूर्णता का समय $t_{100\\%} = 2t_{1/2}$ होता है, जबकि प्रथम कोटि की अभिक्रिया सैद्धांतिक रूप से कभी $100\\%$ पूर्ण नहीं होती; (4) $n$-वीं कोटि के वेग स्थिरांक $k$ की इकाई $\\text{mol}^{1-n}\\text{L}^{n-1}\\text{s}^{-1}$ होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-07",
+      "subject": "maths",
+      "chapter": "Definite Integration",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of the definite integral $\\int_{0}^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} \\, dx$ is:",
+        "hi": "निश्चित समाकल $\\int_{0}^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} \\, dx$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{\\pi}{2}$",
+            "hi": "$\\frac{\\pi}{2}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{\\pi}{4}$",
+            "hi": "$\\frac{\\pi}{4}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\pi$",
+            "hi": "$\\pi$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0$",
+            "hi": "$0$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Using King's property $\\int_{a}^{b} f(x)\\,dx = \\int_{a}^{b} f(a+b-x)\\,dx$: replacing $x$ with $\\frac{\\pi}{2} - x$ turns $\\sin x$ into $\\cos x$ and vice versa. Adding the original integral $I$ and the transformed integral $I$ gives $2I = \\int_{0}^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\Rightarrow I = \\frac{\\pi}{4}$. Revision points: (1) General shortcut: $\\int_{a}^{b} \\frac{f(x)}{f(x) + f(a+b-x)}\\,dx = \\frac{b - a}{2}$; (2) Queen's property: $\\int_{0}^{2a} f(x)\\,dx = 2\\int_{0}^{a} f(x)\\,dx$ if $f(2a-x) = f(x)$, and $0$ if $f(2a-x) = -f(x)$; (3) Even/Odd property: $\\int_{-a}^{a} f(x)\\,dx = 0$ if $f(-x) = -f(x)$ (e.g., $\\int_{-1}^{1} x^3\\cos^4 x\\,dx = 0$); (4) Walli's formula helps evaluate $\\int_{0}^{\\pi/2} \\sin^n x \\cos^m x\\,dx$ in seconds.",
+        "hi": "किंग प्रगुण (King's property) $\\int_{a}^{b} f(x)\\,dx = \\int_{a}^{b} f(a+b-x)\\,dx$ का उपयोग करने पर: $x$ को $\\frac{\\pi}{2} - x$ से बदलने पर $\\sin x$, $\\cos x$ में बदल जाता है। दोनों समाकलों को जोड़ने पर $2I = \\int_{0}^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\Rightarrow I = \\frac{\\pi}{4}$। पुनरावृत्ति बिंदु: (1) व्यापक शॉर्टकट: $\\int_{a}^{b} \\frac{f(x)}{f(x) + f(a+b-x)}\\,dx = \\frac{b - a}{2}$; (2) क्वीन प्रगुण: यदि $f(2a-x) = -f(x)$, तो $\\int_{0}^{2a} f(x)\\,dx = 0$; (3) सम/विषम प्रगुण: विषम फलन के लिए $\\int_{-a}^{a} f(x)\\,dx = 0$; (4) वाली का सूत्र (Walli's formula) $\\int_{0}^{\\pi/2} \\sin^n x \\cos^m x\\,dx$ को सेकंडों में हल करने में मदद करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-08",
+      "subject": "maths",
+      "chapter": "Vectors",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are three unit vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, then the value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is:",
+        "hi": "यदि $\\vec{a}, \\vec{b}, \\vec{c}$ तीन मात्रक सदिश इस प्रकार हैं कि $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, तो $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$-3$",
+            "hi": "$-3$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$-\\frac{3}{2}$",
+            "hi": "$-\\frac{3}{2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{3}{2}$",
+            "hi": "$\\frac{3}{2}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Squaring the magnitude: $|\\vec{a} + \\vec{b} + \\vec{c}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$. Since $|\\vec{a}| = |\\vec{b}| = |\\vec{c}| = 1$, we get $3 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0 \\Rightarrow \\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = -\\frac{3}{2}$. Revision points: (1) Geometrically, $\\vec{a}, \\vec{b}, \\vec{c}$ form an equilateral triangle, so the angle between any two vectors is $120^\\circ$ ($\\cos 120^\\circ = -1/2$); (2) Minimum possible value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ for any three unit vectors is always $-\\frac{3}{2}$ (since $|\\vec{a}+\\vec{b}+\\vec{c}|^2 \\ge 0$); (3) Lagrange's identity: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$; (4) Vector triple product: $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$.",
+        "hi": "परिमाण का वर्ग करने पर: $|\\vec{a} + \\vec{b} + \\vec{c}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$। चूँकि $|\\vec{a}| = |\\vec{b}| = |\\vec{c}| = 1$, हमें $3 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0 \\Rightarrow -\\frac{3}{2}$ प्राप्त होता है। पुनरावृत्ति बिंदु: (1) ज्यामितीय रूप से, $\\vec{a}, \\vec{b}, \\vec{c}$ एक समबाहु त्रिभुज बनाते हैं, अतः किन्हीं दो सदिशों के बीच का कोण $120^\\circ$ होता है; (2) किन्हीं भी तीन मात्रक सदिशों के लिए $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ का न्यूनतम संभव मान सदैव $-\\frac{3}{2}$ होता है; (3) लग्रांज सर्वसमिका: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$; (4) सदिश त्रिक गुणनफल: $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-09",
+      "subject": "maths",
+      "chapter": "Quadratic Equations",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 6x - 2 = 0$ with $\\alpha > \\beta$, and $a_n = \\alpha^n - \\beta^n$ for $n \\ge 1$, then the value of $\\frac{a_{10} - 2a_8}{2a_9}$ is:",
+        "hi": "यदि $\\alpha$ और $\\beta$ समीकरण $x^2 - 6x - 2 = 0$ के मूल हैं जहाँ $\\alpha > \\beta$, और $n \\ge 1$ के लिए $a_n = \\alpha^n - \\beta^n$ है, तो $\\frac{a_{10} - 2a_8}{2a_9}$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$6$",
+            "hi": "$6$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Classic Newton's Sums / recurrence trick! Since $\\alpha$ and $\\beta$ satisfy $x^2 - 6x - 2 = 0$, we have $\\alpha^2 - 2 = 6\\alpha$ and $\\beta^2 - 2 = 6\\beta$. Multiply by $\\alpha^8$ and $\\beta^8$ respectively and subtract: $(\\alpha^{10} - \\beta^{10}) - 2(\\alpha^8 - \\beta^8) = 6(\\alpha^9 - \\beta^9) \\Rightarrow a_{10} - 2a_8 = 6a_9$. Thus $\\frac{a_{10} - 2a_8}{2a_9} = \\frac{6a_9}{2a_9} = 3$. Revision points: (1) Never solve for $\\alpha, \\beta$ explicitly when powers like $a_{10}$ appear — always use the root recurrence $a_n = p \\cdot a_{n-1} - q \\cdot a_{n-2}$ for $x^2 - px + q = 0$; (2) This works identically for $S_n = \\alpha^n + \\beta^n$ (Newton's identities); (3) Common roots condition: for $a_1x^2+b_1x+c_1=0$ and $a_2x^2+b_2x+c_2=0$, both roots are common iff $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$; (4) Location of roots: for a root $k$ to lie between $\\alpha$ and $\\beta$, simply check $a \\cdot f(k) < 0$.",
+        "hi": "चूँकि $\\alpha$ और $\\beta$ समीकरण $x^2 - 6x - 2 = 0$ के मूल हैं, इसलिए $\\alpha^2 - 2 = 6\\alpha$ और $\\beta^2 - 2 = 6\\beta$। क्रमशः $\\alpha^8$ और $\\beta^8$ से गुणा करके घटाने पर: $(\\alpha^{10} - \\beta^{10}) - 2(\\alpha^8 - \\beta^8) = 6(\\alpha^9 - \\beta^9) \\Rightarrow a_{10} - 2a_8 = 6a_9$। अतः $\\frac{a_{10} - 2a_8}{2a_9} = \\frac{6a_9}{2a_9} = 3$। पुनरावृत्ति बिंदु: (1) जब $a_{10}$ जैसी बड़ी घातें दी हों, तो कभी भी $\\alpha, \\beta$ का मान न निकालें — सदैव पुनरावृत्ति संबंध $a_n = p \\cdot a_{n-1} - q \\cdot a_{n-2}$ का उपयोग करें; (2) यह $S_n = \\alpha^n + \\beta^n$ के लिए भी समान रूप से कार्य करता है; (3) दोनों मूल उभयनिष्ठ होने की शर्त: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$; (4) यदि संख्या $k$ दोनों मूलों के बीच स्थित है, तो $a \\cdot f(k) < 0$ होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-12-10",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the remainder when $7^{103}$ is divided by $25$.",
+        "hi": "जब $7^{103}$ को $25$ से विभाजित किया जाता है, तो शेषफल ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 18,
+      "solution": {
+        "en": "Rewrite $7^{103} = 7 \\cdot (7^2)^{51} = 7 \\cdot (49)^{51} = 7 \\cdot (50 - 1)^{51}$. Expanding $(50 - 1)^{51} = \\binom{51}{0}50^{51} - \\dots + \\binom{51}{50}50^1(-1)^{50} - 1 = 25k - 1$. Multiplying by $7$ gives $7(25k - 1) = 175k - 7 = 25(7k - 1) + 18$. Since $0 \\le 18 < 25$, the remainder is $18$. Revision points: (1) Always group powers to get a number $1$ away from a multiple of the divisor (here $7^2 = 49 = 50 - 1$); (2) Remainder can NEVER be negative — if you get $-7$ modulo $25$, add $25$ to get $18$; (3) Sum of all binomial coefficients in $(1+x)^n$ is $2^n$, while sum of even/odd indexed coefficients is $2^{n-1}$; (4) Number of terms in $(x + y + z)^n$ is $\\binom{n+2}{2} = \\frac{(n+1)(n+2)}{2}$.",
+        "hi": "$7^{103} = 7 \\cdot (7^2)^{51} = 7 \\cdot (49)^{51} = 7 \\cdot (50 - 1)^{51}$ लिखें। द्विपद प्रमेय से $(50 - 1)^{51} = 25k - 1$। $7$ से गुणा करने पर $7(25k - 1) = 175k - 7 = 25(7k - 1) + 18$। चूँकि $0 \\le 18 < 25$, शेषफल $18$ है। पुनरावृत्ति बिंदु: (1) सदैव घातों को इस प्रकार व्यवस्थित करें कि भाजक के गुणज से $1$ अधिक या कम संख्या प्राप्त हो ($49 = 50 - 1$); (2) शेषफल कभी ऋणात्मक नहीं हो सकता — यदि $-7$ आए, तो $25$ जोड़कर $18$ प्राप्त करें; (3) $(1+x)^n$ में सभी द्विपद गुणांकों का योग $2^n$ होता है; (4) $(x + y + z)^n$ के प्रसार में पदों की संख्या $\\binom{n+2}{2} = \\frac{(n+1)(n+2)}{2}$ होती है।"
+      }
+    }
+  ]
+}

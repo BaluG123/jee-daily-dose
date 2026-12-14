@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-13",
+  "questions": [
+    {
+      "id": "dd-2026-12-13-01",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An ideal monoatomic gas undergoes a process in which its molar heat capacity is $C = 2R$. What is the polytropic equation of this process?",
+        "hi": "एक आदर्श एकपरमाणुक गैस एक ऐसे प्रक्रम से गुजरती है जिसमें उसकी मोलर ऊष्मा धारिता $C = 2R$ है। इस प्रक्रम का पॉलीट्रॉपिक समीकरण क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$PV^2 = \\text{constant}$",
+            "hi": "$PV^2 = \\text{नियतांक}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$PV^{1/2} = \\text{constant}$",
+            "hi": "$PV^{1/2} = \\text{नियतांक}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$PV^{-1} = \\text{constant}$",
+            "hi": "$PV^{-1} = \\text{नियतांक}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$PV^{5/3} = \\text{constant}$",
+            "hi": "$PV^{5/3} = \\text{नियतांक}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "For a polytropic process $PV^x = \\text{constant}$, the molar heat capacity is $C = C_V + \\frac{R}{1 - x}$. For a monoatomic gas, $C_V = \\frac{3}{2}R$. Given $C = 2R$: $2R = \\frac{3}{2}R + \\frac{R}{1 - x} \\Rightarrow \\frac{1}{2} = \\frac{1}{1 - x} \\Rightarrow 1 - x = 2 \\Rightarrow x = -1$. Thus, $PV^{-1} = \\text{constant}$ (or $P/V = \\text{constant}$). Revision points: (1) Special cases of $PV^x = \\text{const}$: $x = 0$ (isobaric, $C = C_P$), $x = 1$ (isothermal, $C = \\infty$), $x = \\gamma$ (adiabatic, $C = 0$), $x = \\infty$ (isochoric, $C = C_V$); (2) Degrees of freedom $f$: monoatomic ($f=3, \\gamma=5/3$), diatomic rigid ($f=5, \\gamma=7/5$), non-linear triatomic ($f=6, \\gamma=4/3$); (3) Work done in polytropic process: $W = \\frac{nR\\Delta T}{1 - x} = \\frac{P_2V_2 - P_1V_1}{1 - x}$; (4) Internal energy change $\\Delta U = nC_V\\Delta T$ holds for ALL processes of an ideal gas.",
+        "hi": "पॉलीट्रॉपिक प्रक्रम $PV^x = \\text{नियतांक}$ के लिए, मोलर ऊष्मा धारिता $C = C_V + \\frac{R}{1 - x}$ होती है। एकपरमाणुक गैस के लिए $C_V = \\frac{3}{2}R$। $C = 2R$ रखने पर: $2R = \\frac{3}{2}R + \\frac{R}{1 - x} \\Rightarrow x = -1$। अतः समीकरण $PV^{-1} = \\text{नियतांक}$ है। पुनरावृत्ति बिंदु: (1) $PV^x = \\text{नियतांक}$ की विशेष स्थितियाँ: $x = 0$ (समदाबी, $C = C_P$), $x = 1$ (समतापी, $C = \\infty$), $x = \\gamma$ (रुद्धोष्म, $C = 0$), $x = \\infty$ (समआयतनिक, $C = C_V$); (2) स्वातंत्र्य कोटि $f$: एकपरमाणुक ($f=3, \\gamma=5/3$), द्विपरमाणुक ($f=5, \\gamma=7/5$); (3) पॉलीट्रॉपिक प्रक्रम में कार्य: $W = \\frac{nR\\Delta T}{1 - x}$; (4) आदर्श गैस के सभी प्रक्रमों के लिए $\\Delta U = nC_V\\Delta T$ सत्य होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-02",
+      "subject": "physics",
+      "chapter": "Ray Optics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An equiconvex lens of focal length $f$ and refractive index $\\mu = 1.5$ is cut into two equal halves along a plane perpendicular to its principal axis. If these two plano-convex halves are now placed in contact with their curved surfaces facing each other, what is the focal length of the combination?",
+        "hi": "$f$ फोकस दूरी और $\\mu = 1.5$ अपवर्तनांक वाले एक समउत्तल लेंस को इसके मुख्य अक्ष के लंबवत तल के अनुदिश दो बराबर भागों में काटा जाता है। यदि इन दोनों समतलोत्तल भागों को इस प्रकार संपर्क में रखा जाए कि उनके वक्र पृष्ठ एक-दूसरे के सामने हों, तो संयोजन की फोकस दूरी क्या होगी?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2f$",
+            "hi": "$2f$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$f$",
+            "hi": "$f$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$f/2$",
+            "hi": "$f/2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\infty$",
+            "hi": "$\\infty$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Cutting an equiconvex lens perpendicular to the principal axis yields two plano-convex lenses, each of focal length $2f$ (since $\\frac{1}{f} = (\\mu-1)\\frac{2}{R}$, and for one curved face $\\frac{1}{f'} = (\\mu-1)\\frac{1}{R} = \\frac{1}{2f}$). Regardless of orientation (curved-to-curved or flat-to-flat), thin lenses in contact obey $\\frac{1}{F_{\\text{eq}}} = \\frac{1}{f_1} + \\frac{1}{f_2} = \\frac{1}{2f} + \\frac{1}{2f} = \\frac{1}{f} \\Rightarrow F_{\\text{eq}} = f$. Revision points: (1) Cutting a lens ALONG the principal axis keeps focal length unchanged ($f$), though image intensity drops to half; (2) If the space between the two curved halves is filled with water ($\\mu_w = 4/3$), it forms a diverging water lens in between, increasing $F_{\\text{eq}}$; (3) Silvering the flat face of a plano-convex lens of focal length $f_L$ makes it act like a concave mirror of focal length $f_m = \\frac{f_L}{2}$; (4) Immersing a glass lens ($\\mu = 1.5$) in a liquid with $\\mu_{\\text{liq}} > 1.5$ reverses its nature (convex becomes diverging).",
+        "hi": "मुख्य अक्ष के लंबवत समउत्तल लेंस को काटने पर दो समतलोत्तल लेंस प्राप्त होते हैं, जिनमें से प्रत्येक की फोकस दूरी $2f$ होती है। अभिविन्यास चाहे जो भी हो, संपर्क में रखे पतले लेंसों के लिए $\\frac{1}{F_{\\text{eq}}} = \\frac{1}{2f} + \\frac{1}{2f} = \\frac{1}{f} \\Rightarrow F_{\\text{eq}} = f$। पुनरावृत्ति बिंदु: (1) मुख्य अक्ष के अनुदिश काटने पर फोकस दूरी अपरिवर्तित ($f$) रहती है, लेकिन प्रतिबिंब की तीव्रता आधी हो जाती है; (2) समतलोत्तल लेंस के समतल पृष्ठ पर चाँदी की कलई करने पर वह $f_m = \\frac{f_L}{2}$ फोकस दूरी के अवतल दर्पण की तरह कार्य करता है; (3) काँच के लेंस ($\\mu = 1.5$) को $\\mu > 1.5$ वाले द्रव में डुबोने पर उसकी प्रकृति उलट जाती है (उत्तल लेंस अपसारी बन जाता है)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-03",
+      "subject": "physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "In a photoelectric effect experiment, when light of wavelength $400\\text{ nm}$ falls on a metal surface, the stopping potential is $1.1\\text{ V}$. When light of wavelength $300\\text{ nm}$ is used on the same metal, what is the new stopping potential in volts? (Take $hc = 1240\\text{ eV}\\cdot\\text{nm}$, round to two decimal places)",
+        "hi": "प्रकाश विद्युत प्रभाव के एक प्रयोग में, जब $400\\text{ nm}$ तरंगदैर्ध्य का प्रकाश एक धातु की सतह पर गिरता है, तो निरोधी विभव $1.1\\text{ V}$ होता है। जब उसी धातु पर $300\\text{ nm}$ तरंगदैर्ध्य के प्रकाश का उपयोग किया जाता है, तो नया निरोधी विभव वोल्ट में क्या होगा? ($hc = 1240\\text{ eV}\\cdot\\text{nm}$ लीजिए, दो दशमलव स्थानों तक पूर्णांकित करें)"
+      },
+      "options": [],
+      "correctAnswer": 2.13,
+      "solution": {
+        "en": "Photon energy at $400\\text{ nm}$: $E_1 = \\frac{1240}{400} = 3.10\\text{ eV}$. By Einstein's equation, $eV_0 = E - \\phi_0 \\Rightarrow 1.10 = 3.10 - \\phi_0 \\Rightarrow \\phi_0 = 2.00\\text{ eV}$. At $300\\text{ nm}$: $E_2 = \\frac{1240}{300} \\approx 4.133\\text{ eV}$. Thus, $eV_0' = 4.133 - 2.00 = 2.133\\text{ eV} \\Rightarrow V_0' = 2.13\\text{ V}$. Revision points: (1) Always use $E(\\text{in eV}) = \\frac{1240}{\\lambda(\\text{in nm})}$ (or $\\frac{1242}{\\lambda}$) to save massive calculation time in JEE; (2) Stopping potential $V_0$ depends ONLY on frequency/wavelength and work function — it is completely independent of light intensity; (3) Photocurrent (saturation current) is directly proportional to light intensity (number of photons/sec), provided $\\nu > \\nu_0$; (4) Slope of $V_0$ vs $\\nu$ graph is $\\frac{h}{e}$, which is a universal constant independent of the metal used.",
+        "hi": "$400\\text{ nm}$ पर फोटॉन ऊर्जा: $E_1 = \\frac{1240}{400} = 3.10\\text{ eV}$। आइंस्टीन समीकरण से, $1.10 = 3.10 - \\phi_0 \\Rightarrow \\phi_0 = 2.00\\text{ eV}$। $300\\text{ nm}$ पर: $E_2 = \\frac{1240}{300} \\approx 4.133\\text{ eV}$। अतः $V_0' = 4.133 - 2.00 = 2.13\\text{ V}$। पुनरावृत्ति बिंदु: (1) गणना का समय बचाने के लिए सदैव $E(\\text{eV में}) = \\frac{1240}{\\lambda(\\text{nm में})}$ का उपयोग करें; (2) निरोधी विभव $V_0$ केवल आवृत्ति और कार्यफलन पर निर्भर करता है, प्रकाश की तीव्रता पर नहीं; (3) संतृप्त प्रकाश-विद्युत धारा प्रकाश की तीव्रता के समानुपाती होती है; (4) $V_0$ बनाम $\\nu$ ग्राफ का ढाल $\\frac{h}{e}$ एक सार्वत्रिक नियतांक है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following pairs of species are isostructural (have the exact same molecular geometry) and have the same hybridization on the central atom?",
+        "hi": "निम्नलिखित में से प्रजातियों का कौन-सा युग्म समसंरचनात्मक (समान आणविक ज्यामिति) है और केंद्रीय परमाणु पर समान संकरण रखता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\text{XeF}_4$ and $\\text{SF}_4$",
+            "hi": "$\\text{XeF}_4$ और $\\text{SF}_4$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\text{I}_3^-$ and $\\text{XeF}_2$",
+            "hi": "$\\text{I}_3^-$ और $\\text{XeF}_2$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\text{BF}_3$ and $\\text{NF}_3$",
+            "hi": "$\\text{BF}_3$ और $\\text{NF}_3$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\text{SO}_3^{2-}$ and $\\text{NO}_3^-$",
+            "hi": "$\\text{SO}_3^{2-}$ और $\\text{NO}_3^-$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Both $\\text{I}_3^-$ and $\\text{XeF}_2$ have $2$ bond pairs and $3$ lone pairs around the central atom (steric number $5 \\Rightarrow sp^3d$ hybridization). All $3$ lone pairs occupy equatorial positions to minimize repulsion, making both molecules **linear**. Revision points: (1) $\\text{XeF}_4$ ($sp^3d^2$, $4$ BP + $2$ LP) is square planar, whereas $\\text{SF}_4$ ($sp^3d$, $4$ BP + $1$ LP) is see-saw; (2) $\\text{BF}_3$ ($sp^2$, $0$ LP) is trigonal planar, whereas $\\text{NF}_3$ ($sp^3$, $1$ LP) is trigonal pyramidal; (3) $\\text{SO}_3^{2-}$ ($sp^3$, $1$ LP) is pyramidal, whereas $\\text{NO}_3^-$ ($sp^2$, $0$ LP) is trigonal planar; (4) Bent's rule: more electronegative atoms prefer orbitals with less $s$-character (axial positions in $sp^3d$, e.g., $\\text{PCl}_3\\text{F}_2$ has F at axial positions).",
+        "hi": "$\\text{I}_3^-$ और $\\text{XeF}_2$ दोनों में केंद्रीय परमाणु के चारों ओर $2$ आबंध युग्म और $3$ एकाकी युग्म (स्टेरिक संख्या $5 \\Rightarrow sp^3d$ संकरण) होते हैं। तीनों एकाकी युग्म निरक्षीय (equatorial) स्थिति में रहते हैं, जिससे दोनों अणु **रेखीय (linear)** होते हैं। पुनरावृत्ति बिंदु: (1) $\\text{XeF}_4$ वर्ग समतलीय है, जबकि $\\text{SF}_4$ ढेकुली (see-saw) आकृति का है; (2) $\\text{BF}_3$ त्रिकोणीय समतलीय है, जबकि $\\text{NF}_3$ त्रिकोणीय पिरामिडी है; (3) $\\text{SO}_3^{2-}$ पिरामिडी है, जबकि $\\text{NO}_3^-$ त्रिकोणीय समतलीय है; (4) बेंट नियम (Bent's rule): अधिक विद्युतऋणी परमाणु $sp^3d$ में अक्षीय (axial) स्थिति पसंद करते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-05",
+      "subject": "chemistry",
+      "chapter": "Amines",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is the correct order of basic strength in **aqueous solution**?",
+        "hi": "**जलीय विलयन** में क्षारीय सामर्थ्य का निम्नलिखित में से कौन-सा क्रम सही है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$(\\text{CH}_3)_3\\text{N} > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$",
+            "hi": "$(\\text{CH}_3)_3\\text{N} > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$",
+            "hi": "$(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_2\\text{H}_5\\text{NH}_2 > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{NH}_3$",
+            "hi": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_2\\text{H}_5\\text{NH}_2 > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{NH}_3$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$",
+            "hi": "$\\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "In aqueous phase, basicity is governed by three competing factors: $+I$ effect ($3^\\circ > 2^\\circ > 1^\\circ$), solvation/hydration of the conjugate acid ($1^\\circ > 2^\\circ > 3^\\circ$), and steric hindrance. For **methyl** groups (small steric/inductive effect), hydration dominates over $+I$, giving the order **$2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$** (memorize code: **213**). Revision points: (1) For **ethyl** groups in water, stronger $+I$ pushes $3^\\circ$ ahead of $1^\\circ$, giving **$2^\\circ > 3^\\circ > 1^\\circ > \\text{NH}_3$** (memorize code: **231**); (2) In the **gas phase**, only $+I$ operates, so basicity is strictly **$3^\\circ > 2^\\circ > 1^\\circ > \\text{NH}_3$**; (3) Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is far weaker than $\\text{NH}_3$ because the nitrogen lone pair is delocalized into the benzene ring; (4) Ortho-substituted anilines are almost always weaker bases than aniline due to the **ortho-effect** (steric inhibition of protonation).",
+        "hi": "जलीय प्रावस्था में क्षारीयता तीन कारकों पर निर्भर करती है: $+I$ प्रभाव, संयुग्मी अम्ल का जलयोजन ($1^\\circ > 2^\\circ > 3^\\circ$), और त्रिविम बाधा। **मेथिल** समूहों के लिए क्रम **$2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$** (कोड: **213**) होता है। पुनरावृत्ति बिंदु: (1) जल में **एथिल** समूहों के लिए क्रम **$2^\\circ > 3^\\circ > 1^\\circ > \\text{NH}_3$** (कोड: **231**) होता है; (2) **गैस प्रावस्था** में केवल $+I$ प्रभाव कार्य करता है, अतः क्रम **$3^\\circ > 2^\\circ > 1^\\circ > \\text{NH}_3$** होता है; (3) ऐनिलीन, $\\text{NH}_3$ से बहुत दुर्बल क्षारक है क्योंकि नाइट्रोजन का एकाकी युग्म बेंजीन वलय में विस्थानीकृत होता है; (4) ऑर्थो-प्रतिस्थापित ऐनिलीन **ऑर्थो-प्रभाव** के कारण ऐनिलीन से दुर्बल क्षारक होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Calculate the EMF (in V) at $298\\text{ K}$ of the cell: $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(0.01\\text{ M}) \\parallel \\text{Cu}^{2+}(1.0\\text{ M}) \\mid \\text{Cu}(s)$, given $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, and $\\frac{2.303RT}{F} = 0.06\\text{ V}$. (Round to two decimal places)",
+        "hi": "$298\\text{ K}$ पर सेल $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(0.01\\text{ M}) \\parallel \\text{Cu}^{2+}(1.0\\text{ M}) \\mid \\text{Cu}(s)$ का EMF (V में) ज्ञात कीजिए, दिया गया है $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, और $\\frac{2.303RT}{F} = 0.06\\text{ V}$। (दो दशमलव स्थानों तक पूर्णांकित करें)"
+      },
+      "options": [],
+      "correctAnswer": 1.16,
+      "solution": {
+        "en": "First find $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = 0.34 - (-0.76) = 1.10\\text{ V}$. Cell reaction: $\\text{Zn}(s) + \\text{Cu}^{2+} \\to \\text{Zn}^{2+} + \\text{Cu}(s)$ ($n = 2$). Reaction quotient $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = \\frac{0.01}{1.0} = 10^{-2}$. By Nernst equation: $E_{\\text{cell}} = 1.10 - \\frac{0.06}{2}\\log(10^{-2}) = 1.10 - 0.03(-2) = 1.10 + 0.06 = 1.16\\text{ V}$. Revision points: (1) Always check if given potentials are Reduction Potentials (SRP) — if oxidation potential is given, flip the sign before using $E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$; (2) Pure solids and liquids have activity $= 1$, so they never appear in $Q$; (3) At equilibrium, $E_{\\text{cell}} = 0$ and $\\Delta G = 0$, giving $E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log K_c$; (4) $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$ (note: $E^\\circ$ is an intensive property and is NOT multiplied by $n$ when balancing reactions).",
+        "hi": "पहले $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = 0.34 - (-0.76) = 1.10\\text{ V}$ ज्ञात करें। अभिक्रिया कोटि $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = \\frac{0.01}{1.0} = 10^{-2}$ ($n = 2$)। नेर्न्स्ट समीकरण से: $E_{\\text{cell}} = 1.10 - \\frac{0.06}{2}\\log(10^{-2}) = 1.10 + 0.06 = 1.16\\text{ V}$। पुनरावृत्ति बिंदु: (1) सदैव जाँच लें कि दिए गए विभव मानक अपचयन विभव (SRP) हैं; (2) शुद्ध ठोस और द्रव की सक्रियता $1$ होती है, अतः वे $Q$ में नहीं आते; (3) साम्यावस्था पर $E_{\\text{cell}} = 0$ होता है और $E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log K_c$; (4) $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$ ($E^\\circ$ एक गहन गुण है, समीकरण संतुलित करने पर इसे गुणा नहीं किया जाता)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-07",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The integrating factor (I.F.) of the linear differential equation $(1 + x^2)\\frac{dy}{dx} + 2xy = \\cot x$ is:",
+        "hi": "रैखिक अवकल समीकरण $(1 + x^2)\\frac{dy}{dx} + 2xy = \\cot x$ का समाकलन गुणक (I.F.) है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1 + x^2$",
+            "hi": "$1 + x^2$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{1}{1 + x^2}$",
+            "hi": "$\\frac{1}{1 + x^2}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$e^{1 + x^2}$",
+            "hi": "$e^{1 + x^2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\ln(1 + x^2)$",
+            "hi": "$\\ln(1 + x^2)$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "First convert to standard form $\\frac{dy}{dx} + P(x)y = Q(x)$ by dividing by $(1 + x^2)$: $\\frac{dy}{dx} + \\frac{2x}{1 + x^2}y = \\frac{\\cot x}{1 + x^2}$. Here $P(x) = \\frac{2x}{1 + x^2}$. Integrating factor $\\text{I.F.} = e^{\\int \\frac{2x}{1+x^2}\\,dx} = e^{\\ln(1 + x^2)} = 1 + x^2$. Revision points: (1) Always make the coefficient of $\\frac{dy}{dx}$ equal to $1$ BEFORE identifying $P(x)$; (2) General solution is $y \\cdot (\\text{I.F.}) = \\int Q(x) \\cdot (\\text{I.F.})\\,dx + C$; (3) Bernoulli's equation $\\frac{dy}{dx} + Py = Qy^n$ reduces to linear form via substitution $v = y^{1-n}$; (4) Order of a differential equation is always defined, whereas degree is undefined if derivatives appear inside transcendental functions like $\\sin(dy/dx)$ or $e^{dy/dx}$.",
+        "hi": "पहले $(1 + x^2)$ से भाग देकर मानक रूप $\\frac{dy}{dx} + P(x)y = Q(x)$ में बदलें: $\\frac{dy}{dx} + \\frac{2x}{1 + x^2}y = \\frac{\\cot x}{1 + x^2}$। यहाँ $P(x) = \\frac{2x}{1 + x^2}$। समाकलन गुणक $\\text{I.F.} = e^{\\int \\frac{2x}{1+x^2}\\,dx} = e^{\\ln(1 + x^2)} = 1 + x^2$। पुनरावृत्ति बिंदु: (1) $P(x)$ की पहचान करने से पहले सदैव $\\frac{dy}{dx}$ का गुणांक $1$ बनाएं; (2) व्यापक हल $y \\cdot (\\text{I.F.}) = \\int Q(x) \\cdot (\\text{I.F.})\\,dx + C$ होता है; (3) बर्नौली समीकरण $\\frac{dy}{dx} + Py = Qy^n$ को $v = y^{1-n}$ रखकर रैखिक रूप में बदला जाता है; (4) अवकल समीकरण की कोटि सदैव परिभाषित होती है, जबकि घात तब अपरिभाषित होती है जब अवकलज $\\sin(dy/dx)$ आदि के अंदर हो।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-08",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "The locus of the point of intersection of two perpendicular tangents to the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ is:",
+        "hi": "दीर्घवृत्त $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ की दो परस्पर लंबवत स्पर्श रेखाओं के प्रतिच्छेद बिंदु का बिंदुपथ है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$x^2 + y^2 = 7$",
+            "hi": "$x^2 + y^2 = 7$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$x^2 + y^2 = 25$",
+            "hi": "$x^2 + y^2 = 25$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$x^2 + y^2 = 16$",
+            "hi": "$x^2 + y^2 = 16$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$x + y = 5$",
+            "hi": "$x + y = 5$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The locus of the point of intersection of perpendicular tangents to a conic is its **Director Circle**. For an ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, the director circle is $x^2 + y^2 = a^2 + b^2$. Here $a^2 = 16, b^2 = 9$, so $x^2 + y^2 = 16 + 9 = 25$. Revision points: (1) Director circle of Circle $x^2 + y^2 = r^2$ is $x^2 + y^2 = 2r^2$; (2) Director circle of Hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ is $x^2 + y^2 = a^2 - b^2$ (note: only exists if $a > b$); (3) For a Parabola $y^2 = 4ax$, the locus of perpendicular tangents is its **Directrix** ($x = -a$); (4) Condition of tangency of line $y = mx + c$ to ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is $c^2 = a^2m^2 + b^2$.",
+        "hi": "किसी शांकव की दो परस्पर लंबवत स्पर्श रेखाओं के प्रतिच्छेद बिंदु का बिंदुपथ उसका **नियामक वृत्त (Director Circle)** होता है। दीर्घवृत्त $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ के लिए नियामक वृत्त $x^2 + y^2 = a^2 + b^2$ होता है। यहाँ $a^2 = 16, b^2 = 9$, अतः $x^2 + y^2 = 16 + 9 = 25$। पुनरावृत्ति बिंदु: (1) वृत्त $x^2 + y^2 = r^2$ का नियामक वृत्त $x^2 + y^2 = 2r^2$ होता है; (2) अतिपरवलय $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ का नियामक वृत्त $x^2 + y^2 = a^2 - b^2$ होता है ($a > b$ के लिए); (3) परवलय $y^2 = 4ax$ के लिए लंबवत स्पर्श रेखाओं का प्रतिच्छेद बिंदु उसकी **नियता (Directrix)** ($x = -a$) पर स्थित होता है; (4) रेखा $y = mx + c$ के दीर्घवृत्त को स्पर्श करने की शर्त $c^2 = a^2m^2 + b^2$ है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-09",
+      "subject": "maths",
+      "chapter": "Limits, Continuity and Differentiability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Evaluate the limit: $\\lim_{x \\to 0} \\frac{e^{3x} - 1 - 3x}{x^2}$",
+        "hi": "सीमा का मान ज्ञात कीजिए: $\\lim_{x \\to 0} \\frac{e^{3x} - 1 - 3x}{x^2}$"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{3}{2}$",
+            "hi": "$\\frac{3}{2}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{9}{2}$",
+            "hi": "$\\frac{9}{2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$9$",
+            "hi": "$9$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Using Taylor series expansion $e^t = 1 + t + \\frac{t^2}{2!} + \\frac{t^3}{3!} + \\dots$ with $t = 3x$: $e^{3x} = 1 + 3x + \\frac{9x^2}{2} + \\frac{27x^3}{6} + \\dots$. Subtracting $(1 + 3x)$ and dividing by $x^2$ leaves $\\frac{9}{2} + \\frac{9}{2}x + \\dots \\to \\frac{9}{2}$ as $x \\to 0$. (Alternatively, apply L'Hôpital's rule twice). Revision points: (1) Essential Taylor expansions for JEE limits: $\\sin x = x - \\frac{x^3}{6} + \\dots$, $\\cos x = 1 - \\frac{x^2}{2} + \\dots$, $\\tan x = x + \\frac{x^3}{3} + \\dots$, $\\ln(1+x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\dots$; (2) $1^{\\infty}$ indeterminate form: $\\lim_{x \\to a} [f(x)]^{g(x)} = e^{\\lim_{x \\to a} g(x)[f(x) - 1]}$; (3) Sandwich (Squeeze) theorem is ideal when $\\sin(1/x)$ or greatest integer $[x]$ appears; (4) Differentiability at $x=a$ implies continuity at $x=a$, but not vice versa (e.g., $|x|$ at $x=0$).",
+        "hi": "टेलर श्रेणी प्रसार $e^t = 1 + t + \\frac{t^2}{2!} + \\dots$ में $t = 3x$ रखने पर: $e^{3x} = 1 + 3x + \\frac{9x^2}{2} + \\dots$। $(1 + 3x)$ घटाने और $x^2$ से भाग देने पर $\\frac{9}{2}$ प्राप्त होता है। (वैकल्पिक रूप से दो बार L'Hôpital नियम लगाएं)। पुनरावृत्ति बिंदु: (1) महत्वपूर्ण प्रसार: $\\sin x = x - \\frac{x^3}{6}$, $\\cos x = 1 - \\frac{x^2}{2}$, $\\tan x = x + \\frac{x^3}{3}$, $\\ln(1+x) = x - \\frac{x^2}{2}$; (2) $1^{\\infty}$ अनिर्धार्य रूप: $\\lim_{x \\to a} [f(x)]^{g(x)} = e^{\\lim_{x \\to a} g(x)[f(x) - 1]}$; (3) अवकलनीयता से सांतत्य सिद्ध होता है, लेकिन विलोम सत्य नहीं है (जैसे $x=0$ पर $|x|$)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-13-10",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If the sum of the first $n$ terms of an A.P. is $S_n = 3n^2 + 5n$ and its $m^{\\text{th}}$ term is $T_m = 164$, find the value of $m$.",
+        "hi": "यदि किसी समांतर श्रेणी (A.P.) के प्रथम $n$ पदों का योग $S_n = 3n^2 + 5n$ है और इसका $m$-वाँ पद $T_m = 164$ है, तो $m$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 27,
+      "solution": {
+        "en": "For an A.P., if $S_n = An^2 + Bn$, the common difference is instantly $d = 2A = 6$ and first term is $a = A + B = 3 + 5 = 8$. Thus $T_m = a + (m - 1)d = 8 + (m - 1)6 = 164 \\Rightarrow 6(m - 1) = 156 \\Rightarrow m - 1 = 26 \\Rightarrow m = 27$. Revision points: (1) Universal relation for ANY sequence: $T_n = S_n - S_{n-1}$ (for $n \\ge 2$); (2) In an A.P., $S_n$ is always a quadratic in $n$ with zero constant term ($An^2 + Bn$); if a constant $C$ is present, it is an A.P. from the 2nd term onwards; (3) AM $\\ge$ GM $\\ge$ HM holds for positive real numbers, with equality iff all numbers are equal — crucial for finding minimum values; (4) Sum of infinite G.P. is $S_\\infty = \\frac{a}{1 - r}$ valid only when $|r| < 1$.",
+        "hi": "किसी समांतर श्रेणी (A.P.) के लिए, यदि $S_n = An^2 + Bn$, तो सार्व अंतर $d = 2A = 6$ और प्रथम पद $a = A + B = 8$ होता है। अतः $T_m = 8 + (m - 1)6 = 164 \\Rightarrow 6(m - 1) = 156 \\Rightarrow m = 27$। पुनरावृत्ति बिंदु: (1) किसी भी अनुक्रम के लिए सार्वत्रिक संबंध: $T_n = S_n - S_{n-1}$; (2) A.P. में $S_n$ सदैव $n$ में एक द्विघात व्यंजक होता है जिसका अचर पद शून्य होता है ($An^2 + Bn$); (3) धनात्मक वास्तविक संख्याओं के लिए $\\text{AM} \\ge \\text{GM} \\ge \\text{HM}$; (4) अनंत गुणोत्तर श्रेणी का योग $S_\\infty = \\frac{a}{1 - r}$ केवल $|r| < 1$ के लिए मान्य है।"
+      }
+    }
+  ]
+}
