@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": "dd-2026-12-16-jee-01",
+      "subject": "physics",
+      "chapter": "Electrostatics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Two identical conducting spheres carry charges $+6\\,\\mu\\text{C}$ and $-2\\,\\mu\\text{C}$ and are separated by a distance $r$ in air, experiencing an electrostatic force of magnitude $F_1$. They are brought into contact and then separated again to the same distance $r$, now experiencing a force of magnitude $F_2$. What is the ratio $\\frac{F_1}{F_2}$?",
+        "hi": "दो समान चालक गोलों पर आवेश $+6\\,\\mu\\text{C}$ तथा $-2\\,\\mu\\text{C}$ हैं और वे वायु में $r$ दूरी पर रखे हैं, जिससे उन पर स्थिरवैद्युत बल का परिमाण $F_1$ है। उन्हें संपर्क में लाकर पुनः उसी दूरी $r$ पर रखा जाता है, जिससे बल का परिमाण $F_2$ हो जाता है। अनुपात $\\frac{F_1}{F_2}$ क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{1}{3}$",
+            "hi": "$\\frac{1}{3}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$12$",
+            "hi": "$12$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{1}{12}$",
+            "hi": "$\\frac{1}{12}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Initially, $F_1 \\propto |(+6)(-2)| = 12$. When identical conducting spheres touch, charge distributes equally: each gets $\\frac{+6 + (-2)}{2} = +2\\,\\mu\\text{C}$. After separation, $F_2 \\propto |(+2)(+2)| = 4$. Thus $\\frac{F_1}{F_2} = \\frac{12}{4} = 3$. Revision points: (1) Coulomb's law in a medium of dielectric constant $K$ gives $F_{\\text{med}} = \\frac{F_{\\text{air}}}{K}$; (2) Electric field inside a charged conductor is zero in electrostatics, and excess charge resides on the outer surface; (3) Electrostatic force is conservative and central; (4) Potential inside a spherical shell equals its surface potential $\\frac{kQ}{R}$.",
+        "hi": "प्रारंभ में, $F_1 \\propto |(+6)(-2)| = 12$। समान चालक गोलों के संपर्क में आने पर आवेश समान रूप से बँटता है: प्रत्येक पर $\\frac{+6 + (-2)}{2} = +2\\,\\mu\\text{C}$। अलग करने पर $F_2 \\propto |(+2)(+2)| = 4$, अतः $\\frac{F_1}{F_2} = \\frac{12}{4} = 3$। पुनरावृत्ति बिंदु: (1) परावैद्युतांक $K$ वाले माध्यम में बल $F_{\\text{med}} = \\frac{F_{\\text{air}}}{K}$ होता है; (2) स्थिरवैद्युतिकी में चालक के भीतर विद्युत क्षेत्र शून्य होता है; (3) स्थिरवैद्युत बल संरक्षी होता है; (4) गोलीय कोश के भीतर विभव सतह के विभव $\\frac{kQ}{R}$ के बराबर होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-02",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A particle executes simple harmonic motion with amplitude $A = 10\\text{ cm}$. At what displacement $x$ (in $\\text{cm}$) from the mean position is its kinetic energy equal to three times its potential energy?",
+        "hi": "एक कण $A = 10\\text{ cm}$ आयाम से सरल आवर्त गति करता है। माध्य स्थिति से किस विस्थापन $x$ ($\\text{cm}$ में) पर इसकी गतिज ऊर्जा, स्थितिज ऊर्जा की तीन गुनी होगी?"
+      },
+      "options": [],
+      "correctAnswer": 5,
+      "solution": {
+        "en": "In SHM, kinetic energy $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ and potential energy $U = \\frac{1}{2}m\\omega^2 x^2$. Given $K = 3U \\Rightarrow A^2 - x^2 = 3x^2 \\Rightarrow 4x^2 = A^2 \\Rightarrow |x| = \\frac{A}{2} = \\frac{10}{2} = 5\\text{ cm}$. Revision points: (1) Total mechanical energy $E = K + U = \\frac{1}{2}m\\omega^2 A^2$ is constant and proportional to $A^2$; (2) $K = U$ occurs at $|x| = \\frac{A}{\\sqrt{2}}$; (3) Maximum speed is $v_{\\max} = \\omega A$ at mean position ($x = 0$) and maximum acceleration is $a_{\\max} = \\omega^2 A$ at extremes ($x = \\pm A$); (4) Time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$ (for $L \\ll R_{\\text{Earth}}$).",
+        "hi": "SHM में गतिज ऊर्जा $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ तथा स्थितिज ऊर्जा $U = \\frac{1}{2}m\\omega^2 x^2$ होती है। $K = 3U$ से $A^2 - x^2 = 3x^2 \\Rightarrow 4x^2 = A^2 \\Rightarrow |x| = \\frac{A}{2} = 5\\text{ cm}$। पुनरावृत्ति बिंदु: (1) कुल ऊर्जा $E = \\frac{1}{2}m\\omega^2 A^2$ नियत रहती है; (2) $|x| = \\frac{A}{\\sqrt{2}}$ पर $K = U$ होता है; (3) अधिकतम चाल $\\omega A$ तथा अधिकतम त्वरण $\\omega^2 A$; (4) सरल लोलक का आवर्तकाल $T = 2\\pi\\sqrt{\\frac{L}{g}}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-03",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A ray of light is incident normally on one refracting face of a glass prism of refracting angle $A = 45^\\circ$ and refractive index $\\mu = \\sqrt{2}$. The angle of deviation of the emergent ray is:",
+        "hi": "एक प्रकाश किरण $A = 45^\\circ$ अपवर्तक कोण तथा $\\mu = \\sqrt{2}$ अपवर्तनांक वाले काँच के प्रिज्म के एक फलक पर अभिलंबवत आपतित होती है। निर्गत किरण का विचलन कोण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$30^\\circ$",
+            "hi": "$30^\\circ$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$45^\\circ$",
+            "hi": "$45^\\circ$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$60^\\circ$",
+            "hi": "$60^\\circ$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$90^\\circ$",
+            "hi": "$90^\\circ$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "At normal incidence on the first face, $i_1 = 0^\\circ$ and $r_1 = 0^\\circ$. Since $r_1 + r_2 = A$, we get $r_2 = 45^\\circ$. At the second face, $\\sin e = \\mu \\sin r_2 = \\sqrt{2}\\sin 45^\\circ = 1 \\Rightarrow e = 90^\\circ$. Total deviation is $\\delta = i_1 + e - A = 0^\\circ + 90^\\circ - 45^\\circ = 45^\\circ$. Revision points: (1) Prism formula: $\\delta = i + e - A$ and $r_1 + r_2 = A$; (2) At minimum deviation ($\\delta_m$), $i = e$ and $r_1 = r_2 = \\frac{A}{2}$, giving $\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}$; (3) For a thin prism ($A \\le 10^\\circ$), $\\delta \\approx (\\mu - 1)A$; (4) Critical angle satisfies $\\sin i_c = \\frac{1}{\\mu}$ for light going from denser medium $\\mu$ to air.",
+        "hi": "प्रथम फलक पर अभिलंबवत आपतन से $i_1 = 0^\\circ$ तथा $r_1 = 0^\\circ$ है। चूँकि $r_1 + r_2 = A$, अतः $r_2 = 45^\\circ$। द्वितीय फलक पर $\\sin e = \\mu \\sin r_2 = \\sqrt{2}\\sin 45^\\circ = 1 \\Rightarrow e = 90^\\circ$। विचलन कोण $\\delta = i_1 + e - A = 0^\\circ + 90^\\circ - 45^\\circ = 45^\\circ$ है। पुनरावृत्ति बिंदु: (1) $\\delta = i + e - A$ तथा $r_1 + r_2 = A$; (2) न्यूनतम विचलन पर $i = e$; (3) पतले प्रिज्म हेतु $\\delta \\approx (\\mu - 1)A$; (4) क्रांतिक कोण $\\sin i_c = \\frac{1}{\\mu}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-04",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For a Daniel cell at $298\\text{ K}$ with $[\\text{Zn}^{2+}] = 0.01\\text{ M}$ and $[\\text{Cu}^{2+}] = 1.0\\text{ M}$, given $E^\\circ_{\\text{cell}} = 1.10\\text{ V}$ and $\\frac{2.303RT}{F} = 0.059\\text{ V}$, the cell potential $E_{\\text{cell}}$ is:",
+        "hi": "$298\\text{ K}$ पर एक डेनियल सेल के लिए जहाँ $[\\text{Zn}^{2+}] = 0.01\\text{ M}$ तथा $[\\text{Cu}^{2+}] = 1.0\\text{ M}$ हैं, यदि $E^\\circ_{\\text{cell}} = 1.10\\text{ V}$ तथा $\\frac{2.303RT}{F} = 0.059\\text{ V}$ हो, तो सेल विभव $E_{\\text{cell}}$ है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1.159\\text{ V}$",
+            "hi": "$1.159\\text{ V}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1.041\\text{ V}$",
+            "hi": "$1.041\\text{ V}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1.100\\text{ V}$",
+            "hi": "$1.100\\text{ V}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1.218\\text{ V}$",
+            "hi": "$1.218\\text{ V}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Cell reaction: $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\to \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$ ($n = 2$). By the Nernst equation, $E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{0.059}{2}\\log\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = 1.10 - 0.0295\\log\\left(\\frac{0.01}{1.0}\\right) = 1.10 - 0.0295(-2) = 1.10 + 0.059 = 1.159\\text{ V}$. Revision points: (1) $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$; (2) At equilibrium, $E_{\\text{cell}} = 0$ and $\\log K_c = \\frac{nE^\\circ_{\\text{cell}}}{0.059}$ at $298\\text{ K}$; (3) Molar conductivity $\\Lambda_m$ increases on dilution for both strong and weak electrolytes; (4) Kohlrausch law: $\\Lambda^\\circ_m = \\nu_+\\lambda^\\circ_+ + \\nu_-\\lambda^\\circ_-$.",
+        "hi": "सेल अभिक्रिया: $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\to \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$ ($n = 2$)। नेर्न्स्ट समीकरण से $E_{\\text{cell}} = 1.10 - \\frac{0.059}{2}\\log\\left(\\frac{0.01}{1.0}\\right) = 1.10 + 0.059 = 1.159\\text{ V}$। पुनरावृत्ति बिंदु: (1) $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$; (2) साम्य पर $E_{\\text{cell}} = 0$; (3) तनुता बढ़ाने पर मोलर चालकता $\\Lambda_m$ बढ़ती है; (4) कोलराउश नियम।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following coordination compounds is **diamagnetic** and has a **square planar** geometry?",
+        "hi": "निम्नलिखित में से कौन-सा उपसहसंयोजन यौगिक **प्रतिचुंबकीय (diamagnetic)** तथा **वर्ग समतलीय (square planar)** ज्यामिति वाला है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$[\\text{Ni(CN)}_4]^{2-}$",
+            "hi": "$[\\text{Ni(CN)}_4]^{2-}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$[\\text{NiCl}_4]^{2-}$",
+            "hi": "$[\\text{NiCl}_4]^{2-}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$[\\text{Ni(CO)}_4]$",
+            "hi": "$[\\text{Ni(CO)}_4]$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$[\\text{CoF}_6]^{3-}$",
+            "hi": "$[\\text{CoF}_6]^{3-}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "In $[\\text{Ni(CN)}_4]^{2-}$, nickel is in the $+2$ oxidation state ($3d^8$). Strong-field $\\text{CN}^-$ ligands pair the $3d$ electrons, leading to $dsp^2$ hybridisation, a **square planar** shape, and zero unpaired electrons (**diamagnetic**). Revision points: (1) $[\\text{NiCl}_4]^{2-}$ is $sp^3$ tetrahedral and paramagnetic ($2$ unpaired $d$ electrons); (2) $[\\text{Ni(CO)}_4]$ is $sp^3$ tetrahedral and diamagnetic ($\\text{Ni}^0$, $3d^8 4s^2 \\to 3d^{10}$); (3) Spin-only magnetic moment $\\mu = \\sqrt{n(n+2)}\\text{ BM}$; (4) Optical isomerism in octahedral complexes commonly occurs in cis-$[\\text{M(AA)}_2\\text{X}_2]^{n\\pm}$ and $[\\text{M(AA)}_3]^{n\\pm}$.",
+        "hi": "$[\\text{Ni(CN)}_4]^{2-}$ में निकेल $+2$ ऑक्सीकरण अवस्था ($3d^8$) में है। प्रबल क्षेत्र लिगैंड $\\text{CN}^-$ इलेक्ट्रॉनों का युग्मन करता है, जिससे $dsp^2$ संकरण, **वर्ग समतलीय** ज्यामिति और **प्रतिचुंबकीय** प्रकृति प्राप्त होती है। पुनरावृत्ति बिंदु: (1) $[\\text{NiCl}_4]^{2-}$ चतुष्फलकीय तथा अनुचुंबकीय है; (2) $[\\text{Ni(CO)}_4]$ चतुष्फलकीय तथा प्रतिचुंबकीय है; (3) $\\mu = \\sqrt{n(n+2)}\\text{ BM}$; (4) समपक्ष-$[\\text{M(AA)}_2\\text{X}_2]$ प्रकाशिक समावयवता दर्शाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-06",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following carbonyl compounds undergoes the **Cannizzaro reaction** when treated with concentrated $\\text{NaOH}$?",
+        "hi": "निम्नलिखित में से कौन-सा कार्बोनिल यौगिक सांद्र $\\text{NaOH}$ के साथ उपचारित करने पर **कैनिज़ारो अभिक्रिया** देता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Ethanal ($\\text{CH}_3\\text{CHO}$)",
+            "hi": "एथेनल ($\\text{CH}_3\\text{CHO}$)"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)",
+            "hi": "प्रोपेनल ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$)",
+            "hi": "बेंजेल्डिहाइड ($\\text{C}_6\\text{H}_5\\text{CHO}$)"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Propanone ($\\text{CH}_3\\text{COCH}_3$)",
+            "hi": "प्रोपेनोन ($\\text{CH}_3\\text{COCH}_3$)"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Aldehydes lacking $\\alpha$-hydrogen atoms undergo disproportionation (Cannizzaro reaction) in concentrated alkali, yielding one molecule of alcohol and one molecule of carboxylic acid salt. Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) has no $\\alpha$-hydrogen and gives benzyl alcohol and sodium benzoate. Revision points: (1) Aldehydes and ketones with at least one $\\alpha$-hydrogen undergo **aldol condensation** in dilute base; (2) Aldehydes reduce Tollens' reagent to a silver mirror, whereas ketones generally do not; (3) Methyl ketones ($\\text{R–CO–CH}_3$) and ethanal give a yellow precipitate of iodoform with $\\text{I}_2/\\text{NaOH}$; (4) Electron-withdrawing groups increase carboxylic acid strength, while electron-donating groups decrease it.",
+        "hi": "बिना $\\alpha$-हाइड्रोजन वाले एल्डिहाइड सांद्र क्षार के साथ कैनिज़ारो अभिक्रिया द्वारा ऐल्कोहॉल तथा कार्बोक्सिलिक अम्ल के लवण देते हैं। बेंजेल्डिहाइड में $\\alpha$-हाइड्रोजन नहीं होता। पुनरावृत्ति बिंदु: (1) $\\alpha$-हाइड्रोजन युक्त कार्बोनिल यौगिक ऐल्डॉल संघनन देते हैं; (2) एल्डिहाइड टॉलेन अभिकर्मक को अपचयित करते हैं; (3) मेथिल कीटोन आयोडोफॉर्म परीक्षण देते हैं; (4) इलेक्ट्रॉन-आकर्षी समूह अम्लीयता बढ़ाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-07",
+      "subject": "maths",
+      "chapter": "Limits, Continuity and Differentiability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$ is:",
+        "hi": "$\\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$4$",
+            "hi": "$4$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{1}{2}$",
+            "hi": "$\\frac{1}{2}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Using the Maclaurin expansion $e^u = 1 + u + \\frac{u^2}{2!} + \\frac{u^3}{3!} + \\cdots$ with $u = 2x$: $e^{2x} - 1 - 2x = \\frac{(2x)^2}{2} + \\frac{(2x)^3}{6} + \\cdots = 2x^2 + \\frac{4}{3}x^3 + \\cdots$. Dividing by $x^2$ and taking $x \\to 0$ gives $2$. Revision points: (1) $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$, $\\lim_{x \\to 0} \\frac{\\tan x}{x} = 1$, and $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$; (2) $\\lim_{x \\to 0} (1 + x)^{1/x} = e$; (3) Every differentiable function is continuous, but continuity does not guarantee differentiability; (4) L'Hôpital's rule applies to $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$ indeterminate forms when limits exist.",
+        "hi": "प्रसार $e^{2x} = 1 + 2x + \\frac{(2x)^2}{2!} + \\frac{(2x)^3}{3!} + \\cdots$ से $e^{2x} - 1 - 2x = 2x^2 + \\frac{4}{3}x^3 + \\cdots$। $x^2$ से भाग देकर $x \\to 0$ लेने पर मान $2$ आता है। पुनरावृत्ति बिंदु: (1) $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$, $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$; (2) $\\lim_{x \\to 0}(1+x)^{1/x} = e$; (3) अवकलनीयता $\\Rightarrow$ सांतत्य; (4) $\\frac{0}{0}$ तथा $\\frac{\\infty}{\\infty}$ रूप में एल-हॉस्पिटल नियम।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-08",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If the sum of the first $n$ terms of an arithmetic progression is $S_n = 3n^2 + 5n$, what is its $10\\text{th}$ term $a_{10}$?",
+        "hi": "यदि किसी समांतर श्रेणी के प्रथम $n$ पदों का योग $S_n = 3n^2 + 5n$ है, तो इसका $10\\text{वाँ}$ पद $a_{10}$ क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$62$",
+            "hi": "$62$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$65$",
+            "hi": "$65$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$59$",
+            "hi": "$59$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$350$",
+            "hi": "$350$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "For any sequence, $a_n = S_n - S_{n-1}$ for $n \\ge 2$. Here $S_{10} = 3(100) + 5(10) = 350$, and $S_9 = 3(81) + 5(9) = 243 + 45 = 288$. Thus $a_{10} = S_{10} - S_9 = 350 - 288 = 62$. Revision points: (1) When $S_n = An^2 + Bn$ in an AP, the common difference is always $d = 2A$ (here $2 \\times 3 = 6$); (2) For positive numbers $a, b$, $\\text{AM} \\ge \\text{GM} \\ge \\text{HM}$ with equality iff $a = b$; (3) Sum of infinite GP with $|r| < 1$ is $S_\\infty = \\frac{a}{1 - r}$; (4) $\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}$ and $\\sum_{k=1}^n k^3 = \\left[\\frac{n(n+1)}{2}\\right]^2$.",
+        "hi": "किसी श्रेणी के लिए $a_n = S_n - S_{n-1}$ ($n \\ge 2$) होता है। यहाँ $S_{10} = 3(100) + 5(10) = 350$ तथा $S_9 = 3(81) + 5(9) = 288$, अतः $a_{10} = 350 - 288 = 62$। पुनरावृत्ति बिंदु: (1) $S_n = An^2 + Bn$ होने पर सार्व अंतर $d = 2A$ होता है; (2) $\\text{AM} \\ge \\text{GM} \\ge \\text{HM}$; (3) $|r| < 1$ पर अनंत गुणोत्तर श्रेणी का योग $\\frac{a}{1 - r}$; (4) $\\sum k^2$ तथा $\\sum k^3$ सूत्र।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-09",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If $\\vec{a} = \\hat{i} + 2\\hat{j} - \\hat{k}$ and $\\vec{b} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$, find the square of the magnitude of $\\vec{a} \\times \\vec{b}$ ($|\\vec{a} \\times \\vec{b}|^2$).",
+        "hi": "यदि $\\vec{a} = \\hat{i} + 2\\hat{j} - \\hat{k}$ तथा $\\vec{b} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ हैं, तो $\\vec{a} \\times \\vec{b}$ के परिमाण का वर्ग ($|\\vec{a} \\times \\vec{b}|^2$) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 50,
+      "solution": {
+        "en": "Using Lagrange's identity, $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2|\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2$. Here $|\\vec{a}|^2 = 1 + 4 + 1 = 6$, $|\\vec{b}|^2 = 4 + 1 + 4 = 9$, and $\\vec{a} \\cdot \\vec{b} = 1(2) + 2(-1) + (-1)(2) = 2 - 2 - 2 = -2$. Thus $|\\vec{a} \\times \\vec{b}|^2 = (6)(9) - (-2)^2 = 54 - 4 = 50$. Revision points: (1) Lagrange's identity is a fast alternative to expanding the cross-product determinant; (2) Area of a triangle with adjacent sides $\\vec{a}, \\vec{b}$ is $\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$, while parallelogram area is $|\\vec{a} \\times \\vec{b}|$; (3) Projection of $\\vec{a}$ on $\\vec{b}$ is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$; (4) Two non-zero vectors are orthogonal iff $\\vec{a} \\cdot \\vec{b} = 0$, and collinear iff $\\vec{a} \\times \\vec{b} = \\vec{0}$.",
+        "hi": "लैग्रेंज सर्वसमिका से $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2|\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2$। यहाँ $|\\vec{a}|^2 = 6$, $|\\vec{b}|^2 = 9$ तथा $\\vec{a} \\cdot \\vec{b} = -2$, अतः $|\\vec{a} \\times \\vec{b}|^2 = 54 - 4 = 50$। पुनरावृत्ति बिंदु: (1) लैग्रेंज सर्वसमिका; (2) त्रिभुज का क्षेत्रफल $\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$; (3) $\\vec{a}$ का $\\vec{b}$ पर प्रक्षेप $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$; (4) लंबवत तथा संरेख सदिशों की शर्तें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-16-jee-10",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For two events $A$ and $B$, $P(A) = 0.4$, $P(B) = 0.5$, and $P(A \\cap B) = 0.2$. What is the conditional probability $P(A \\mid B)$?",
+        "hi": "दो घटनाओं $A$ तथा $B$ के लिए $P(A) = 0.4$, $P(B) = 0.5$, तथा $P(A \\cap B) = 0.2$ है। सप्रतिबंध प्रायिकता $P(A \\mid B)$ क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$0.4$",
+            "hi": "$0.4$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$0.5$",
+            "hi": "$0.5$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$0.2$",
+            "hi": "$0.2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0.8$",
+            "hi": "$0.8$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "By definition of conditional probability, $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.5} = 0.4$. Revision points: (1) Here $P(A \\mid B) = 0.4 = P(A)$, so $A$ and $B$ are independent events; (2) Mutually exclusive events satisfy $A \\cap B = \\emptyset \\Rightarrow P(A \\cap B) = 0$ (non-zero probability independent events cannot be mutually exclusive); (3) Addition rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$; (4) Bayes' theorem updates prior probabilities using conditional likelihoods.",
+        "hi": "सप्रतिबंध प्रायिकता की परिभाषा से $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.5} = 0.4$। पुनरावृत्ति बिंदु: (1) यहाँ $P(A \\mid B) = P(A)$, अतः घटनाएँ स्वतंत्र हैं; (2) परस्पर अपवर्जी घटनाओं के लिए $P(A \\cap B) = 0$; (3) $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$; (4) बेज़ प्रमेय।"
+      }
+    }
+  ]
+}
