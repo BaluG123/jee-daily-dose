@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-17",
+  "questions": [
+    {
+      "id": "dd-2026-12-17-jee-01",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An air-filled parallel-plate capacitor with plate separation $d$ is charged and then disconnected from the battery. The separation is increased to $2d$ and a dielectric slab of constant $K = 3$ and thickness $d$ is placed in the gap. The ratio of the new stored energy to the original stored energy is",
+        "hi": "प्लेट दूरी $d$ वाले वायु संधारित्र को आवेशित कर बैटरी से हटा दिया जाता है। दूरी बढ़ाकर $2d$ की जाती है और अंतराल में $K = 3$ तथा मोटाई $d$ का परावैद्युत पट्ट रखा जाता है। नई संचित ऊर्जा और मूल ऊर्जा का अनुपात है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{3}{4}$",
+            "hi": "$\\frac{3}{4}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{4}{3}$",
+            "hi": "$\\frac{4}{3}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{3}{2}$",
+            "hi": "$\\frac{3}{2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{2}{3}$",
+            "hi": "$\\frac{2}{3}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The gap is now air of thickness $d$ in series with dielectric of thickness $d$: $C = \\frac{\\varepsilon_0 A}{d + d/K} = \\frac{\\varepsilon_0 A}{d(1 + 1/3)} = \\frac{3}{4}C_0$. The battery is disconnected, so $Q$ is fixed and $U = Q^2/2C$. Hence $U/U_0 = C_0/C = 4/3$. Revision points: (1) $3/4$ is $C/C_0$; it would be the energy ratio only at fixed $V$, where $U = \\frac{1}{2}CV^2$. (2) The extra energy is the work done pulling the plates apart. (3) Slab of thickness $t$ in gap $d$: $C = \\varepsilon_0 A/(d - t + t/K)$; a metal slab is $K \\to \\infty$. (4) At fixed $Q$ the force between plates is $Q^2/2\\varepsilon_0 A$, independent of separation.",
+        "hi": "अब अंतराल में $d$ वायु और $d$ परावैद्युत श्रेणी में हैं: $C = \\frac{\\varepsilon_0 A}{d(1 + 1/3)} = \\frac{3}{4}C_0$। बैटरी हटी है, अतः $Q$ नियत, $U = Q^2/2C$, इसलिए $U/U_0 = C_0/C = 4/3$। पुनरावृत्ति बिंदु: (1) $3/4$ धारिता अनुपात है; नियत $V$ पर ही यह ऊर्जा अनुपात होता। (2) बढ़ी ऊर्जा प्लेटें खींचने में किया गया कार्य है। (3) $C = \\varepsilon_0 A/(d - t + t/K)$; धातु पट्ट के लिए $K \\to \\infty$। (4) नियत $Q$ पर प्लेटों के बीच बल $Q^2/2\\varepsilon_0 A$, दूरी से स्वतंत्र।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-02",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A uniform solid cylinder is released from rest at a height $h = 1.8\\,\\text{m}$ on a rough incline and rolls down without slipping. At the bottom it moves onto a perfectly smooth horizontal floor and then up a perfectly smooth incline. The maximum height, in cm, that it reaches on the smooth incline is ____. (Take $g = 10\\,\\text{m s}^{-2}$.)",
+        "hi": "एक समरूप ठोस बेलन खुरदरे आनत तल पर $h = 1.8\\,\\text{m}$ ऊँचाई से विरामावस्था से छोड़ा जाता है और बिना फिसले लुढ़कता है। नीचे पहुँचकर यह पूर्णतः चिकने क्षैतिज फर्श पर और फिर पूर्णतः चिकने आनत तल पर चढ़ता है। चिकने आनत तल पर अधिकतम ऊँचाई ($\\text{cm}$ में) ____ है। ($g = 10\\,\\text{m s}^{-2}$)"
+      },
+      "options": [],
+      "correctAnswer": 120,
+      "solution": {
+        "en": "Rough incline: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2$ with $I = \\frac{1}{2}MR^2$, $\\omega = v/R$, so $Mgh = \\frac{3}{4}Mv^2$ and translational KE $= \\frac{2}{3}Mgh$. On smooth surfaces there is no friction torque, so $\\omega$ stays constant and the rotational KE never converts. Only translational KE rises: $Mgh' = \\frac{2}{3}Mgh$, so $h' = \\frac{2}{3} \\times 1.8 = 1.2\\,\\text{m} = 120\\,\\text{cm}$. Revision points: (1) $180\\,\\text{cm}$ assumes all KE converts, true only on a rough incline. (2) The fraction is $\\frac{1}{2}$ for a ring, $\\frac{5}{7}$ for a solid sphere. (3) Rolling KE $= \\frac{1}{2}Mv^2(1 + k^2/R^2)$. (4) Static friction does no work in pure rolling.",
+        "hi": "खुरदरे तल पर $Mgh = \\frac{3}{4}Mv^2$, अतः स्थानांतरीय गतिज ऊर्जा $= \\frac{2}{3}Mgh$। चिकने तल पर घर्षण बल-आघूर्ण नहीं, अतः $\\omega$ नियत; घूर्णी ऊर्जा नहीं बदलती। $h' = \\frac{2}{3} \\times 1.8 = 1.2\\,\\text{m} = 120\\,\\text{cm}$। पुनरावृत्ति बिंदु: (1) $180\\,\\text{cm}$ तभी जब पूरी ऊर्जा बदले (खुरदरा तल)। (2) वलय के लिए $\\frac{1}{2}$, ठोस गोले के लिए $\\frac{5}{7}$। (3) $K = \\frac{1}{2}Mv^2(1 + k^2/R^2)$। (4) शुद्ध लोटनिक गति में स्थैतिक घर्षण कार्य नहीं करता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-03",
+      "subject": "physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Monochromatic light of wavelength $310\\,\\text{nm}$ falls on a metal surface of work function $2.2\\,\\text{eV}$. Taking $hc = 1240\\,\\text{eV nm}$, the stopping potential is",
+        "hi": "$310\\,\\text{nm}$ तरंगदैर्ध्य का एकवर्णी प्रकाश $2.2\\,\\text{eV}$ कार्यफलन वाली धातु पर पड़ता है। $hc = 1240\\,\\text{eV nm}$ लेने पर निरोधी विभव है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1.8\\,\\text{V}$",
+            "hi": "$1.8\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$4.0\\,\\text{V}$",
+            "hi": "$4.0\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2.2\\,\\text{V}$",
+            "hi": "$2.2\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$6.2\\,\\text{V}$",
+            "hi": "$6.2\\,\\text{V}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Photon energy: $E = hc/\\lambda = 1240/310 = 4.0\\,\\text{eV}$. Einstein's equation: $K_{max} = E - \\phi = 4.0 - 2.2 = 1.8\\,\\text{eV}$. Since $eV_0 = K_{max}$, the stopping potential is $V_0 = 1.8\\,\\text{V}$. Revision points: (1) $4.0\\,\\text{V}$ is the photon energy read as a potential; $6.2\\,\\text{V}$ adds $\\phi$ instead of subtracting it. (2) $V_0$ depends on frequency, not intensity; intensity changes only the saturation current. (3) Threshold wavelength $\\lambda_0 = 1240/\\phi\\ \\text{nm} \\approx 564\\,\\text{nm}$ here. (4) The fastest photoelectron has de Broglie wavelength $\\lambda = h/\\sqrt{2mK_{max}}$.",
+        "hi": "फोटॉन ऊर्जा $E = 1240/310 = 4.0\\,\\text{eV}$। $K_{max} = E - \\phi = 1.8\\,\\text{eV}$, अतः $V_0 = 1.8\\,\\text{V}$। पुनरावृत्ति बिंदु: (1) $4.0\\,\\text{V}$ फोटॉन ऊर्जा है; $6.2\\,\\text{V}$ में $\\phi$ जोड़ दिया गया। (2) $V_0$ आवृत्ति पर निर्भर है, तीव्रता पर नहीं; तीव्रता केवल संतृप्त धारा बदलती है। (3) देहली तरंगदैर्ध्य $\\lambda_0 = 1240/\\phi \\approx 564\\,\\text{nm}$। (4) सबसे तेज़ इलेक्ट्रॉन का $\\lambda = h/\\sqrt{2mK_{max}}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-04",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For the cell $\\text{Zn}\\,|\\,\\text{Zn}^{2+}(0.01\\,\\text{M})\\,||\\,\\text{Cu}^{2+}(1\\,\\text{M})\\,|\\,\\text{Cu}$ at $298\\,\\text{K}$, $E^\\circ_{cell} = 1.10\\,\\text{V}$. Taking $2.303RT/F = 0.059\\,\\text{V}$, the EMF of the cell is",
+        "hi": "$298\\,\\text{K}$ पर सेल $\\text{Zn}\\,|\\,\\text{Zn}^{2+}(0.01\\,\\text{M})\\,||\\,\\text{Cu}^{2+}(1\\,\\text{M})\\,|\\,\\text{Cu}$ के लिए $E^\\circ_{cell} = 1.10\\,\\text{V}$ है। $2.303RT/F = 0.059\\,\\text{V}$ लेने पर सेल का विद्युत वाहक बल है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1.04\\,\\text{V}$",
+            "hi": "$1.04\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1.22\\,\\text{V}$",
+            "hi": "$1.22\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1.16\\,\\text{V}$",
+            "hi": "$1.16\\,\\text{V}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1.10\\,\\text{V}$",
+            "hi": "$1.10\\,\\text{V}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Cell reaction: $\\text{Zn} + \\text{Cu}^{2+} \\to \\text{Zn}^{2+} + \\text{Cu}$, so $n = 2$. Nernst: $E = E^\\circ - \\frac{0.059}{2}\\log\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = 1.10 - 0.0295\\log(0.01) = 1.10 + 0.059 = 1.159 \\approx 1.16\\,\\text{V}$. Revision points: (1) $1.04\\,\\text{V}$ inverts the quotient; $1.22\\,\\text{V}$ forgets $n = 2$. (2) Diluting the anode electrolyte raises the EMF, since it pushes the reaction forward. (3) $\\Delta G = -nFE$; at equilibrium $E = 0$ and $E^\\circ = \\frac{0.059}{n}\\log K$. (4) Pure solids are left out of $Q$, exactly as in $K_c$.",
+        "hi": "सेल अभिक्रिया में $n = 2$। नेर्न्स्ट: $E = 1.10 - \\frac{0.059}{2}\\log\\frac{0.01}{1} = 1.10 + 0.059 \\approx 1.16\\,\\text{V}$। पुनरावृत्ति बिंदु: (1) $1.04\\,\\text{V}$ में भागफल उलटा है; $1.22\\,\\text{V}$ में $n = 2$ भुला दिया। (2) एनोड विलयन तनु करने से विद्युत वाहक बल बढ़ता है। (3) $\\Delta G = -nFE$; साम्य पर $E = 0$, $E^\\circ = \\frac{0.059}{n}\\log K$। (4) शुद्ध ठोस $Q$ में नहीं लिखे जाते।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following complexes has the highest spin-only magnetic moment?",
+        "hi": "निम्न में से किस संकुल का केवल-प्रचक्रण चुंबकीय आघूर्ण सर्वाधिक है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$[\\text{Mn(CN)}_6]^{4-}$",
+            "hi": "$[\\text{Mn(CN)}_6]^{4-}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$[\\text{Co(NH}_3)_6]^{3+}$",
+            "hi": "$[\\text{Co(NH}_3)_6]^{3+}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$[\\text{Cr(NH}_3)_6]^{3+}$",
+            "hi": "$[\\text{Cr(NH}_3)_6]^{3+}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$[\\text{Fe(H}_2\\text{O)}_6]^{2+}$",
+            "hi": "$[\\text{Fe(H}_2\\text{O)}_6]^{2+}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Find each d-count, then ask whether the ligand forces pairing. $\\text{Mn}^{2+}$, $d^5$, strong-field $\\text{CN}^-$: low spin, 1 unpaired, $1.73$ BM. $\\text{Co}^{3+}$, $d^6$, $\\text{NH}_3$: low spin $t_{2g}^6$, 0 unpaired. $\\text{Cr}^{3+}$, $d^3$: 3 unpaired with any ligand, $3.87$ BM. $\\text{Fe}^{2+}$, $d^6$, weak-field $\\text{H}_2\\text{O}$: high spin $t_{2g}^4e_g^2$, 4 unpaired, $\\sqrt{24} = 4.90$ BM. Highest: $[\\text{Fe(H}_2\\text{O)}_6]^{2+}$. Revision points: (1) $d^5$ Mn tempts (5 unpaired possible), but $\\text{CN}^-$ pairs it. (2) $\\mu = \\sqrt{n(n+2)}$ BM. (3) Series: $\\text{I}^- < \\text{Cl}^- < \\text{F}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{en} < \\text{CN}^- < \\text{CO}$. (4) Higher charge raises $\\Delta_o$.",
+        "hi": "$\\text{Mn}^{2+}$ $d^5$, $\\text{CN}^-$ प्रबल क्षेत्र: 1 अयुग्मित। $\\text{Co}^{3+}$ $d^6$ निम्न प्रचक्रण: 0। $\\text{Cr}^{3+}$ $d^3$: 3, $3.87\\,\\text{BM}$। $\\text{Fe}^{2+}$ $d^6$, $\\text{H}_2\\text{O}$ दुर्बल क्षेत्र: 4 अयुग्मित, $4.90\\,\\text{BM}$, सर्वाधिक। पुनरावृत्ति बिंदु: (1) $d^5$ आकर्षक लगता है, पर $\\text{CN}^-$ युग्मन कराता है। (2) $\\mu = \\sqrt{n(n+2)}\\,\\text{BM}$। (3) स्पेक्ट्रमी श्रेणी में $\\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CN}^-$। (4) अधिक आवेश पर $\\Delta_o$ बढ़ता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-06",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of acidic strength of (I) phenol, (II) $p$-nitrophenol, (III) $m$-nitrophenol and (IV) $p$-cresol is",
+        "hi": "(I) फ़ीनॉल, (II) $p$-नाइट्रोफ़ीनॉल, (III) $m$-नाइट्रोफ़ीनॉल तथा (IV) $p$-क्रीसॉल की अम्लीय प्रबलता का सही क्रम है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$",
+            "hi": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\text{II} > \\text{III} > \\text{I} > \\text{IV}$",
+            "hi": "$\\text{II} > \\text{III} > \\text{I} > \\text{IV}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\text{III} > \\text{II} > \\text{I} > \\text{IV}$",
+            "hi": "$\\text{III} > \\text{II} > \\text{I} > \\text{IV}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$",
+            "hi": "$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Acidity follows phenoxide stability. Para $-\\text{NO}_2$ withdraws by $-I$ and $-R$, delocalising the charge onto its oxygens: II is strongest ($pK_a \\approx 7.1$). At meta only $-I$ acts, so III ($\\approx 8.4$) beats phenol ($10.0$). Para $-\\text{CH}_3$ donates ($+I$, hyperconjugation) and destabilises the anion: IV ($\\approx 10.2$) is weakest. Order: $\\text{II} > \\text{III} > \\text{I} > \\text{IV}$. Revision points: (1) III > II assumes $-I$ dominates; from para, resonance outweighs it. (2) $o$-nitrophenol is a little weaker than $p$ due to intramolecular H-bonding. (3) Picric acid ($pK_a \\approx 0.4$) is stronger than most carboxylic acids. (4) Phenol dissolves in NaOH but not in $\\text{NaHCO}_3$.",
+        "hi": "अम्लता फ़ीनॉक्साइड आयन के स्थायित्व पर निर्भर है। पैरा $-\\text{NO}_2$ ($-I$, $-R$) सबसे अधिक स्थायी करता है; मेटा पर केवल $-I$; $-\\text{CH}_3$ ($+I$) अस्थायी करता है। क्रम: $\\text{II} > \\text{III} > \\text{I} > \\text{IV}$। पुनरावृत्ति बिंदु: (1) पैरा से अनुनाद, $-I$ से अधिक प्रभावी है। (2) अंतःअणुक हाइड्रोजन आबंध के कारण $o$-नाइट्रोफ़ीनॉल, $p$ से दुर्बल है। (3) पिक्रिक अम्ल ($pK_a \\approx 0.4$) बहुत प्रबल है। (4) फ़ीनॉल $\\text{NaOH}$ से क्रिया करता है, $\\text{NaHCO}_3$ से नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-07",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\dfrac{(1+i)^8}{(1-i)^6}$ is",
+        "hi": "$\\dfrac{(1+i)^8}{(1-i)^6}$ का मान है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2i$",
+            "hi": "$2i$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$-2$",
+            "hi": "$-2$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$-2i$",
+            "hi": "$-2i$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Write $\\frac{(1+i)^8}{(1-i)^6} = \\left(\\frac{1+i}{1-i}\\right)^6 (1+i)^2$. Now $\\frac{1+i}{1-i} = \\frac{(1+i)^2}{2} = \\frac{2i}{2} = i$, so the first factor is $i^6 = -1$, and $(1+i)^2 = 2i$. Product: $-2i$. Modulus check: $|1 \\pm i| = \\sqrt{2}$, so $|z| = (\\sqrt{2})^{8-6} = 2$, consistent. Revision points: (1) $2i$ comes from taking $i^6 = +1$; powers of $i$ repeat every 4, so $i^6 = i^2$. (2) Polar form: $\\arg z = 8\\cdot\\frac{\\pi}{4} + 6\\cdot\\frac{\\pi}{4} = \\frac{7\\pi}{2} \\equiv -\\frac{\\pi}{2}$. (3) $|z_1/z_2| = |z_1|/|z_2|$. (4) De Moivre: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$.",
+        "hi": "$\\frac{1+i}{1-i} = i$, अतः व्यंजक $= i^6 (1+i)^2 = (-1)(2i) = -2i$। मापांक जाँच: $(\\sqrt{2})^{2} = 2$, सही। पुनरावृत्ति बिंदु: (1) $2i$ तब आता है जब $i^6 = +1$ मान लें; $i$ की घातें 4 के चक्र में दोहराती हैं। (2) ध्रुवीय रूप में $\\arg z = \\frac{7\\pi}{2} \\equiv -\\frac{\\pi}{2}$। (3) $|z_1/z_2| = |z_1|/|z_2|$। (4) द मुआवर प्रमेय: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-08",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $A$ is a $3 \\times 3$ matrix with $|A| = 4$, then $|\\operatorname{adj}(2A)|$ equals",
+        "hi": "यदि $A$ एक $3 \\times 3$ आव्यूह है और $|A| = 4$, तो $|\\operatorname{adj}(2A)|$ बराबर है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$128$",
+            "hi": "$128$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$256$",
+            "hi": "$256$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$64$",
+            "hi": "$64$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1024$",
+            "hi": "$1024$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "For an $n \\times n$ matrix, $|kA| = k^n|A|$ and $|\\operatorname{adj}B| = |B|^{n-1}$. Here $|2A| = 2^3 \\cdot 4 = 32$, so $|\\operatorname{adj}(2A)| = 32^2 = 1024$. Cross-check: $\\operatorname{adj}(2A) = 2^{n-1}\\operatorname{adj}A = 4\\operatorname{adj}A$, whose determinant is $4^3 \\cdot |A|^2 = 64 \\cdot 16 = 1024$. Revision points: (1) $128$ multiplies $|\\operatorname{adj}A| = 16$ by $2^3$; each entry of the adjoint scales by $2^{n-1}$, not $2$. (2) $|\\operatorname{adj}(\\operatorname{adj}A)| = |A|^{(n-1)^2}$, here $4^4 = 256$. (3) $A\\,\\operatorname{adj}A = |A|I$, so $A^{-1} = \\operatorname{adj}A/|A|$. (4) $|A^{-1}| = 1/|A|$ and $|A^T| = |A|$.",
+        "hi": "$|2A| = 2^3 \\cdot 4 = 32$ और $|\\operatorname{adj}B| = |B|^{n-1}$, अतः उत्तर $32^2 = 1024$। पुनरावृत्ति बिंदु: (1) $128$ में $16$ को $2^3$ से गुणा किया; सहखंडज की प्रत्येक प्रविष्टि $2^{n-1}$ गुना होती है। (2) $|\\operatorname{adj}(\\operatorname{adj}A)| = |A|^{(n-1)^2} = 256$। (3) $A\\,\\operatorname{adj}A = |A|I$। (4) $|A^{-1}| = 1/|A|$, $|A^T| = |A|$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-09",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The number of 5-digit numbers divisible by $4$ that can be formed using each of the digits $0, 1, 2, 3, 4$ exactly once is ____.",
+        "hi": "अंकों $0, 1, 2, 3, 4$ में से प्रत्येक का ठीक एक बार प्रयोग करके बनने वाली $4$ से विभाज्य 5-अंकीय संख्याओं की संख्या ____ है।"
+      },
+      "options": [],
+      "correctAnswer": 30,
+      "solution": {
+        "en": "A number is divisible by $4$ iff its last two digits form a multiple of $4$. Endings from distinct digits: $04, 12, 20, 24, 32, 40$. Endings containing $0$ ($04, 20, 40$): the other three digits are non-zero, so $3! = 6$ arrangements each, giving $18$. Endings without $0$ ($12, 24, 32$): the remaining digits include $0$, which cannot lead, so $3! - 2! = 4$ each, giving $12$. Total $= 18 + 12 = 30$. Revision points: (1) $36$ forgets that $0$ cannot be the first digit. (2) For $8$ test the last three digits; for $3$ the digit sum, here $10$, so none is divisible by $3$. (3) Arrangements of $n$ distinct digits with $0$ not leading: $n! - (n-1)!$. (4) Splitting into cases on where $0$ sits avoids double counting.",
+        "hi": "$4$ से विभाज्यता के लिए अंतिम दो अंक: $04, 12, 20, 24, 32, 40$। जिनमें $0$ है ($04, 20, 40$): $3! = 6$ प्रत्येक, कुल $18$। जिनमें $0$ नहीं: शेष में $0$ है, पहला अंक नहीं बन सकता, $3! - 2! = 4$ प्रत्येक, कुल $12$। उत्तर $30$। पुनरावृत्ति बिंदु: (1) $36$ में अग्र $0$ गिन लिया गया। (2) $8$ के लिए अंतिम तीन अंक; अंक योग $10$, अतः $3$ से कोई विभाज्य नहीं। (3) $0$ अग्र न हो: $n! - (n-1)!$। (4) $0$ की स्थिति पर स्थितियाँ बाँटें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-17-jee-10",
+      "subject": "maths",
+      "chapter": "Application of Integrals",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "The area, in square units, of the region bounded by the parabola $y^2 = 4x$ and the line $y = 2x - 4$ is",
+        "hi": "परवलय $y^2 = 4x$ और रेखा $y = 2x - 4$ से घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाई में) है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$6$",
+            "hi": "$6$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$9$",
+            "hi": "$9$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$12$",
+            "hi": "$12$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{27}{4}$",
+            "hi": "$\\frac{27}{4}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Substituting $x = (y+4)/2$ into $y^2 = 4x$ gives $y^2 - 2y - 8 = 0$, so $y = -2, 4$, points $(1, -2)$ and $(4, 4)$. Use horizontal strips, with the line to the right of the parabola: $A = \\int_{-2}^{4}\\left(\\frac{y+4}{2} - \\frac{y^2}{4}\\right)dy = \\left[\\frac{y^2}{4} + 2y - \\frac{y^3}{12}\\right]_{-2}^{4} = \\frac{20}{3} + \\frac{7}{3} = 9$. Revision points: (1) Vertical strips need two pieces: $0 < x < 1$ between $y = \\pm 2\\sqrt{x}$, and $1 < x < 4$ between the line and $y = 2\\sqrt{x}$. (2) Parabola and chord: area $= \\frac{|a|}{6}(y_2 - y_1)^3$ for $x = ay^2 + \\dots$; here $\\frac{1}{24}\\cdot 216 = 9$. (3) $y^2 = 4x$ and $y = mx$ enclose $\\frac{8}{3m^3}$. (4) $\\int_0^b 2\\sqrt{x}\\,dx = \\frac{4}{3}b^{3/2}$.",
+        "hi": "प्रतिच्छेद: $y^2 - 2y - 8 = 0$, $y = -2, 4$। क्षैतिज पट्टियाँ: $A = \\int_{-2}^{4}\\left(\\frac{y+4}{2} - \\frac{y^2}{4}\\right)dy = \\frac{20}{3} + \\frac{7}{3} = 9$। पुनरावृत्ति बिंदु: (1) ऊर्ध्वाधर पट्टियों में दो भाग लेने पड़ते हैं। (2) परवलय और जीवा: क्षेत्रफल $= \\frac{|a|}{6}(y_2 - y_1)^3 = 9$। (3) $y^2 = 4x$ और $y = mx$ के बीच $\\frac{8}{3m^3}$। (4) $\\int_0^b 2\\sqrt{x}\\,dx = \\frac{4}{3}b^{3/2}$।"
+      }
+    }
+  ]
+}
