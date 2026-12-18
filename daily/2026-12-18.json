@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-18",
+  "questions": [
+    {
+      "id": "dd-2026-12-18-jee-01",
+      "subject": "physics",
+      "chapter": "Electrostatics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A point charge $q$ is placed at the midpoint of one edge of an imaginary cube. The total electric flux through the cube is",
+        "hi": "एक काल्पनिक घन के एक किनारे के मध्य बिंदु पर बिंदु आवेश $q$ रखा है। घन से गुजरने वाला कुल विद्युत फ्लक्स है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{q}{\\varepsilon_0}$",
+            "hi": "$\\frac{q}{\\varepsilon_0}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{q}{2\\varepsilon_0}$",
+            "hi": "$\\frac{q}{2\\varepsilon_0}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{q}{4\\varepsilon_0}$",
+            "hi": "$\\frac{q}{4\\varepsilon_0}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{q}{8\\varepsilon_0}$",
+            "hi": "$\\frac{q}{8\\varepsilon_0}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "An edge midpoint is shared by 4 identical cubes meeting along that edge. Together they form a closed box enclosing $q$, so by Gauss's law its flux is $\\frac{q}{\\varepsilon_0}$. By symmetry each cube takes an equal share: $\\phi = \\frac{1}{4}\\cdot\\frac{q}{\\varepsilon_0} = \\frac{q}{4\\varepsilon_0}$. Answer (C). Revision points: (1) $\\frac{q}{8\\varepsilon_0}$ is the answer for a charge at a corner (shared by 8 cubes); $\\frac{q}{2\\varepsilon_0}$ is for a face centre (shared by 2). (2) The two faces containing the edge get zero flux, since the field lies in their plane. (3) $\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{enc}}{\\varepsilon_0}$, for any closed surface. (4) Charge at the cube's centre: $\\frac{q}{6\\varepsilon_0}$ through each face.",
+        "hi": "किनारे का मध्य बिंदु उस किनारे पर मिलने वाले 4 समान घनों में साझा है। ये 4 घन मिलकर $q$ को पूरा घेरते हैं, अतः गॉस नियम से उनका कुल फ्लक्स $\\frac{q}{\\varepsilon_0}$ है। सममिति से प्रत्येक घन का भाग: $\\phi = \\frac{q}{4\\varepsilon_0}$। उत्तर (C)। पुनरावृत्ति बिंदु: (1) कोने पर आवेश: $\\frac{q}{8\\varepsilon_0}$; फलक के केंद्र पर: $\\frac{q}{2\\varepsilon_0}$। (2) किनारे वाले दो फलकों से फ्लक्स शून्य है। (3) $\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{enc}}{\\varepsilon_0}$। (4) घन के केंद्र पर आवेश: प्रत्येक फलक से $\\frac{q}{6\\varepsilon_0}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-02",
+      "subject": "physics",
+      "chapter": "Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A uniform solid sphere rolls without slipping on a rough horizontal floor, its centre moving at $10\\,\\text{m s}^{-1}$. It then rolls onto a perfectly smooth (frictionless) incline. Taking $g = 10\\,\\text{m s}^{-2}$, find the maximum height (in m) to which its centre rises above its level on the floor.",
+        "hi": "एक एकसमान ठोस गोला खुरदरे क्षैतिज फर्श पर बिना फिसले लुढ़क रहा है, उसका केंद्र $10\\,\\text{m s}^{-1}$ से चल रहा है। फिर वह एक पूर्णतः चिकने (घर्षणरहित) आनत तल पर चढ़ता है। $g = 10\\,\\text{m s}^{-2}$ लेकर, फर्श के स्तर से उसका केंद्र अधिकतम कितनी ऊँचाई (m में) तक उठेगा?"
+      },
+      "options": [],
+      "correctAnswer": 5,
+      "solution": {
+        "en": "On the smooth incline there is no friction, so no torque acts about the centre and $\\omega$ stays constant. Only the translational KE turns into potential energy; the rotational KE $\\frac{1}{2}I\\omega^2$ is carried up unchanged. So $\\frac{1}{2}mv^2 = mgh$, giving $h = \\frac{v^2}{2g} = \\frac{100}{20} = 5$ m. Answer: $5$. Revision points: (1) The tempting 7 m assumes rolling continues on a rough incline: $\\frac{1}{2}mv^2(1+\\frac{2}{5}) = mgh$ gives $h = \\frac{7v^2}{10g} = 7$ m. (2) Rolling KE $= \\frac{1}{2}mv^2(1+\\frac{k^2}{R^2})$, with $\\frac{k^2}{R^2} = \\frac{2}{5}$ (sphere), $\\frac{1}{2}$ (disc), $1$ (ring). (3) Rolling down a rough incline: $a = \\frac{g\\sin\\theta}{1+k^2/R^2}$. (4) Gravity acts at the centre of mass, so it cannot change the spin.",
+        "hi": "चिकने तल पर घर्षण नहीं, अतः केंद्र के परितः बल-आघूर्ण शून्य और $\\omega$ स्थिर रहता है। केवल स्थानांतरीय गतिज ऊर्जा स्थितिज ऊर्जा बनती है: $\\frac{1}{2}mv^2 = mgh$, $h = \\frac{v^2}{2g} = \\frac{100}{20} = 5\\,\\text{m}$। उत्तर: $5$। पुनरावृत्ति बिंदु: (1) खुरदरे तल पर लुढ़कना जारी रहता तो $h = \\frac{7v^2}{10g} = 7$ m होता। (2) लुढ़कन गतिज ऊर्जा $= \\frac{1}{2}mv^2(1+\\frac{k^2}{R^2})$; गोला $\\frac{2}{5}$, चकती $\\frac{1}{2}$, वलय $1$। (3) खुरदरे आनत तल पर $a = \\frac{g\\sin\\theta}{1+k^2/R^2}$। (4) गुरुत्व घूर्णन नहीं बदलता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-03",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A metal wire is stretched uniformly so that its length increases by 10%, its volume remaining constant. The percentage increase in its resistance is",
+        "hi": "एक धातु के तार को एकसमान रूप से खींचा जाता है जिससे उसकी लंबाई 10% बढ़ जाती है और आयतन स्थिर रहता है। उसके प्रतिरोध में प्रतिशत वृद्धि है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$10\\%$",
+            "hi": "$10\\%$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$11\\%$",
+            "hi": "$11\\%$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$20\\%$",
+            "hi": "$20\\%$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$21\\%$",
+            "hi": "$21\\%$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Volume constant: $AL = $ constant, so $A \\propto \\frac{1}{L}$. Then $R = \\frac{\\rho L}{A} \\propto L^2$. New length $L' = 1.1L$, so $\\frac{R'}{R} = (1.1)^2 = 1.21$, an increase of 21%. Answer (D). Revision points: (1) 20% is the small-change approximation $\\frac{\\Delta R}{R} \\approx 2\\frac{\\Delta L}{L}$, good only for changes of 1-2%; at 10% the exact square is needed. (2) 10% would be right only if the area stayed fixed, which a stretched wire cannot do. (3) In terms of radius, $R \\propto \\frac{1}{r^4}$ at constant volume. (4) Resistivity $\\rho$ depends on the material and temperature, not on shape, so stretching does not change it.",
+        "hi": "आयतन स्थिर: $AL = $ नियत, अतः $A \\propto \\frac{1}{L}$ और $R = \\frac{\\rho L}{A} \\propto L^2$। $\\frac{R'}{R} = (1.1)^2 = 1.21$, अर्थात 21% वृद्धि। उत्तर (D)। पुनरावृत्ति बिंदु: (1) 20% सन्निकटन $\\frac{\\Delta R}{R} \\approx 2\\frac{\\Delta L}{L}$ से आता है, जो केवल 1-2% परिवर्तन पर ठीक है। (2) 10% तभी होता जब क्षेत्रफल न बदले। (3) स्थिर आयतन पर $R \\propto \\frac{1}{r^4}$। (4) प्रतिरोधकता $\\rho$ पदार्थ व ताप पर निर्भर है, आकार पर नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A first-order reaction is 75% complete in 60 minutes. The time taken for the same reaction to be 87.5% complete is",
+        "hi": "एक प्रथम कोटि की अभिक्रिया 60 मिनट में 75% पूर्ण होती है। उसी अभिक्रिया को 87.5% पूर्ण होने में लगने वाला समय है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$70$ min",
+            "hi": "$70$ मिनट"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$90$ min",
+            "hi": "$90$ मिनट"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$105$ min",
+            "hi": "$105$ मिनट"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$120$ min",
+            "hi": "$120$ मिनट"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For first order, $t_{1/2}$ does not depend on concentration. 75% complete leaves $\\frac{1}{4} = (\\frac{1}{2})^2$, which is 2 half-lives, so $2t_{1/2} = 60$ min and $t_{1/2} = 30$ min. 87.5% complete leaves $\\frac{1}{8} = (\\frac{1}{2})^3$, which is 3 half-lives: $t = 3 \\times 30 = 90$ min. Check with $kt = \\ln\\frac{[A]_0}{[A]}$: $\\frac{t_2}{t_1} = \\frac{\\ln 8}{\\ln 4} = \\frac{3}{2}$, so $t_2 = 90$ min. Answer (B). Revision points: (1) 70 min assumes the extent grows linearly with time, which is zero order; 120 min wrongly doubles the time. (2) For first order, $t_{99.9\\%} \\approx 10\\,t_{1/2}$. (3) $k = \\frac{2.303}{t}\\log\\frac{[A]_0}{[A]}$ and $t_{1/2} = \\frac{0.693}{k}$. (4) Radioactive decay is first order, so the same half-life counting works in nuclear physics.",
+        "hi": "प्रथम कोटि में $t_{1/2}$ सांद्रता से स्वतंत्र है। 75% पूर्ण पर $\\frac{1}{4}$ शेष, अर्थात 2 अर्धायु: $t_{1/2} = 30$ मिनट। 87.5% पूर्ण पर $\\frac{1}{8}$ शेष, अर्थात 3 अर्धायु: $t = 90$ मिनट। उत्तर (B)। पुनरावृत्ति बिंदु: (1) 70 मिनट रैखिक (शून्य कोटि) मानने से आता है; 120 मिनट समय को दोगुना करने की भूल है। (2) प्रथम कोटि में $t_{99.9\\%} \\approx 10\\,t_{1/2}$। (3) $k = \\frac{2.303}{t}\\log\\frac{[A]_0}{[A]}$, $t_{1/2} = \\frac{0.693}{k}$। (4) रेडियोधर्मी क्षय भी प्रथम कोटि का है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following pairs of complexes have the same spin-only magnetic moment?",
+        "hi": "निम्नलिखित में से किस युग्म के संकुलों का प्रचक्रण-मात्र चुंबकीय आघूर्ण समान है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$[\\text{Fe(CN)}_6]^{3-}$ and $[\\text{Cu(NH}_3)_4]^{2+}$",
+            "hi": "$[\\text{Fe(CN)}_6]^{3-}$ और $[\\text{Cu(NH}_3)_4]^{2+}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$[\\text{Mn(CN)}_6]^{3-}$ and $[\\text{Cr(NH}_3)_6]^{3+}$",
+            "hi": "$[\\text{Mn(CN)}_6]^{3-}$ और $[\\text{Cr(NH}_3)_6]^{3+}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$[\\text{CoF}_6]^{3-}$ and $[\\text{Cr(NH}_3)_6]^{3+}$",
+            "hi": "$[\\text{CoF}_6]^{3-}$ और $[\\text{Cr(NH}_3)_6]^{3+}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$[\\text{Fe(CN)}_6]^{4-}$ and $[\\text{Fe(H}_2\\text{O)}_6]^{2+}$",
+            "hi": "$[\\text{Fe(CN)}_6]^{4-}$ और $[\\text{Fe(H}_2\\text{O)}_6]^{2+}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Find the d-count and field strength of each. $[\\text{Fe(CN)}_6]^{3-}$: $d^5$, strong-field $\\text{CN}^-$ pairs electrons, $t_{2g}^5$, 1 unpaired. $[\\text{Cu(NH}_3)_4]^{2+}$: $d^9$, 1 unpaired. Both give $\\sqrt{1(3)} = 1.73$ BM. The rest: $[\\text{Mn(CN)}_6]^{3-}$ $d^4$ low spin, 2; $[\\text{Cr(NH}_3)_6]^{3+}$ $d^3$, 3; $[\\text{CoF}_6]^{3-}$ $d^6$ high spin, 4; $[\\text{Fe(CN)}_6]^{4-}$ $d^6$ low spin, 0; $[\\text{Fe(H}_2\\text{O)}_6]^{2+}$ $d^6$ high spin, 4. Answer (A). Revision points: (1) (D) tempts because both are $\\text{Fe}^{2+}$, but the ligand decides pairing. (2) $\\mu = \\sqrt{n(n+2)}$: 1.73, 2.83, 3.87, 4.90, 5.92 BM for $n$ = 1 to 5. (3) $\\text{F}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CN}^-$ in field strength. (4) Octahedral $d^1$-$d^3$ and $d^8$-$d^9$ have one spin state only.",
+        "hi": "$[\\text{Fe(CN)}_6]^{3-}$: $d^5$, प्रबल क्षेत्र, $t_{2g}^5$, 1 अयुग्मित। $[\\text{Cu(NH}_3)_4]^{2+}$: $d^9$, 1 अयुग्मित। दोनों का $\\mu = 1.73\\,\\text{BM}$। शेष: Mn 2, Cr 3, Co 4, $[\\text{Fe(CN)}_6]^{4-}$ 0, $[\\text{Fe(H}_2\\text{O)}_6]^{2+}$ 4। उत्तर (A)। पुनरावृत्ति बिंदु: (1) (D) में दोनों $\\text{Fe}^{2+}$ हैं, पर युग्मन लिगैंड तय करता है। (2) $\\mu = \\sqrt{n(n+2)}\\,\\text{BM}$। (3) क्षेत्र प्रबलता: $\\text{F}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CN}^-$। (4) अष्टफलकीय $d^1$-$d^3$ और $d^8$-$d^9$ में एक ही प्रचक्रण अवस्था होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For the cell $\\text{Zn}\\,|\\,\\text{Zn}^{2+}(0.01\\,\\text{M})\\,||\\,\\text{Cu}^{2+}(1\\,\\text{M})\\,|\\,\\text{Cu}$, $E^\\circ_{\\text{cell}} = 1.10$ V. Taking $\\frac{2.303RT}{F} = 0.059$ V at 298 K, the emf of the cell is",
+        "hi": "सेल $\\text{Zn}\\,|\\,\\text{Zn}^{2+}(0.01\\,\\text{M})\\,||\\,\\text{Cu}^{2+}(1\\,\\text{M})\\,|\\,\\text{Cu}$ के लिए $E^\\circ_{\\text{cell}} = 1.10$ V है। 298 K पर $\\frac{2.303RT}{F} = 0.059$ V लेकर सेल का विद्युत वाहक बल है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1.041$ V",
+            "hi": "$1.041$ V"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1.100$ V",
+            "hi": "$1.100$ V"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1.159$ V",
+            "hi": "$1.159$ V"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1.218$ V",
+            "hi": "$1.218$ V"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Cell reaction: $\\text{Zn} + \\text{Cu}^{2+} \\to \\text{Zn}^{2+} + \\text{Cu}$, $n = 2$. Nernst: $E = E^\\circ - \\frac{0.059}{n}\\log\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = 1.10 - \\frac{0.059}{2}\\log\\frac{0.01}{1}$. Since $\\log 0.01 = -2$: $E = 1.10 + 0.059 = 1.159$ V. Answer (C). Revision points: (1) $1.041$ V comes from inverting $Q$; a dilute anode solution should raise the emf, not lower it. (2) $1.218$ V comes from forgetting $n = 2$. (3) $\\Delta G = -nFE$, and at equilibrium $E^\\circ = \\frac{0.059}{n}\\log K$. (4) Pure solids are left out of $Q$, just as they are left out of $K_c$.",
+        "hi": "सेल अभिक्रिया: $\\text{Zn} + \\text{Cu}^{2+} \\to \\text{Zn}^{2+} + \\text{Cu}$, $n = 2$। नर्न्स्ट: $E = 1.10 - \\frac{0.059}{2}\\log\\frac{0.01}{1} = 1.10 + 0.059 = 1.159\\,\\text{V}$। उत्तर (C)। पुनरावृत्ति बिंदु: (1) $Q$ उलटने पर $1.041$ V आता है; तनु एनोड विलयन emf बढ़ाता है। (2) $n = 2$ भूलने पर $1.218\\,\\text{V}$। (3) $\\Delta G = -nFE$, साम्य पर $E^\\circ = \\frac{0.059}{n}\\log K$। (4) शुद्ध ठोस $Q$ में नहीं लिखे जाते।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-07",
+      "subject": "maths",
+      "chapter": "Matrices and Determinants",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Let $A$ be a $3 \\times 3$ matrix with $|A| = 2$. Find the value of $|\\text{adj}(2A)|$.",
+        "hi": "मान लीजिए $A$ एक $3 \\times 3$ आव्यूह है जिसके लिए $|A| = 2$ है। $|\\text{adj}(2A)|$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 256,
+      "solution": {
+        "en": "For an $n \\times n$ matrix, $\\text{adj}(kA) = k^{n-1}\\,\\text{adj}(A)$, because each cofactor is an $(n-1) \\times (n-1)$ determinant and each of its rows carries a factor $k$. With $n = 3$: $\\text{adj}(2A) = 4\\,\\text{adj}(A)$. Then $|4\\,\\text{adj}(A)| = 4^3\\,|\\text{adj}(A)|$, and $|\\text{adj}(A)| = |A|^{n-1} = 2^2 = 4$. So $|\\text{adj}(2A)| = 64 \\times 4 = 256$. Answer: $256$. Revision points: (1) A common slip gives $2^3 \\cdot 4 = 32$: the scalar leaves adj as $k^{n-1}$ and then leaves the determinant cubed. (2) Cross-check: $|2A| = 2^3 \\cdot 2 = 16$ and $|\\text{adj}(B)| = |B|^2$ with $B = 2A$, so $16^2 = 256$. (3) $|\\text{adj}(\\text{adj}A)| = |A|^{(n-1)^2}$. (4) $A^{-1} = \\frac{\\text{adj}A}{|A|}$, so $|A^{-1}| = \\frac{1}{|A|}$.",
+        "hi": "$n \\times n$ आव्यूह के लिए $\\text{adj}(kA) = k^{n-1}\\,\\text{adj}(A)$। $n = 3$: $\\text{adj}(2A) = 4\\,\\text{adj}(A)$, अतः $|\\text{adj}(2A)| = 4^3 \\cdot |A|^2 = 64 \\times 4 = 256$। उत्तर: $256$। पुनरावृत्ति बिंदु: (1) $2^3 \\cdot 4 = 32$ एक सामान्य भूल है। (2) जाँच: $|2A| = 16$ और $|\\text{adj}(B)| = |B|^2$, अतः $16^2 = 256$। (3) $|\\text{adj}(\\text{adj}A)| = |A|^{(n-1)^2}$। (4) $|A^{-1}| = \\frac{1}{|A|}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-08",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The tangent to the parabola $y^2 = 8x$ at $P(2, 4)$ meets the directrix at $Q$. If $S$ is the focus, the area of triangle $PSQ$ (in square units) is",
+        "hi": "परवलय $y^2 = 8x$ के बिंदु $P(2, 4)$ पर स्पर्श रेखा नियता को $Q$ पर मिलती है। यदि $S$ नाभि है, तो त्रिभुज $PSQ$ का क्षेत्रफल (वर्ग इकाई में) है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$4$",
+            "hi": "$4$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$8$",
+            "hi": "$8$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$12$",
+            "hi": "$12$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$16$",
+            "hi": "$16$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$y^2 = 8x$ gives $4a = 8$, $a = 2$: focus $S(2, 0)$, directrix $x = -2$. Tangent at $(x_1, y_1)$: $yy_1 = 4(x + x_1)$, so $4y = 4(x + 2)$, i.e. $y = x + 2$. At $x = -2$, $y = 0$, so $Q(-2, 0)$. $SP$ runs vertically from $(2, 0)$ to $(2, 4)$, length 4; $SQ$ runs horizontally from $(2, 0)$ to $(-2, 0)$, length 4. They are perpendicular, so area $= \\frac{1}{2}(4)(4) = 8$. Answer (B). Revision points: (1) 16 forgets the $\\frac{1}{2}$. (2) $\\angle PSQ$ is always $90^\\circ$: the segment of a tangent between its point of contact and the directrix subtends a right angle at the focus. (3) Focal distance $SP = x_1 + a = 4$. (4) Slope form of the tangent: $y = mx + \\frac{a}{m}$; $m = 1$ gives $y = x + 2$.",
+        "hi": "$4a = 8$, $a = 2$: नाभि $S(2, 0)$, नियता $x = -2$। स्पर्श रेखा: $yy_1 = 4(x + x_1)$, अर्थात $y = x + 2$; $x = -2$ पर $Q(-2, 0)$। $SP = 4$ (ऊर्ध्वाधर), $SQ = 4$ (क्षैतिज), परस्पर लंब, अतः क्षेत्रफल $= \\frac{1}{2}(4)(4) = 8$। उत्तर (B)। पुनरावृत्ति बिंदु: (1) $\\frac{1}{2}$ भूलने पर 16। (2) $\\angle PSQ$ सदैव $90^\\circ$ होता है। (3) नाभीय दूरी $SP = x_1 + a$। (4) स्पर्श रेखा का ढाल रूप: $y = mx + \\frac{a}{m}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-09",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "The number of points at which $f(x) = (x-1)|x-1| + |x^2 - 9| + |x-2|^3$ is not differentiable is",
+        "hi": "$f(x) = (x-1)|x-1| + |x^2 - 9| + |x-2|^3$ जिन बिंदुओं पर अवकलनीय नहीं है, उनकी संख्या है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$4$",
+            "hi": "$4$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$5$",
+            "hi": "$5$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Check each term. $(x-1)|x-1|$ is $(x-1)^2$ for $x \\ge 1$ and $-(x-1)^2$ for $x < 1$; both one-sided derivatives at $x = 1$ are $0$, so it is differentiable. $|x-2|^3$ has derivative $3(x-2)|x-2|$, which is $0$ from both sides at $x = 2$: differentiable. $|x^2 - 9|$ has corners at $x = \\pm 3$, where $x^2 - 9$ crosses zero with slope $\\pm 6 \\neq 0$. Differentiable plus non-differentiable is non-differentiable, so $f$ fails only at $x = \\pm 3$. Answer (A). Revision points: (1) (C) counts every modulus as a corner: $1, 2, \\pm 3$. (2) A zero factor beside the modulus smooths it: $x|x|$ and $|x|^3$ are differentiable at $0$. (3) Two non-differentiable functions can add up to a differentiable one, e.g. $|x| - |x|$. (4) $|\\sin x|$ has corners at $x = n\\pi$.",
+        "hi": "$(x-1)|x-1|$: $x = 1$ पर दोनों ओर अवकलज $0$, अतः अवकलनीय। $|x-2|^3$ का अवकलज $3(x-2)|x-2|$, $x = 2$ पर अवकलनीय। $|x^2 - 9|$ के कोने $x = \\pm 3$ पर (ढाल $\\pm 6 \\neq 0$)। अतः केवल 2 बिंदु। उत्तर (A)। पुनरावृत्ति बिंदु: (1) हर मापांक को कोना गिनने पर 4। (2) $x|x|$ और $|x|^3$ शून्य पर अवकलनीय हैं। (3) दो अनवकलनीय फलनों का योग अवकलनीय हो सकता है। (4) $|\\sin x|$ के कोने $x = n\\pi$ पर।"
+      }
+    },
+    {
+      "id": "dd-2026-12-18-jee-10",
+      "subject": "maths",
+      "chapter": "Definite Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\int_{-\\pi/2}^{\\pi/2} \\frac{\\cos x}{1 + e^x}\\,dx$ is",
+        "hi": "$\\int_{-\\pi/2}^{\\pi/2} \\frac{\\cos x}{1 + e^x}\\,dx$ का मान है"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$0$",
+            "hi": "$0$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{\\pi}{2}$",
+            "hi": "$\\frac{\\pi}{2}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Use $\\int_{-a}^{a} f(x)\\,dx = \\int_{-a}^{a} f(-x)\\,dx$. Replacing $x$ by $-x$: $I = \\int_{-\\pi/2}^{\\pi/2} \\frac{\\cos x}{1 + e^{-x}}\\,dx = \\int_{-\\pi/2}^{\\pi/2} \\frac{e^x\\cos x}{1 + e^x}\\,dx$. Adding the two forms: $2I = \\int_{-\\pi/2}^{\\pi/2} \\cos x\\,dx = [\\sin x]_{-\\pi/2}^{\\pi/2} = 2$, so $I = 1$. Answer (B). Revision points: (1) 2 is the sum $2I$ before halving. (2) 0 wrongly treats the integrand as odd; $\\frac{1}{1+e^x}$ is neither even nor odd. (3) In general $\\int_{-a}^{a} \\frac{g(x)}{1 + b^x}\\,dx = \\int_0^a g(x)\\,dx$ for even $g$ and $b > 0$. (4) $\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx$ is the same reflection idea on $[0, a]$.",
+        "hi": "$x$ को $-x$ से बदलने पर $I = \\int_{-\\pi/2}^{\\pi/2} \\frac{e^x\\cos x}{1 + e^x}\\,dx$। दोनों रूप जोड़ने पर $2I = \\int_{-\\pi/2}^{\\pi/2} \\cos x\\,dx = 2$, अतः $I = 1$। उत्तर (B)। पुनरावृत्ति बिंदु: (1) 2 तो $2I$ है। (2) समाकल्य विषम नहीं है, अतः 0 गलत। (3) सम $g$ के लिए $\\int_{-a}^{a} \\frac{g(x)}{1 + b^x}\\,dx = \\int_0^a g(x)\\,dx$। (4) $\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx$।"
+      }
+    }
+  ]
+}
