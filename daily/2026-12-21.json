@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-21",
+  "questions": [
+    {
+      "id": "dd-2026-12-21-jee-01",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A galvanometer of resistance $100\\ \\Omega$ gives full-scale deflection for a current of $1\\ \\text{mA}$. The resistance to be connected in series to convert it into a voltmeter of range $10\\ \\text{V}$ is:",
+        "hi": "$100\\ \\Omega$ प्रतिरोध वाली एक धारामापी $1\\ \\text{mA}$ धारा पर पूर्ण स्केल विक्षेप देती है। इसे $10\\ \\text{V}$ परास के वोल्टमीटर में बदलने के लिए श्रेणी में जोड़ा जाने वाला प्रतिरोध है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$10000\\ \\Omega$",
+            "hi": "$10000\\ \\Omega$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$9900\\ \\Omega$",
+            "hi": "$9900\\ \\Omega$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$9000\\ \\Omega$",
+            "hi": "$9000\\ \\Omega$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$9990\\ \\Omega$",
+            "hi": "$9990\\ \\Omega$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Total resistance for full scale: $R_{tot}=\\frac{V}{I_g}=\\frac{10}{10^{-3}}=10000\\ \\Omega$. Series resistance $R=R_{tot}-G=10000-100=9900\\ \\Omega$. Revision points: (1) $10000\\ \\Omega$ is tempting: it forgets that the galvanometer's own resistance is already part of the total. (2) A voltmeter has high resistance; an ammeter has low (shunt) resistance. (3) Shunt for an ammeter: $S=\\frac{I_gG}{I-I_g}$. (4) An ideal voltmeter has infinite resistance; a real one reads a slightly smaller potential difference.",
+        "hi": "पूर्ण स्केल पर कुल प्रतिरोध $R_{tot}=\\frac{V}{I_g}=10000\\ \\Omega$। श्रेणी प्रतिरोध $R=10000-100=9900\\ \\Omega$। पुनरावृत्ति बिंदु: (1) $10000\\ \\Omega$ भ्रामक है: यह भूल जाता है कि धारामापी का अपना प्रतिरोध कुल में शामिल है। (2) वोल्टमीटर का प्रतिरोध उच्च और ऐमीटर का निम्न (शंट) होता है। (3) ऐमीटर के लिए शंट $S=\\frac{I_gG}{I-I_g}$। (4) आदर्श वोल्टमीटर का प्रतिरोध अनंत होता है; वास्तविक वोल्टमीटर विभवांतर कुछ कम पढ़ता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-02",
+      "subject": "physics",
+      "chapter": "Waves and Sound",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A source of frequency $600\\ \\text{Hz}$ moves at $30\\ \\text{m/s}$ directly towards a large reflecting wall. A stationary observer stands behind the source (on the side away from the wall) and hears the sound directly and after reflection. Taking the speed of sound as $330\\ \\text{m/s}$, the number of beats heard per second is:",
+        "hi": "$600\\ \\text{Hz}$ आवृत्ति का स्रोत एक बड़ी परावर्तक दीवार की ओर सीधे $30\\ \\text{m/s}$ से गतिमान है। दीवार से विपरीत ओर, स्रोत के पीछे, एक स्थिर प्रेक्षक ध्वनि को सीधे तथा परावर्तन के बाद सुनता है। ध्वनि की चाल $330\\ \\text{m/s}$ लेने पर प्रति सेकंड विस्पंदों की संख्या है:"
+      },
+      "options": [],
+      "correctAnswer": 110,
+      "solution": {
+        "en": "The source recedes from the observer, so the direct sound has $f_1=\\frac{fv}{v+v_s}=\\frac{600\\times330}{360}=550\\ \\text{Hz}$. The wall receives, and re-emits, $f_2=\\frac{fv}{v-v_s}=\\frac{600\\times330}{300}=660\\ \\text{Hz}$; the stationary observer hears it unchanged. Beats $=f_2-f_1=110\\ \\text{Hz}$. Revision points: (1) The wall acts first as a stationary observer and then as a stationary source, so no second Doppler shift occurs. (2) Motion towards each other raises the frequency; motion apart lowers it. (3) The Doppler shift depends only on velocity components along the line joining source and observer. (4) A source approaching a stationary observer gives $f\\frac{v}{v-v_s}$, which differs from an observer approaching a stationary source at the same speed, because the wave speed in the medium is unchanged.",
+        "hi": "स्रोत प्रेक्षक से दूर जा रहा है, अतः सीधी ध्वनि की आवृत्ति $f_1=\\frac{fv}{v+v_s}=\\frac{600\\times330}{360}=550\\ \\text{Hz}$। दीवार जो आवृत्ति ग्रहण करती है, वही पुनः उत्सर्जित करती है: $f_2=\\frac{fv}{v-v_s}=660\\ \\text{Hz}$; स्थिर प्रेक्षक इसे वैसी ही सुनता है। विस्पंद $=f_2-f_1=110\\ \\text{Hz}$। पुनरावृत्ति बिंदु: (1) दीवार पहले स्थिर प्रेक्षक और फिर स्थिर स्रोत की तरह कार्य करती है, इसलिए दूसरा डॉप्लर विस्थापन नहीं होता। (2) एक-दूसरे की ओर गति से आवृत्ति बढ़ती है, दूर जाने से घटती है। (3) डॉप्लर विस्थापन केवल स्रोत-प्रेक्षक रेखा के अनुदिश वेग घटकों पर निर्भर करता है। (4) स्रोत के पास आने पर $f\\frac{v}{v-v_s}$ मिलता है, जो प्रेक्षक के उसी चाल से पास आने से भिन्न है, क्योंकि माध्यम में तरंग की चाल अपरिवर्तित रहती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-03",
+      "subject": "physics",
+      "chapter": "Alternating Current",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A capacitor of capacitance $C$ with initial charge $Q_0$ is connected across an ideal inductor $L$ at $t=0$. The first instant at which the energy stored in the inductor is three times that in the capacitor is:",
+        "hi": "धारिता $C$ का एक संधारित्र, जिस पर प्रारंभिक आवेश $Q_0$ है, $t=0$ पर आदर्श प्रेरक $L$ से जोड़ा जाता है। वह पहला क्षण जब प्रेरक में संचित ऊर्जा संधारित्र की ऊर्जा की तीन गुनी हो, है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{\\pi}{6}\\sqrt{LC}$",
+            "hi": "$\\frac{\\pi}{6}\\sqrt{LC}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{\\pi}{4}\\sqrt{LC}$",
+            "hi": "$\\frac{\\pi}{4}\\sqrt{LC}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{\\pi}{3}\\sqrt{LC}$",
+            "hi": "$\\frac{\\pi}{3}\\sqrt{LC}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{\\pi}{2}\\sqrt{LC}$",
+            "hi": "$\\frac{\\pi}{2}\\sqrt{LC}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Total energy $U=\\frac{Q_0^2}{2C}$ is conserved. $U_L=3U_C$ means $U_C=\\frac U4$, so $\\frac{q^2}{2C}=\\frac14\\cdot\\frac{Q_0^2}{2C}$ and $q=\\frac{Q_0}{2}$. With $q=Q_0\\cos\\omega t$, $\\cos\\omega t=\\frac12$, so $\\omega t=\\frac\\pi3$ and, as $\\omega=\\frac{1}{\\sqrt{LC}}$, $t=\\frac\\pi3\\sqrt{LC}$. Revision points: (1) $\\frac\\pi6\\sqrt{LC}$ is tempting: it comes from using $\\sin$ for $\\cos$; at that instant the capacitor holds three times the inductor's energy. (2) Equal sharing of energy occurs at $t=\\frac T8=\\frac\\pi4\\sqrt{LC}$. (3) Complete discharge occurs at $t=\\frac T4=\\frac\\pi2\\sqrt{LC}$. (4) In the spring analogy $L\\leftrightarrow m$ and $\\frac1C\\leftrightarrow k$.",
+        "hi": "कुल ऊर्जा $U=\\frac{Q_0^2}{2C}$ संरक्षित है। $U_L=3U_C$ का अर्थ $U_C=\\frac U4$, अतः $q=\\frac{Q_0}{2}$। $q=Q_0\\cos\\omega t$ से $\\cos\\omega t=\\frac12$, $\\omega t=\\frac\\pi3$, और $\\omega=\\frac{1}{\\sqrt{LC}}$ से $t=\\frac\\pi3\\sqrt{LC}$। पुनरावृत्ति बिंदु: (1) $\\frac\\pi6\\sqrt{LC}$ भ्रामक है: यह $\\cos$ की जगह $\\sin$ लेने पर आता है; तब संधारित्र में प्रेरक से तीन गुनी ऊर्जा होती है। (2) बराबर ऊर्जा $t=\\frac T8=\\frac\\pi4\\sqrt{LC}$ पर। (3) पूर्ण विसर्जन $t=\\frac T4=\\frac\\pi2\\sqrt{LC}$ पर। (4) स्प्रिंग-सादृश्य में $L\\leftrightarrow m$ तथा $\\frac1C\\leftrightarrow k$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The shape of $\\text{ClF}_3$ according to VSEPR theory is:",
+        "hi": "VSEPR सिद्धांत के अनुसार $\\text{ClF}_3$ की आकृति है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Trigonal planar",
+            "hi": "त्रिकोणीय समतलीय"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Trigonal pyramidal",
+            "hi": "त्रिकोणीय पिरामिडी"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "T-shaped",
+            "hi": "T-आकार"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Linear",
+            "hi": "रेखीय"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Cl has 7 valence electrons; 3 are used for bonds with F, leaving 2 lone pairs: 5 electron pairs in all, so the geometry is trigonal bipyramidal ($sp^3d$). The two lone pairs take equatorial positions, leaving 3 F atoms: 2 axial and 1 equatorial, giving a T-shape. Revision points: (1) Trigonal planar is tempting from the formula $\\text{AX}_3$, but lone pairs change the shape. (2) Lone pairs occupy equatorial sites in a trigonal bipyramid, since these have fewer $90^\\circ$ repulsions. (3) $\\text{XeF}_2$ (3 lone pairs, linear), $\\text{SF}_4$ (1 lone pair, see-saw) and $\\text{ClF}_3$ (2 lone pairs, T-shaped) all come from the $sp^3d$ frame. (4) $\\text{BrF}_5$ is square pyramidal ($sp^3d^2$, one lone pair).",
+        "hi": "$\\text{Cl}$ के 7 संयोजी इलेक्ट्रॉनों में से 3 $\\text{F}$ से आबंध बनाते हैं, शेष 2 एकाकी युग्म: कुल 5 इलेक्ट्रॉन युग्म, ज्यामिति त्रिकोणीय द्विपिरामिडी ($sp^3d$)। दोनों एकाकी युग्म निरक्षीय स्थितियों में रहते हैं, अतः 3 $\\text{F}$ परमाणु बचते हैं: 2 अक्षीय, 1 निरक्षीय; आकृति T-आकार। पुनरावृत्ति बिंदु: (1) $\\text{AX}_3$ सूत्र से त्रिकोणीय समतलीय भ्रामक है; एकाकी युग्म आकृति बदलते हैं। (2) त्रिकोणीय द्विपिरामिडी में एकाकी युग्म निरक्षीय स्थिति लेते हैं, क्योंकि वहाँ $90^\\circ$ प्रतिकर्षण कम होते हैं। (3) $\\text{XeF}_2$ में 3, $\\text{SF}_4$ में 1, $\\text{ClF}_3$ में 2 एकाकी युग्म हैं: क्रमशः रेखीय, सी-सॉ आकृति, T-आकार। (4) $\\text{BrF}_5$ वर्ग-पिरामिडी है ($sp^3d^2$, एक एकाकी युग्म)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-05",
+      "subject": "chemistry",
+      "chapter": "Chemical Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For a reaction, $\\Delta H=+30\\ \\text{kJ mol}^{-1}$ and $\\Delta S=+100\\ \\text{J K}^{-1}\\text{mol}^{-1}$. The reaction is spontaneous:",
+        "hi": "एक अभिक्रिया के लिए $\\Delta H=+30\\ \\text{kJ mol}^{-1}$ तथा $\\Delta S=+100\\ \\text{J K}^{-1}\\text{mol}^{-1}$ है। अभिक्रिया स्वतः प्रवर्तित होगी:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "At all temperatures",
+            "hi": "सभी तापों पर"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Only above $300\\ \\text{K}$",
+            "hi": "केवल $300\\ \\text{K}$ से ऊपर"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Only above $0.3\\ \\text{K}$",
+            "hi": "केवल $0.3\\ \\text{K}$ से ऊपर"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Only below $300\\ \\text{K}$",
+            "hi": "केवल $300\\ \\text{K}$ से नीचे"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Spontaneity requires $\\Delta G=\\Delta H-T\\Delta S<0$. With $\\Delta H=30000\\ \\text{J}$ and $\\Delta S=100\\ \\text{J K}^{-1}$: $T>\\frac{\\Delta H}{\\Delta S}=\\frac{30000}{100}=300\\ \\text{K}$. Revision points: (1) $0.3\\ \\text{K}$ is tempting: it comes from using $\\Delta H$ in kJ with $\\Delta S$ in J. (2) Sign cases: $(-,+)$ always spontaneous, $(+,-)$ never, $(+,+)$ at high $T$, $(-,-)$ at low $T$, written as (sign of $\\Delta H$, sign of $\\Delta S$). (3) At $T=\\frac{\\Delta H}{\\Delta S}$, $\\Delta G=0$: equilibrium, e.g. at a phase transition. (4) $\\Delta G^\\circ=-RT\\ln K$, so $\\Delta G^\\circ<0$ means $K>1$.",
+        "hi": "स्वतः प्रवर्तन के लिए $\\Delta G=\\Delta H-T\\Delta S<0$। $\\Delta H=30000\\ \\text{J}$ व $\\Delta S=100\\ \\text{J K}^{-1}$ से $T>\\frac{30000}{100}=300\\ \\text{K}$। पुनरावृत्ति बिंदु: (1) $0.3\\ \\text{K}$ भ्रामक है: $\\Delta H$ को $\\text{kJ}$ और $\\Delta S$ को $\\text{J}$ में लेने पर आता है। (2) चिह्न-स्थितियाँ ($\\Delta H$, $\\Delta S$ के चिह्न): $(-,+)$ सदैव स्वतः, $(+,-)$ कभी नहीं, $(+,+)$ उच्च ताप पर, $(-,-)$ निम्न ताप पर। (3) $T=\\frac{\\Delta H}{\\Delta S}$ पर $\\Delta G=0$: साम्य, जैसे प्रावस्था परिवर्तन। (4) $\\Delta G^\\circ=-RT\\ln K$, अतः $\\Delta G^\\circ<0$ का अर्थ $K>1$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-06",
+      "subject": "chemistry",
+      "chapter": "Chemical Equilibrium",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "$\\text{PCl}_5\\rightleftharpoons\\text{PCl}_3+\\text{Cl}_2$ is $50\\%$ dissociated at a total pressure of $1\\ \\text{atm}$ at a given temperature. The total pressure at which it will be $25\\%$ dissociated at the same temperature is:",
+        "hi": "किसी ताप पर कुल दाब $1\\ \\text{atm}$ पर $\\text{PCl}_5\\rightleftharpoons\\text{PCl}_3+\\text{Cl}_2$ का $50\\%$ वियोजन होता है। उसी ताप पर वह कुल दाब जिस पर $25\\%$ वियोजन होगा, है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$4\\ \\text{atm}$",
+            "hi": "$4\\ \\text{atm}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$3\\ \\text{atm}$",
+            "hi": "$3\\ \\text{atm}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$8\\ \\text{atm}$",
+            "hi": "$8\\ \\text{atm}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$5\\ \\text{atm}$",
+            "hi": "$5\\ \\text{atm}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "With degree of dissociation $\\alpha$ and total pressure $P$: $K_p=\\frac{\\alpha^2P}{1-\\alpha^2}$. At $\\alpha=0.5$, $P=1$: $K_p=\\frac{0.25}{0.75}=\\frac13\\ \\text{atm}$. At $\\alpha=0.25$: $\\frac13=\\frac{(1/16)P}{15/16}=\\frac{P}{15}$, so $P=5\\ \\text{atm}$. Revision points: (1) $4\\ \\text{atm}$ is tempting: it comes from $P\\propto\\frac1{\\alpha^2}$, which ignores the factor $(1-\\alpha^2)$ changing from $0.75$ to $\\frac{15}{16}$. (2) Dissociation increases when $P$ falls (more moles of gas on the right). (3) Mole fractions: $x_{\\text{PCl}_5}=\\frac{1-\\alpha}{1+\\alpha}$, $x_{\\text{PCl}_3}=x_{\\text{Cl}_2}=\\frac{\\alpha}{1+\\alpha}$. (4) $K_p=K_c(RT)^{\\Delta n}$ with $\\Delta n=1$.",
+        "hi": "वियोजन मात्रा $\\alpha$ और कुल दाब $P$ पर $K_p=\\frac{\\alpha^2P}{1-\\alpha^2}$। $\\alpha=0.5$, $P=1$ पर $K_p=\\frac13$। $\\alpha=0.25$ पर $\\frac13=\\frac{P}{15}$, अतः $P=5\\ \\text{atm}$। पुनरावृत्ति बिंदु: (1) $4\\ \\text{atm}$ भ्रामक है: यह $P\\propto\\frac1{\\alpha^2}$ से आता है, जो $(1-\\alpha^2)$ गुणक ($0.75$ से $\\frac{15}{16}$) को अनदेखा करता है। (2) दाब घटाने पर वियोजन बढ़ता है (दाईं ओर गैस के मोल अधिक)। (3) मोल अंश: $x_{\\text{PCl}_5}=\\frac{1-\\alpha}{1+\\alpha}$, $x_{\\text{PCl}_3}=x_{\\text{Cl}_2}=\\frac\\alpha{1+\\alpha}$। (4) $K_p=K_c(RT)^{\\Delta n}$, यहाँ $\\Delta n=1$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-07",
+      "subject": "maths",
+      "chapter": "Relations and Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The number of relations on $A=\\{1,2,3\\}$ that are both reflexive and symmetric is:",
+        "hi": "समुच्चय $A=\\{1,2,3\\}$ पर ऐसे संबंधों की संख्या जो स्वतुल्य तथा सममित दोनों हों:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$64$",
+            "hi": "$64$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$8$",
+            "hi": "$8$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$16$",
+            "hi": "$16$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$32$",
+            "hi": "$32$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "A reflexive relation must contain $(1,1),(2,2),(3,3)$. Symmetry means the off-diagonal pairs come in twos: $\\{(1,2),(2,1)\\}$, $\\{(1,3),(3,1)\\}$, $\\{(2,3),(3,2)\\}$. Each pair is either in or out, giving $2^3=8$. Revision points: (1) $64=2^6$ is tempting: it counts reflexive relations alone ($2^{n^2-n}$). (2) Symmetric relations alone number $2^{n(n+1)/2}=64$. (3) Reflexive and symmetric: $2^{n(n-1)/2}$. (4) Total relations $2^{n^2}=512$; the number of equivalence relations is the Bell number $B_3=5$.",
+        "hi": "स्वतुल्य संबंध में $(1,1),(2,2),(3,3)$ अनिवार्य हैं। सममितता से शेष युग्म जोड़ों में आते हैं: $\\{(1,2),(2,1)\\}$, $\\{(1,3),(3,1)\\}$, $\\{(2,3),(3,2)\\}$; प्रत्येक जोड़ा या तो है या नहीं: $2^3=8$। पुनरावृत्ति बिंदु: (1) $64=2^6$ भ्रामक है: यह केवल स्वतुल्य संबंधों की गिनती $2^{n^2-n}$ है। (2) केवल सममित संबंध: $2^{n(n+1)/2}=64$। (3) स्वतुल्य व सममित: $2^{n(n-1)/2}$। (4) कुल संबंध $2^{n^2}=512$; तुल्यता संबंधों की संख्या बेल संख्या $B_3=5$ है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-08",
+      "subject": "maths",
+      "chapter": "Differentiation",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $y=\\tan^{-1}\\left(\\frac{\\sqrt{1+x^2}-1}{x}\\right)$, $x\\neq0$, then $\\frac{dy}{dx}$ equals:",
+        "hi": "यदि $y=\\tan^{-1}\\left(\\frac{\\sqrt{1+x^2}-1}{x}\\right)$, $x\\neq0$, तो $\\frac{dy}{dx}$ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{1}{2(1+x^2)}$",
+            "hi": "$\\frac{1}{2(1+x^2)}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{1}{1+x^2}$",
+            "hi": "$\\frac{1}{1+x^2}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{2}{1+x^2}$",
+            "hi": "$\\frac{2}{1+x^2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{x}{2(1+x^2)}$",
+            "hi": "$\\frac{x}{2(1+x^2)}$"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Put $x=\\tan\\theta$: $\\frac{\\sqrt{1+\\tan^2\\theta}-1}{\\tan\\theta}=\\frac{\\sec\\theta-1}{\\tan\\theta}=\\frac{1-\\cos\\theta}{\\sin\\theta}=\\tan\\frac\\theta2$. So $y=\\frac\\theta2=\\frac12\\tan^{-1}x$ and $\\frac{dy}{dx}=\\frac{1}{2(1+x^2)}$. Revision points: (1) $\\frac{1}{1+x^2}$ is tempting: it is the derivative of $\\tan^{-1}x$ without the $\\frac12$. (2) $x=\\tan\\theta$ simplifies $\\sqrt{1+x^2}$, and $x=\\sin\\theta$ simplifies $\\sqrt{1-x^2}$. (3) $\\frac{1-\\cos\\theta}{\\sin\\theta}=\\tan\\frac\\theta2$. (4) $\\tan^{-1}\\frac{2x}{1-x^2}=2\\tan^{-1}x$ for $|x|<1$.",
+        "hi": "$x=\\tan\\theta$ रखने पर $\\frac{\\sec\\theta-1}{\\tan\\theta}=\\frac{1-\\cos\\theta}{\\sin\\theta}=\\tan\\frac\\theta2$। अतः $y=\\frac\\theta2=\\frac12\\tan^{-1}x$ और $\\frac{dy}{dx}=\\frac{1}{2(1+x^2)}$। पुनरावृत्ति बिंदु: (1) $\\frac{1}{1+x^2}$ भ्रामक है: यह $\\frac12$ के बिना $\\tan^{-1}x$ का अवकलज है। (2) $\\sqrt{1+x^2}$ के लिए $x=\\tan\\theta$ तथा $\\sqrt{1-x^2}$ के लिए $x=\\sin\\theta$। (3) $\\frac{1-\\cos\\theta}{\\sin\\theta}=\\tan\\frac\\theta2$। (4) $|x|<1$ के लिए $\\tan^{-1}\\frac{2x}{1-x^2}=2\\tan^{-1}x$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-09",
+      "subject": "maths",
+      "chapter": "Application of Derivatives",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "The minimum distance between the parabola $y=x^2$ and the line $y=x-2$ is:",
+        "hi": "परवलय $y=x^2$ तथा रेखा $y=x-2$ के बीच की न्यूनतम दूरी है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac74$",
+            "hi": "$\\frac74$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{7\\sqrt2}{4}$",
+            "hi": "$\\frac{7\\sqrt2}{4}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{7\\sqrt2}{8}$",
+            "hi": "$\\frac{7\\sqrt2}{8}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{5\\sqrt2}{8}$",
+            "hi": "$\\frac{5\\sqrt2}{8}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "The distance of $(x,x^2)$ from $x-y-2=0$ is $\\frac{|x-x^2-2|}{\\sqrt2}=\\frac{x^2-x+2}{\\sqrt2}$ (the quadratic is always positive, as the curves do not meet). Minimise: $2x-1=0$, $x=\\frac12$, giving $\\frac{7/4}{\\sqrt2}=\\frac{7}{4\\sqrt2}=\\frac{7\\sqrt2}{8}$. Revision points: (1) $\\frac74$ is tempting: it is just the numerator, missing the factor $\\frac{1}{\\sqrt2}$. (2) The closest point is where the tangent is parallel to the line: slope $2x=1$, again $x=\\frac12$. (3) Discriminant $1-8<0$, so the line never touches the parabola. (4) The same parallel-tangent method gives the shortest distance for $y^2=4ax$ and a line.",
+        "hi": "$(x,x^2)$ की रेखा $x-y-2=0$ से दूरी $\\frac{|x-x^2-2|}{\\sqrt2}=\\frac{x^2-x+2}{\\sqrt2}$ (वक्र नहीं मिलते, अतः द्विघात सदैव धनात्मक)। अवकलन: $2x-1=0$, $x=\\frac12$, मान $\\frac{7/4}{\\sqrt2}=\\frac{7\\sqrt2}{8}$। पुनरावृत्ति बिंदु: (1) $\\frac74$ भ्रामक है: यह केवल अंश है, $\\frac1{\\sqrt2}$ गुणक छूट गया। (2) निकटतम बिंदु पर स्पर्श रेखा दी रेखा के समांतर होती है: $2x=1$। (3) विविक्तकर $1-8<0$, अतः रेखा परवलय को नहीं छूती। (4) $y^2=4ax$ के लिए भी यही समांतर-स्पर्शी विधि लागू होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-21-jee-10",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The curve $y=y(x)$ satisfies $2xy\\,\\frac{dy}{dx}=x^2+y^2$ for $x>0$ and passes through $(1,2)$. Find the value of $y^2$ at $x=3$.",
+        "hi": "वक्र $y=y(x)$, $x>0$ के लिए $2xy\\,\\frac{dy}{dx}=x^2+y^2$ को संतुष्ट करता है और $(1,2)$ से गुजरता है। $x=3$ पर $y^2$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 18,
+      "solution": {
+        "en": "Let $v=y^2$: $\\frac{dv}{dx}=\\frac{x^2+v}{x}=x+\\frac vx$. This is linear: $\\frac{dv}{dx}-\\frac vx=x$. With integrating factor $\\frac1x$, $\\frac{d}{dx}\\left(\\frac vx\\right)=1$, so $v=x^2+Cx$, i.e. $y^2=x^2+Cx$. Using $(1,2)$: $4=1+C$, $C=3$. At $x=3$: $y^2=9+9=18$. Revision points: (1) The substitution $v=y^2$, using $2y\\,dy=dv$, turns the equation into a linear one. (2) Check: $2yy'=2x+3$, so $2xyy'=2x^2+3x=x^2+y^2$. (3) Always verify the initial condition after finding $C$. (4) $y^2=x^2+Cx$ is a family of rectangular hyperbolas.",
+        "hi": "$v=y^2$ रखने पर $\\frac{dv}{dx}=x+\\frac vx$, अर्थात् $\\frac{dv}{dx}-\\frac vx=x$। समाकलन गुणांक $\\frac1x$ से $\\frac{d}{dx}\\left(\\frac vx\\right)=1$, अतः $y^2=x^2+Cx$। $(1,2)$ से $4=1+C$, $C=3$। $x=3$ पर $y^2=9+9=18$। पुनरावृत्ति बिंदु: (1) $v=y^2$ से, $2y\\,dy=dv$ के कारण, समीकरण रैखिक बन जाता है। (2) जाँच: $2yy'=2x+3$, अतः $2xyy'=2x^2+3x=x^2+y^2$। (3) $C$ मिलने के बाद आरंभिक प्रतिबंध अवश्य जाँचें। (4) $y^2=x^2+Cx$ आयताकार अतिपरवलयों का कुल है।"
+      }
+    }
+  ]
+}

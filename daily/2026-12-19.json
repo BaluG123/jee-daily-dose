@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-19",
+  "questions": [
+    {
+      "id": "dd-2026-12-19-jee-01",
+      "subject": "physics",
+      "chapter": "Capacitance",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A parallel plate capacitor has capacitance $C_0$ in air, with plate separation $d$. A dielectric slab of constant $K=3$ and thickness $d/2$ (same area as the plates) is placed flat against one plate. The new capacitance is:",
+        "hi": "एक समांतर पट्ट संधारित्र की वायु में धारिता $C_0$ है और प्लेटों के बीच की दूरी $d$ है। परावैद्युतांक $K=3$ तथा मोटाई $d/2$ की एक परावैद्युत पट्टिका (क्षेत्रफल प्लेटों के बराबर) को एक प्लेट से सटाकर रखा गया है। नई धारिता होगी:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2C_0$",
+            "hi": "$2C_0$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{3}{2}C_0$",
+            "hi": "$\\frac{3}{2}C_0$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{4}{3}C_0$",
+            "hi": "$\\frac{4}{3}C_0$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$3C_0$",
+            "hi": "$3C_0$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Treat it as two capacitors in series: an air gap $d/2$ and a dielectric of thickness $d/2$. Effective gap $=\\frac d2+\\frac{d}{2K}=\\frac d2+\\frac d6=\\frac{2d}{3}$. So $C=\\frac{\\epsilon_0A}{2d/3}=\\frac32\\frac{\\epsilon_0A}{d}=\\frac32C_0$. Revision points: (1) $2C_0$ is tempting: it is what you get if the slab fills half the plate AREA (parallel combination $\\frac{C_0}{2}+\\frac{3C_0}{2}$). (2) Limiting case: as $K\\to\\infty$ the slab acts as a conductor and $C\\to2C_0$, so no answer above $2C_0$ is possible. (3) Slab of thickness $t$: $C=\\frac{\\epsilon_0A}{d-t+t/K}$. (4) With the battery connected, stored energy $\\frac12CV^2$ rises by the same factor as $C$.",
+        "hi": "दो श्रेणीक्रम संधारित्र: वायु अंतराल $d/2$ तथा परावैद्युत $d/2$। प्रभावी अंतराल $=\\frac d2+\\frac{d}{2K}=\\frac{2d}{3}$, अतः $C=\\frac{\\epsilon_0A}{2d/3}=\\frac32C_0$। पुनरावृत्ति बिंदु: (1) $2C_0$ भ्रामक है: यह तब आता जब पट्टिका आधा क्षेत्रफल घेरती (समांतर संयोजन)। (2) $K\\to\\infty$ पर $C\\to2C_0$, अतः इससे अधिक असंभव। (3) $t$ मोटाई के लिए $C=\\frac{\\epsilon_0A}{d-t+t/K}$। (4) बैटरी जुड़ी हो तो ऊर्जा $\\frac12CV^2$ भी उसी गुणक से बढ़ती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-02",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Two moles of a diatomic ideal gas (rigid molecules) undergo a process $PV^2=\\text{constant}$ and its temperature rises by $40\\ \\text{K}$. The heat absorbed by the gas is $x\\,R$ joules, where $R$ is the universal gas constant. Find $x$.",
+        "hi": "दो मोल द्विपरमाणुक आदर्श गैस (दृढ़ अणु) एक प्रक्रम $PV^2=$ नियतांक से गुजरती है और उसका ताप $40\\ \\text{K}$ बढ़ जाता है। गैस द्वारा अवशोषित ऊष्मा $x\\,R$ जूल है, जहाँ $R$ सार्वत्रिक गैस नियतांक है। $x$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 120,
+      "solution": {
+        "en": "For $PV^k=$ const the molar heat capacity is $C=C_V+\\frac{R}{1-k}$. Here $C_V=\\frac52R$, $k=2$, so $C=\\frac52R-R=\\frac32R$. Then $Q=nC\\Delta T=2\\times\\frac32R\\times40=120R$. Check: $\\Delta U=2\\cdot\\frac52R\\cdot40=200R$ and $W=\\frac{nR\\Delta T}{1-k}=-80R$ (gas is compressed), so $Q=200R-80R=120R$. Revision points: (1) Heat is absorbed even though the gas is compressed, because $\\Delta U$ exceeds the work done on the gas. (2) Special cases of $C$: $k=0$ gives $C_P$, $k=1$ gives $\\infty$, $k=\\gamma$ gives $0$. (3) Work in a polytropic process: $W=\\frac{P_1V_1-P_2V_2}{k-1}$. (4) A rigid diatomic gas has $f=5$; vibrational modes at high $T$ would make $C_V=\\frac72R$ and change the answer.",
+        "hi": "$PV^k=$ नियतांक के लिए मोलर ऊष्मा धारिता $C=C_V+\\frac{R}{1-k}$। यहाँ $C_V=\\frac52R$, $k=2$, अतः $C=\\frac32R$ और $Q=nC\\Delta T=2\\times\\frac32R\\times40=120R$। जाँच: $\\Delta U=200R$, $W=-80R$, $Q=120R$। पुनरावृत्ति बिंदु: (1) गैस संपीडित होने पर भी ऊष्मा अवशोषित करती है, क्योंकि $\\Delta U$ किए गए कार्य से अधिक है। (2) $k=0$ पर $C_P$, $k=1$ पर $\\infty$, $k=\\gamma$ पर $0$। (3) $W=\\frac{P_1V_1-P_2V_2}{k-1}$। (4) दृढ़ द्विपरमाणुक के लिए $f=5$; कंपन जुड़ने पर $C_V=\\frac72R$ हो जाता।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-03",
+      "subject": "physics",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A conducting rod of mass $m$ and length $l$ slides without friction on two parallel horizontal rails joined by a capacitor $C$, in a uniform vertical magnetic field $B$. A constant horizontal force $F$ pulls the rod from rest. The acceleration of the rod is (neglect resistance and inductance):",
+        "hi": "द्रव्यमान $m$ तथा लंबाई $l$ की एक चालक छड़ दो समांतर क्षैतिज पटरियों पर बिना घर्षण फिसलती है। पटरियाँ एक संधारित्र $C$ से जुड़ी हैं और एकसमान ऊर्ध्वाधर चुंबकीय क्षेत्र $B$ उपस्थित है। विरामावस्था से छड़ को नियत क्षैतिज बल $F$ से खींचा जाता है। छड़ का त्वरण होगा (प्रतिरोध एवं प्रेरकत्व नगण्य):"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{F}{m-CB^2l^2}$",
+            "hi": "$\\frac{F}{m-CB^2l^2}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{F}{m}$",
+            "hi": "$\\frac{F}{m}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{F}{m+CB^2l^2}$",
+            "hi": "$\\frac{F}{m+CB^2l^2}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{F}{CB^2l^2}$",
+            "hi": "$\\frac{F}{CB^2l^2}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "The emf $Blv$ equals the capacitor voltage, so $q=CBlv$ and the current is $i=\\frac{dq}{dt}=CBl\\,a$. The magnetic force on the rod is $Bil=CB^2l^2a$, opposing motion. Newton's law: $F-CB^2l^2a=ma$, so $a=\\frac{F}{m+CB^2l^2}$, a constant. Revision points: (1) $\\frac Fm$ is tempting but ignores the back-force; the capacitor adds an effective mass $CB^2l^2$. (2) Since $a$ is constant, the motion is uniformly accelerated and $q$ grows linearly with time. (3) Unit check: $CB^2l^2$ has the dimensions of mass. (4) With a resistor $R$ instead of a capacitor, the rod reaches a terminal velocity $\\frac{FR}{B^2l^2}$.",
+        "hi": "emf $=Blv$ संधारित्र के विभव के बराबर है, अतः $q=CBlv$ और धारा $i=CBl\\,a$। छड़ पर चुंबकीय बल $Bil=CB^2l^2a$ गति का विरोध करता है। $F-CB^2l^2a=ma$ से $a=\\frac{F}{m+CB^2l^2}$। पुनरावृत्ति बिंदु: (1) $\\frac Fm$ भ्रामक है; यह प्रतिबल को अनदेखा करता है, संधारित्र $CB^2l^2$ के तुल्य द्रव्यमान जोड़ता है। (2) $a$ नियत है, अतः गति एकसमान त्वरित है। (3) $CB^2l^2$ की विमा द्रव्यमान की है। (4) संधारित्र की जगह प्रतिरोध $R$ होने पर सीमांत वेग $\\frac{FR}{B^2l^2}$ होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-04",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The spin-only magnetic moment of $[\\text{Fe(CN)}_6]^{3-}$ is (in BM):",
+        "hi": "$[\\text{Fe(CN)}_6]^{3-}$ का केवल-प्रचक्रण चुंबकीय आघूर्ण (BM में) है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\sqrt{35}$",
+            "hi": "$\\sqrt{35}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\sqrt{15}$",
+            "hi": "$\\sqrt{15}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\sqrt{8}$",
+            "hi": "$\\sqrt{8}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\sqrt{3}$",
+            "hi": "$\\sqrt{3}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "$\\text{CN}^-$ is a strong-field ligand, so $\\text{Fe}^{3+}$ ($d^5$) pairs up in the $t_{2g}$ set: $t_{2g}^5e_g^0$ with one unpaired electron. $\\mu=\\sqrt{n(n+2)}=\\sqrt3\\approx1.73$ BM. Revision points: (1) $\\sqrt{35}$ (5.92 BM) is tempting: it is the high-spin value with 5 unpaired electrons, e.g. for $[\\text{FeF}_6]^{3-}$. (2) Strong-field ligands such as $\\text{CN}^-$ and CO favour low spin for $d^4$ to $d^7$ octahedral ions. (3) For $n=1,2,3,4,5$ the moments are $\\sqrt3,\\sqrt8,\\sqrt{15},\\sqrt{24},\\sqrt{35}$. (4) Low spin means $\\Delta_o>P$; this inner-orbital ($d^2sp^3$) complex is still paramagnetic.",
+        "hi": "$\\text{CN}^-$ प्रबल क्षेत्र लिगैंड है, अतः $\\text{Fe}^{3+}$ ($d^5$) निम्न-प्रचक्रण बनता है: $t_{2g}^5e_g^0$, एक अयुग्मित इलेक्ट्रॉन। $\\mu=\\sqrt{n(n+2)}=\\sqrt3\\approx1.73\\ \\text{BM}$। पुनरावृत्ति बिंदु: (1) $\\sqrt{35}$ भ्रामक है: यह उच्च-प्रचक्रण (5 अयुग्मित) का मान है, जैसे $[\\text{FeF}_6]^{3-}$ में। (2) $\\text{CN}^-$, $\\text{CO}$ जैसे प्रबल लिगैंड $d^4$ से $d^7$ में निम्न-प्रचक्रण देते हैं। (3) $n=1$ से $5$ के लिए $\\mu=\\sqrt3,\\sqrt8,\\sqrt{15},\\sqrt{24},\\sqrt{35}$। (4) यह अंतः-कक्षक ($d^2sp^3$) संकुल फिर भी अनुचुंबकीय है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-05",
+      "subject": "chemistry",
+      "chapter": "Ionic Equilibrium",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The pH of a solution containing $0.1\\ \\text{M}$ $\\text{CH}_3\\text{COOH}$ and $0.05\\ \\text{M}$ $\\text{CH}_3\\text{COONa}$ is closest to ($pK_a=4.74$, $\\log2=0.30$):",
+        "hi": "$0.1\\ \\text{M}$ $\\text{CH}_3\\text{COOH}$ तथा $0.05\\ \\text{M}$ $\\text{CH}_3\\text{COONa}$ वाले विलयन का pH लगभग है ($pK_a=4.74$, $\\log2=0.30$):"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$4.74$",
+            "hi": "$4.74$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$4.44$",
+            "hi": "$4.44$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$5.04$",
+            "hi": "$5.04$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$4.14$",
+            "hi": "$4.14$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Henderson–Hasselbalch: $pH=pK_a+\\log\\frac{[\\text{salt}]}{[\\text{acid}]}=4.74+\\log\\frac{0.05}{0.1}=4.74-0.30=4.44$. Revision points: (1) $5.04$ is tempting: it is what you get if the ratio is inverted (acid/salt). (2) Equal concentrations give $pH=pK_a$, the point of maximum buffer capacity. (3) The effective buffer range is $pK_a\\pm1$. (4) For a basic buffer, $pOH=pK_b+\\log\\frac{[\\text{salt}]}{[\\text{base}]}$ and $pH=14-pOH$.",
+        "hi": "हेंडरसन-हैसलबाल्क समीकरण: $pH=pK_a+\\log\\frac{0.05}{0.1}=4.74-0.30=4.44$। पुनरावृत्ति बिंदु: (1) $5.04$ भ्रामक है: अनुपात उलटने पर (अम्ल/लवण) यही मिलता है। (2) समान सांद्रता पर $pH=pK_a$; बफर की अधिकतम क्षमता यहीं होती है। (3) प्रभावी बफर परास $pK_a\\pm1$ है। (4) क्षारीय बफर के लिए $pOH=pK_b+\\log\\frac{[\\text{लवण}]}{[\\text{क्षार}]}$ और $pH=14-pOH$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "At $298\\ \\text{K}$, the emf of the cell $\\text{Zn}|\\text{Zn}^{2+}(0.01\\ \\text{M})\\|\\text{Cu}^{2+}(1\\ \\text{M})|\\text{Cu}$ is (given $E^\\circ_{\\text{cell}}=1.10\\ \\text{V}$ and $\\frac{2.303RT}{F}=0.059\\ \\text{V}$):",
+        "hi": "$298\\ \\text{K}$ पर सेल $\\text{Zn}|\\text{Zn}^{2+}(0.01\\ \\text{M})\\|\\text{Cu}^{2+}(1\\ \\text{M})|\\text{Cu}$ का विद्युत वाहक बल है ($E^\\circ_{\\text{cell}}=1.10\\ \\text{V}$ तथा $\\frac{2.303RT}{F}=0.059\\ \\text{V}$):"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1.04\\ \\text{V}$",
+            "hi": "$1.04\\ \\text{V}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$1.10\\ \\text{V}$",
+            "hi": "$1.10\\ \\text{V}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1.16\\ \\text{V}$",
+            "hi": "$1.16\\ \\text{V}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1.22\\ \\text{V}$",
+            "hi": "$1.22\\ \\text{V}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Reaction: $\\text{Zn}+\\text{Cu}^{2+}\\to\\text{Zn}^{2+}+\\text{Cu}$, $n=2$, $Q=\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}=0.01$. $E=E^\\circ-\\frac{0.059}{2}\\log Q=1.10-0.0295\\times(-2)=1.10+0.059\\approx1.16\\ \\text{V}$. Revision points: (1) $1.04\\ \\text{V}$ is tempting: it comes from using $\\log\\frac1Q$ by mistake. (2) $Q<1$ means the cell is more spontaneous than standard, so $E>E^\\circ$. (3) $\\Delta G=-nFE$; at equilibrium $E=0$ and $E^\\circ=\\frac{0.059}{n}\\log K_c$. (4) A concentration cell with identical electrodes has $E^\\circ=0$, and its emf depends only on the concentration ratio.",
+        "hi": "अभिक्रिया: $\\text{Zn}+\\text{Cu}^{2+}\\to\\text{Zn}^{2+}+\\text{Cu}$, $n=2$, $Q=\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}=0.01$। $E=E^\\circ-\\frac{0.059}{2}\\log Q=1.10+0.059\\approx1.16\\ \\text{V}$। पुनरावृत्ति बिंदु: (1) $1.04\\ \\text{V}$ भ्रामक है: $\\log\\frac1Q$ का उपयोग करने पर यह आता है। (2) $Q<1$ का अर्थ सेल मानक से अधिक स्वतः प्रवर्तित है, अतः $E>E^\\circ$। (3) $\\Delta G=-nFE$; साम्य पर $E=0$ और $E^\\circ=\\frac{0.059}{n}\\log K_c$। (4) समान इलेक्ट्रोड वाले सांद्रता सेल में $E^\\circ=0$ होता है और विद्युत वाहक बल केवल सांद्रता अनुपात पर निर्भर है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-07",
+      "subject": "maths",
+      "chapter": "Matrices and Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Let $A$ be a $3\\times3$ matrix with $|A|=4$. Then $|\\text{adj}(2A)|$ equals:",
+        "hi": "माना $A$ एक $3\\times3$ आव्यूह है जिसका $|A|=4$ है। तब $|\\text{adj}(2A)|$ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$128$",
+            "hi": "$128$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$256$",
+            "hi": "$256$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1024$",
+            "hi": "$1024$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$64$",
+            "hi": "$64$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "For an $n\\times n$ matrix $|\\text{adj}M|=|M|^{n-1}$. Here $|2A|=2^3\\cdot4=32$, so $|\\text{adj}(2A)|=32^2=1024$. Revision points: (1) $128$ is tempting: it equals $|2\\,\\text{adj}A|=2^3\\cdot4^2$, where the scalar is applied after adj. (2) $|kA|=k^n|A|$ and $|\\text{adj}A|=|A|^{n-1}$. (3) $\\text{adj}(kA)=k^{n-1}\\text{adj}A$, here $4\\,\\text{adj}A$. (4) $A\\,\\text{adj}A=|A|I$, so $A^{-1}=\\frac{\\text{adj}A}{|A|}$.",
+        "hi": "$n\\times n$ आव्यूह के लिए $|\\text{adj}M|=|M|^{n-1}$। यहाँ $|2A|=2^3\\cdot4=32$, अतः $|\\text{adj}(2A)|=32^2=1024$। पुनरावृत्ति बिंदु: (1) $128$ भ्रामक है: यह $|2\\,\\text{adj}A|=2^3\\cdot4^2$ है, जहाँ अदिश $\\text{adj}$ के बाद लगता है। (2) $|kA|=k^n|A|$ तथा $|\\text{adj}A|=|A|^{n-1}$। (3) $\\text{adj}(kA)=k^{n-1}\\text{adj}A$। (4) $A\\,\\text{adj}A=|A|I$, अतः $A^{-1}=\\frac{\\text{adj}A}{|A|}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-08",
+      "subject": "maths",
+      "chapter": "Definite Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin^3x}{\\sin^3x+\\cos^3x}\\,dx$ is:",
+        "hi": "$\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin^3x}{\\sin^3x+\\cos^3x}\\,dx$ का मान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{\\pi}{8}$",
+            "hi": "$\\frac{\\pi}{8}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{\\pi}{2}$",
+            "hi": "$\\frac{\\pi}{2}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{\\pi}{4}$",
+            "hi": "$\\frac{\\pi}{4}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Let $I$ be the integral. Using $\\int_0^af(x)dx=\\int_0^af(a-x)dx$ gives $I=\\int_0^{\\pi/2}\\frac{\\cos^3x}{\\cos^3x+\\sin^3x}dx$. Adding, $2I=\\int_0^{\\pi/2}1\\,dx=\\frac\\pi2$, so $I=\\frac\\pi4$. Revision points: (1) $\\frac\\pi2$ is the value of $2I$, the sum of the two integrals, a common slip. (2) The result holds for any power: $\\int_0^{\\pi/2}\\frac{\\sin^nx}{\\sin^nx+\\cos^nx}dx=\\frac\\pi4$. (3) The same property gives $\\int_0^\\pi xf(\\sin x)dx=\\frac\\pi2\\int_0^\\pi f(\\sin x)dx$. (4) $\\int_0^{\\pi/2}\\ln\\sin x\\,dx=-\\frac\\pi2\\ln2$.",
+        "hi": "माना समाकल $I$ है। $\\int_0^af(x)dx=\\int_0^af(a-x)dx$ से $I=\\int_0^{\\pi/2}\\frac{\\cos^3x}{\\cos^3x+\\sin^3x}dx$। जोड़ने पर $2I=\\frac\\pi2$, अतः $I=\\frac\\pi4$। पुनरावृत्ति बिंदु: (1) $\\frac\\pi2$ भ्रामक है: यह $2I$ है। (2) किसी भी घात $n$ के लिए परिणाम $\\frac\\pi4$ ही रहता है। (3) इसी गुण से $\\int_0^\\pi xf(\\sin x)dx=\\frac\\pi2\\int_0^\\pi f(\\sin x)dx$। (4) $\\int_0^{\\pi/2}\\ln\\sin x\\,dx=-\\frac\\pi2\\ln2$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-09",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A bag has 3 red and 2 blue balls. A ball is drawn at random, its colour is noted, and it is returned together with 2 more balls of the same colour. A second ball is then drawn. Given that the second ball is red, the probability that the first ball was red is:",
+        "hi": "एक थैले में 3 लाल तथा 2 नीली गेंदें हैं। एक गेंद यादृच्छिक निकालकर उसका रंग नोट किया जाता है और उसी रंग की 2 और गेंदों सहित उसे वापस रख दिया जाता है। फिर दूसरी गेंद निकाली जाती है। यदि दूसरी गेंद लाल है, तो पहली गेंद लाल होने की प्रायिकता है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{3}{5}$",
+            "hi": "$\\frac{3}{5}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{3}{7}$",
+            "hi": "$\\frac{3}{7}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{4}{7}$",
+            "hi": "$\\frac{4}{7}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{5}{7}$",
+            "hi": "$\\frac{5}{7}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "$P(R_1R_2)=\\frac35\\cdot\\frac57=\\frac37$ (after a red draw the bag has 5 red among 7). $P(B_1R_2)=\\frac25\\cdot\\frac37=\\frac6{35}$. $P(R_2)=\\frac{15}{35}+\\frac6{35}=\\frac35$. By Bayes, $P(R_1|R_2)=\\frac{15/35}{21/35}=\\frac57$. Revision points: (1) $\\frac35$ is tempting: it is the prior $P(R_1)$; evidence of a red second draw raises belief in a red first draw. (2) This is Pólya's urn: the draws are exchangeable, so $P(R_2)=P(R_1)$. (3) $\\frac37$ is the joint probability, not the conditional one. (4) Bayes: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$, with total probability in the denominator.",
+        "hi": "$P(R_1R_2)=\\frac35\\cdot\\frac57=\\frac37$ (लाल निकलने के बाद 7 में 5 लाल)। $P(B_1R_2)=\\frac25\\cdot\\frac37=\\frac6{35}$। $P(R_2)=\\frac{15}{35}+\\frac6{35}=\\frac35$। बेज़ प्रमेय से $P(R_1|R_2)=\\frac{15/35}{21/35}=\\frac57$। पुनरावृत्ति बिंदु: (1) $\\frac35$ भ्रामक है: यह पूर्व प्रायिकता है; दूसरी गेंद लाल होने का प्रमाण पहली के लाल होने की संभावना बढ़ाता है। (2) यह पोल्या कलश है: निकालने का क्रम विनिमेय है, अतः $P(R_2)=P(R_1)$। (3) $\\frac37$ संयुक्त प्रायिकता है, सप्रतिबंध नहीं। (4) बेज़: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-19-jee-10",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Let $A$ be a $2\\times2$ real matrix with $A^2-4A+3I=O$, $A\\neq I$ and $A\\neq3I$. Find $\\text{tr}(A^5)$.",
+        "hi": "माना $A$ एक $2\\times2$ वास्तविक आव्यूह है जिसके लिए $A^2-4A+3I=O$, $A\\neq I$ तथा $A\\neq3I$ है। $\\text{tr}(A^5)$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 244,
+      "solution": {
+        "en": "$(A-I)(A-3I)=O$ with neither factor zero, so the minimal polynomial is $(x-1)(x-3)$. A $2\\times2$ matrix with this minimal polynomial has eigenvalues $1$ and $3$. Then $A^5$ has eigenvalues $1^5=1$ and $3^5=243$, so $\\text{tr}(A^5)=244$. Revision points: (1) Do not conclude $A=I$ or $A=3I$ from a zero product: matrices have zero divisors, which is why the condition is given. (2) If $A=I$ or $3I$ were allowed, the trace would be $2$ or $486$. (3) $\\text{tr}A=4$ and $\\det A=3$ follow from the eigenvalues. (4) Cayley–Hamilton $A^2=4A-3I$ gives $A^n=\\frac{3^n-1}{2}A-\\frac{3^n-3}{2}I$.",
+        "hi": "$(A-I)(A-3I)=O$ और कोई भी गुणनखंड शून्य नहीं, अतः न्यूनतम बहुपद $(x-1)(x-3)$ है। $2\\times2$ आव्यूह के आइगेन मान $1$ व $3$ हैं। $A^5$ के आइगेन मान $1$ और $243$, अतः $\\text{tr}(A^5)=244$। पुनरावृत्ति बिंदु: (1) गुणनफल शून्य होने से $A=I$ या $3I$ नहीं निकलता; आव्यूहों में शून्य-भाजक होते हैं, इसलिए शर्त दी गई है। (2) $A=I$ या $3I$ मान्य होते तो ट्रेस $2$ या $486$ होता। (3) $\\text{tr}A=4$, $\\det A=3$। (4) केली-हैमिल्टन: $A^n=\\frac{3^n-1}{2}A-\\frac{3^n-3}{2}I$।"
+      }
+    }
+  ]
+}

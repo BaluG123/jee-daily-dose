@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-20",
+  "questions": [
+    {
+      "id": "dd-2026-12-20-jee-01",
+      "subject": "physics",
+      "chapter": "Kinematics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A projectile is launched with speed $u$ at $45^\\circ$ to the horizontal. The radius of curvature of its path at the highest point is:",
+        "hi": "एक प्रक्षेप्य को क्षैतिज से $45^\\circ$ कोण पर चाल $u$ से फेंका जाता है। उच्चतम बिंदु पर उसके पथ की वक्रता त्रिज्या है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac{u^2}{g}$",
+            "hi": "$\\frac{u^2}{g}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac{u^2}{2g}$",
+            "hi": "$\\frac{u^2}{2g}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\frac{u^2}{4g}$",
+            "hi": "$\\frac{u^2}{4g}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac{\\sqrt2\\,u^2}{g}$",
+            "hi": "$\\frac{\\sqrt2\\,u^2}{g}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "At the top the velocity is horizontal, $v=u\\cos45^\\circ=\\frac{u}{\\sqrt2}$, and the whole acceleration $g$ is perpendicular to it, so $g=\\frac{v^2}{R}$. Hence $R=\\frac{v^2}{g}=\\frac{u^2}{2g}$. Revision points: (1) $\\frac{u^2}{g}$ is tempting: it is the range at $45^\\circ$, a different quantity. (2) At launch, $R=\\frac{u^2}{g\\cos\\theta}$, since only the component $g\\cos\\theta$ is normal to the path. (3) At the top the radius of curvature is the minimum along the path. (4) $R=\\frac{v^2}{a_n}$, with $a_n$ the normal component of acceleration, works for any curved motion.",
+        "hi": "शीर्ष पर वेग क्षैतिज है, $v=\\frac{u}{\\sqrt2}$, और पूरा त्वरण $g$ उसके लंबवत है, अतः $g=\\frac{v^2}{R}$ तथा $R=\\frac{u^2}{2g}$। पुनरावृत्ति बिंदु: (1) $\\frac{u^2}{g}$ भ्रामक है: यह $45^\\circ$ पर परास है। (2) प्रक्षेपण बिंदु पर $R=\\frac{u^2}{g\\cos\\theta}$। (3) शीर्ष पर वक्रता त्रिज्या न्यूनतम होती है। (4) किसी भी वक्र गति में $R=\\frac{v^2}{a_n}$ लागू होता है, $a_n$ अभिलंबीय त्वरण है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-02",
+      "subject": "physics",
+      "chapter": "Atoms and Dual Nature",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A photon emitted in the $n=3\\to n=2$ transition of a $\\text{Li}^{2+}$ ion falls on a metal of work function $5\\ \\text{eV}$. Take the hydrogen ground-state energy as $-13.6\\ \\text{eV}$. The stopping potential, in volts, is:",
+        "hi": "$\\text{Li}^{2+}$ आयन के $n=3\\to n=2$ संक्रमण में उत्सर्जित फोटॉन एक धातु पर गिरता है जिसका कार्यफलन $5\\ \\text{eV}$ है। हाइड्रोजन की मूल अवस्था ऊर्जा $-13.6\\ \\text{eV}$ लीजिए। निरोधी विभव (वोल्ट में) है:"
+      },
+      "options": [],
+      "correctAnswer": 12,
+      "solution": {
+        "en": "For a hydrogen-like ion $E_n=-13.6\\frac{Z^2}{n^2}\\ \\text{eV}$. Photon energy $=13.6\\times9\\left(\\frac14-\\frac19\\right)=13.6\\times9\\times\\frac{5}{36}=17\\ \\text{eV}$. Then $K_{max}=17-5=12\\ \\text{eV}$, so $eV_0=12\\ \\text{eV}$ and $V_0=12\\ \\text{V}$. Revision points: (1) Forgetting the $Z^2$ factor gives only $1.9\\ \\text{eV}$, below the work function, so no emission would occur: a very different answer. (2) $V_0$ in volts equals $K_{max}$ in eV numerically, since the electron carries one unit of charge. (3) Threshold wavelength $\\lambda_0=\\frac{1240}{\\phi}\\ \\text{nm}=248\\ \\text{nm}$ here. (4) The fastest photoelectron has de Broglie wavelength $\\frac{12.27}{\\sqrt{12}}\\approx3.5$ angstrom.",
+        "hi": "हाइड्रोजन-सदृश आयन के लिए $E_n=-13.6\\frac{Z^2}{n^2}\\ \\text{eV}$। फोटॉन ऊर्जा $=13.6\\times9\\left(\\frac14-\\frac19\\right)=17\\ \\text{eV}$। $K_{max}=17-5=12\\ \\text{eV}$, अतः $V_0=12\\ \\text{V}$। पुनरावृत्ति बिंदु: (1) $Z^2$ भूलने पर ऊर्जा $1.9\\ \\text{eV}$ आती, जो कार्यफलन से कम है; तब उत्सर्जन ही नहीं होता। (2) $V_0$ (वोल्ट) का मान $K_{max}$ (eV) के बराबर होता है। (3) देहली तरंगदैर्ध्य $\\lambda_0=\\frac{1240}{\\phi}\\ \\text{nm}=248\\ \\text{nm}$। (4) सबसे तेज़ फोटोइलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य $\\frac{12.27}{\\sqrt{12}}\\approx3.5$ ऐंग्स्ट्रॉम है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-03",
+      "subject": "physics",
+      "chapter": "Ray Optics",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "A plano-convex lens of refractive index $1.5$ and radius of curvature $30\\ \\text{cm}$ of its curved face is used as a mirror in two ways: with its plane face silvered (focal length $f_1$), and with its curved face silvered (focal length $f_2$). The ratio $\\frac{f_1}{f_2}$ is:",
+        "hi": "अपवर्तनांक $1.5$ तथा वक्र पृष्ठ की वक्रता त्रिज्या $30\\ \\text{cm}$ वाले समतल-उत्तल लेंस को दो प्रकार से दर्पण की तरह प्रयोग किया जाता है: समतल पृष्ठ पर चाँदी चढ़ाकर (फोकस दूरी $f_1$) तथा वक्र पृष्ठ पर चाँदी चढ़ाकर (फोकस दूरी $f_2$)। अनुपात $\\frac{f_1}{f_2}$ है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\frac13$",
+            "hi": "$\\frac13$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Plane face silvered: light refracts at the curved face, reflects from the plane mirror (power zero), and refracts again. $P=2P_L=\\frac{2(\\mu-1)}{R}=\\frac1R$, so $f_1=R=30\\ \\text{cm}$. Curved face silvered: light enters the plane face unrefracted, then reflects at the curved face inside glass, where mirror power is $\\frac{2\\mu}{R}=\\frac3R$, so $f_2=\\frac R3=10\\ \\text{cm}$. Hence $\\frac{f_1}{f_2}=3$. Revision points: (1) $2$ is tempting: it comes from using $f=\\frac R2$ for the second case, forgetting that glass multiplies the mirror power by $\\mu$. (2) For a lens silvered on one side, $P=2P_L+P_M$. (3) Power of a plano-convex lens: $P_L=\\frac{\\mu-1}{R}$. (4) Replace the silvered lens by its equivalent mirror and use $\\frac1v+\\frac1u=\\frac1f$ with mirror sign conventions.",
+        "hi": "समतल पृष्ठ पर चाँदी: प्रकाश वक्र पृष्ठ पर अपवर्तित होता है, समतल दर्पण (शक्ति शून्य) से परावर्तित होता है और पुनः अपवर्तित होता है: $P=\\frac{2(\\mu-1)}{R}=\\frac1R$, $f_1=30\\ \\text{cm}$। वक्र पृष्ठ पर चाँदी: प्रकाश समतल पृष्ठ से सीधे प्रवेश करता है और काँच के भीतर वक्र दर्पण पर परावर्तित होता है, शक्ति $\\frac{2\\mu}{R}=\\frac3R$, $f_2=10\\ \\text{cm}$। अतः अनुपात $3$। पुनरावृत्ति बिंदु: (1) $2$ भ्रामक है: दूसरे में $f=\\frac R2$ लेने पर आता है; काँच में दर्पण की शक्ति $\\mu$ गुना हो जाती है। (2) एक ओर चाँदी वाले लेंस के लिए $P=2P_L+P_M$। (3) समतल-उत्तल लेंस की शक्ति $P_L=\\frac{\\mu-1}{R}$। (4) तुल्य दर्पण के लिए दर्पण सूत्र $\\frac1v+\\frac1u=\\frac1f$ लगाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-04",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The mass of $\\text{NaOH}$ (molar mass $40\\ \\text{g mol}^{-1}$) required to prepare $500\\ \\text{mL}$ of $0.2\\ \\text{M}$ solution is:",
+        "hi": "$500\\ \\text{mL}$ $0.2\\ \\text{M}$ विलयन बनाने के लिए आवश्यक $\\text{NaOH}$ (मोलर द्रव्यमान $40\\ \\text{g mol}^{-1}$) का द्रव्यमान है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$8\\ \\text{g}$",
+            "hi": "$8\\ \\text{g}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$2\\ \\text{g}$",
+            "hi": "$2\\ \\text{g}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$4\\ \\text{g}$",
+            "hi": "$4\\ \\text{g}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0.4\\ \\text{g}$",
+            "hi": "$0.4\\ \\text{g}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Moles $=M\\times V(\\text{L})=0.2\\times0.5=0.1$ mol. Mass $=0.1\\times40=4\\ \\text{g}$. Revision points: (1) $8\\ \\text{g}$ is tempting: it is the mass for 1 L, with the volume not converted to the stated 500 mL. (2) Molarity changes with temperature, but molality does not, as it uses the mass of solvent. (3) $M=\\frac{w\\times1000}{M_0\\times V(\\text{mL})}$. (4) For dilution $M_1V_1=M_2V_2$; $0.2\\ \\text{M}$ NaOH neutralises an equal volume of $0.2\\ \\text{M}$ HCl.",
+        "hi": "मोल $=0.2\\times0.5=0.1$। द्रव्यमान $=0.1\\times40=4\\ \\text{g}$। पुनरावृत्ति बिंदु: (1) $8\\ \\text{g}$ भ्रामक है: यह 1 लीटर के लिए है, आयतन $500\\ \\text{mL}$ में बदला नहीं गया। (2) मोलरता ताप के साथ बदलती है, मोललता नहीं। (3) $M=\\frac{w\\times1000}{M_0\\times V(\\text{mL})}$। (4) तनुकरण में $M_1V_1=M_2V_2$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-05",
+      "subject": "chemistry",
+      "chapter": "Amines",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The correct order of basic strength of $\\text{NH}_3$, $\\text{CH}_3\\text{NH}_2$, $(\\text{CH}_3)_2\\text{NH}$ and $(\\text{CH}_3)_3\\text{N}$ in aqueous solution is:",
+        "hi": "जलीय विलयन में $\\text{NH}_3$, $\\text{CH}_3\\text{NH}_2$, $(\\text{CH}_3)_2\\text{NH}$ तथा $(\\text{CH}_3)_3\\text{N}$ की क्षारीय प्रबलता का सही क्रम है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$(\\text{CH}_3)_3\\text{N}>(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>\\text{NH}_3$",
+            "hi": "$(\\text{CH}_3)_3\\text{N}>(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>\\text{NH}_3$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_2\\text{NH}>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$",
+            "hi": "$\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_2\\text{NH}>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$",
+            "hi": "$(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\text{NH}_3>(\\text{CH}_3)_3\\text{N}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_2\\text{NH}$",
+            "hi": "$\\text{NH}_3>(\\text{CH}_3)_3\\text{N}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_2\\text{NH}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "In water, basicity depends on the $+I$ effect (more methyl groups, more electron density) and on solvation of the ammonium ion by H-bonding (fewer N–H bonds, less solvation). The two effects balance best in the secondary amine: $(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$ ($pK_b=3.27,\\ 3.38,\\ 4.22,\\ 4.75$). Revision points: (1) The order $3^\\circ>2^\\circ>1^\\circ$ is tempting; it holds only in the gas phase, where solvation is absent. (2) For ethylamines the order in water is $2^\\circ>3^\\circ>1^\\circ>\\text{NH}_3$. (3) Aryl amines are much weaker, since the lone pair is delocalised into the ring. (4) Amides are the weakest bases, as the lone pair is delocalised onto $\\text{C=O}$.",
+        "hi": "जल में क्षारकता $+I$ प्रभाव (अधिक मेथिल, अधिक इलेक्ट्रॉन घनत्व) तथा अमोनियम आयन के हाइड्रोजन आबंधन से विलायकन (कम $\\text{N-H}$, कम विलायकन) पर निर्भर है। द्वितीयक ऐमीन में संतुलन सर्वोत्तम है: $(\\text{CH}_3)_2\\text{NH}>\\text{CH}_3\\text{NH}_2>(\\text{CH}_3)_3\\text{N}>\\text{NH}_3$ ($pK_b=3.27,\\ 3.38,\\ 4.22,\\ 4.75$)। पुनरावृत्ति बिंदु: (1) $3^\\circ>2^\\circ>1^\\circ$ क्रम भ्रामक है; यह केवल गैसीय अवस्था में सही है। (2) एथिलऐमीन में जल में क्रम $2^\\circ>3^\\circ>1^\\circ>\\text{NH}_3$ है। (3) ऐरिल ऐमीन बहुत दुर्बल हैं, क्योंकि एकाकी युग्म वलय में विस्थानीकृत होता है। (4) ऐमाइड सबसे दुर्बल क्षारक हैं, क्योंकि एकाकी युग्म $\\text{C=O}$ पर विस्थानीकृत होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": {
+        "en": "$1.22\\ \\text{g}$ of benzoic acid ($M=122$) is dissolved in $100\\ \\text{g}$ of benzene ($K_f=5.0\\ \\text{K kg mol}^{-1}$), where it is $80\\%$ associated into dimers. The depression in freezing point is:",
+        "hi": "$1.22\\ \\text{g}$ बेन्ज़ोइक अम्ल ($M=122$) को $100\\ \\text{g}$ बेन्ज़ीन ($K_f=5.0\\ \\text{K kg mol}^{-1}$) में घोला जाता है, जिसमें वह $80\\%$ डाइमर के रूप में संगुणित हो जाता है। हिमांक का अवनमन है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$0.50\\ \\text{K}$",
+            "hi": "$0.50\\ \\text{K}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$0.90\\ \\text{K}$",
+            "hi": "$0.90\\ \\text{K}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$0.20\\ \\text{K}$",
+            "hi": "$0.20\\ \\text{K}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$0.30\\ \\text{K}$",
+            "hi": "$0.30\\ \\text{K}$"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Molality $m=\\frac{1.22/122}{0.100}=0.1\\ \\text{mol kg}^{-1}$. For $2\\text{A}\\rightleftharpoons\\text{A}_2$ with degree of association $\\alpha$: $i=1-\\frac\\alpha2=1-0.4=0.6$. $\\Delta T_f=iK_fm=0.6\\times5.0\\times0.1=0.30\\ \\text{K}$. Revision points: (1) $0.50\\ \\text{K}$ is tempting: it ignores association ($i=1$). (2) $0.90\\ \\text{K}$ comes from using $i=1+\\alpha$, the dissociation formula, by mistake. (3) Association makes $i<1$, so the observed molar mass $\\frac Mi\\approx203$ is higher than the formula mass. (4) For complete dimerisation $i=0.5$; for KCl in water $i\\to2$.",
+        "hi": "मोललता $m=\\frac{1.22/122}{0.100}=0.1\\ \\text{mol kg}^{-1}$। $2\\text{A}\\rightleftharpoons\\text{A}_2$ में $i=1-\\frac\\alpha2=0.6$। $\\Delta T_f=iK_fm=0.6\\times5.0\\times0.1=0.30\\ \\text{K}$। पुनरावृत्ति बिंदु: (1) $0.50\\ \\text{K}$ भ्रामक है: यह संगुणन को अनदेखा ($i=1$) करने पर आता है। (2) $i=1+\\alpha$ (वियोजन सूत्र) लेने पर $0.90$ आता है। (3) संगुणन में $i<1$, अतः प्रेक्षित मोलर द्रव्यमान $\\frac Mi\\approx203$ अधिक होता है। (4) पूर्ण डाइमर बनने पर $i=0.5$ होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-07",
+      "subject": "maths",
+      "chapter": "Three Dimensional Geometry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The image of the point $(1,2,3)$ in the plane $2x-y+2z=3$ is:",
+        "hi": "समतल $2x-y+2z=3$ में बिंदु $(1,2,3)$ का प्रतिबिंब है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$\\left(\\frac13,\\frac73,\\frac73\\right)$",
+            "hi": "$\\left(\\frac13,\\frac73,\\frac73\\right)$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\left(-\\frac13,\\frac83,\\frac53\\right)$",
+            "hi": "$\\left(-\\frac13,\\frac83,\\frac53\\right)$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$\\left(\\frac53,\\frac53,\\frac{11}{3}\\right)$",
+            "hi": "$\\left(\\frac53,\\frac53,\\frac{11}{3}\\right)$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$(-1,3,1)$",
+            "hi": "$(-1,3,1)$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Value of $\\frac{2(1)-2+2(3)-3}{4+1+4}=\\frac39=\\frac13$. Image $=(1,2,3)-2\\cdot\\frac13(2,-1,2)=\\left(-\\frac13,\\frac83,\\frac53\\right)$. Revision points: (1) $\\left(\\frac13,\\frac73,\\frac73\\right)$ is the foot of the perpendicular, obtained by using the factor once instead of twice. (2) Check: the midpoint of the point and its image, $\\left(\\frac13,\\frac73,\\frac73\\right)$, satisfies $2x-y+2z=3$. (3) The point is $\\frac{3}{3}=1$ unit from the plane, so its image is 2 units from it. (4) The reflection of a line in a plane is found by reflecting two points of the line.",
+        "hi": "$\\frac{2(1)-2+2(3)-3}{4+1+4}=\\frac13$। प्रतिबिंब $=(1,2,3)-2\\cdot\\frac13(2,-1,2)=\\left(-\\frac13,\\frac83,\\frac53\\right)$। पुनरावृत्ति बिंदु: (1) $\\left(\\frac13,\\frac73,\\frac73\\right)$ लंब-पाद है; यह गुणांक को दो बार की जगह एक बार लगाने पर मिलता है। (2) जाँच: बिंदु और प्रतिबिंब का मध्य बिंदु $\\left(\\frac13,\\frac73,\\frac73\\right)$ समतल को संतुष्ट करता है। (3) बिंदु की समतल से दूरी $\\frac33=1$, अतः प्रतिबिंब बिंदु से $2$ इकाई दूर है। (4) रेखा का प्रतिबिंब उसके दो बिंदुओं के प्रतिबिंब से मिलता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-08",
+      "subject": "maths",
+      "chapter": "Limits",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\displaystyle\\lim_{x\\to0}\\frac{e^{x^2}-\\cos x}{x^2}$ equals:",
+        "hi": "$\\displaystyle\\lim_{x\\to0}\\frac{e^{x^2}-\\cos x}{x^2}$ बराबर है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$1$",
+            "hi": "$1$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$\\frac32$",
+            "hi": "$\\frac32$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$\\frac12$",
+            "hi": "$\\frac12$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$e^{x^2}=1+x^2+\\cdots$ and $\\cos x=1-\\frac{x^2}{2}+\\cdots$. The numerator is $\\frac32x^2+O(x^4)$, so the limit is $\\frac32$. Revision points: (1) $1$ is tempting: it comes from expanding only $e^{x^2}$ and treating $\\cos x-1$ as higher order. (2) Standard limits $\\frac{1-\\cos x}{x^2}\\to\\frac12$ and $\\frac{e^{x^2}-1}{x^2}\\to1$; the answer is their sum. (3) L'Hôpital once gives $\\frac{2xe^{x^2}+\\sin x}{2x}\\to\\frac{2+1}{2}=\\frac32$. (4) $\\frac{\\sin x}{x}\\to1$ and $\\frac{\\tan x}{x}\\to1$.",
+        "hi": "$e^{x^2}=1+x^2+\\cdots$, $\\cos x=1-\\frac{x^2}{2}+\\cdots$। अंश $=\\frac32x^2+O(x^4)$, अतः सीमा $\\frac32$। पुनरावृत्ति बिंदु: (1) $1$ भ्रामक है: केवल $e^{x^2}$ का प्रसार लेकर $\\cos x-1$ को उच्च कोटि का मान लेने पर आता है। (2) $\\frac{1-\\cos x}{x^2}\\to\\frac12$ तथा $\\frac{e^{x^2}-1}{x^2}\\to1$; उत्तर इनका योग है। (3) लोपिताल नियम एक बार लगाने पर $\\frac{2xe^{x^2}+\\sin x}{2x}\\to\\frac32$। (4) $\\frac{\\sin x}{x}\\to1$, $\\frac{\\tan x}{x}\\to1$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-09",
+      "subject": "maths",
+      "chapter": "Complex Numbers",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The number of complex numbers $z$ satisfying $z^2=\\bar z$ is:",
+        "hi": "समीकरण $z^2=\\bar z$ को संतुष्ट करने वाली सम्मिश्र संख्याओं $z$ की संख्या है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$3$",
+            "hi": "$3$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$4$",
+            "hi": "$4$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2$",
+            "hi": "$2$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$5$",
+            "hi": "$5$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Taking modulus: $|z|^2=|z|$, so $|z|=0$ or $1$. For $|z|=1$, $\\bar z=\\frac1z$, so $z^3=1$, giving $1,\\omega,\\omega^2$. With $z=0$ the total is $4$. Revision points: (1) $3$ is tempting: it misses the trivial root $z=0$. (2) $2$ arises from solving only for real $z$: $z=0,1$. (3) For $|z|=1$, $\\bar z=z^{-1}$ is the key substitution. (4) $z^n=\\bar z$ has $n+2$ solutions.",
+        "hi": "मापांक लेने पर $|z|^2=|z|$, अतः $|z|=0$ या $1$। $|z|=1$ के लिए $\\bar z=\\frac1z$, अतः $z^3=1$, जो $1,\\omega,\\omega^2$ देता है। $z=0$ जोड़ने पर कुल $4$। पुनरावृत्ति बिंदु: (1) $3$ भ्रामक है: इसमें शून्य मूल छूट जाता है। (2) केवल वास्तविक $z$ लेने पर $2$ आता है: $z=0,1$। (3) $|z|=1$ पर $\\bar z=z^{-1}$ मुख्य प्रतिस्थापन है। (4) $z^n=\\bar z$ के $n+2$ हल होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-20-jee-10",
+      "subject": "maths",
+      "chapter": "Area Under Curves",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The area (in square units) of the region bounded by $y=|x-1|$ and $y=3-|x|$ is:",
+        "hi": "$y=|x-1|$ तथा $y=3-|x|$ से घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाई में) है:"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "Intersections: for $x\\ge1$, $x-1=3-x\\Rightarrow x=2$; for $x<0$, $1-x=3+x\\Rightarrow x=-1$; the curves do not meet on $[0,1]$. Area $=\\int_{-1}^{2}\\left(3-|x|-|x-1|\\right)dx$. On $[-1,0]$ the integrand is $2+2x$ (value $1$); on $[0,1]$ it is $2$ (value $2$); on $[1,2]$ it is $4-2x$ (value $1$). Total $=4$. Revision points: (1) Splitting at the kinks $x=0$ and $x=1$ is essential. (2) Check: the vertices $(-1,2),(0,3),(2,1),(1,0)$ form a rectangle of sides $\\sqrt2$ and $2\\sqrt2$, area $4$. (3) Area between curves is $\\int(\\text{upper}-\\text{lower})dx$. (4) $\\int_a^b|x-c|dx=\\frac{(c-a)^2+(b-c)^2}{2}$ for $a<c<b$.",
+        "hi": "प्रतिच्छेद: $x\\ge1$ के लिए $x=2$; $x<0$ के लिए $x=-1$; $[0,1]$ में वक्र नहीं मिलते। क्षेत्रफल $=\\int_{-1}^{2}(3-|x|-|x-1|)dx$। $[-1,0]$ में समाकल्य $2+2x$ (मान $1$), $[0,1]$ में $2$ (मान $2$), $[1,2]$ में $4-2x$ (मान $1$)। कुल $4$। पुनरावृत्ति बिंदु: (1) $x=0$ और $x=1$ पर विभाजन आवश्यक है। (2) जाँच: शीर्ष $(-1,2),(0,3),(2,1),(1,0)$ आयत बनाते हैं जिसकी भुजाएँ $\\sqrt2$ व $2\\sqrt2$ हैं। (3) दो वक्रों के बीच क्षेत्रफल $\\int(\\text{ऊपरी}-\\text{निचला})dx$। (4) $a<c<b$ के लिए $\\int_a^b|x-c|dx=\\frac{(c-a)^2+(b-c)^2}{2}$।"
+      }
+    }
+  ]
+}
