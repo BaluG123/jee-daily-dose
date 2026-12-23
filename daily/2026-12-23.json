@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-23",
+  "questions": [
+    {
+      "id": "dd-2026-12-23-01",
+      "subject": "physics",
+      "chapter": "Electric Charges and Fields",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A positively charged rod is brought near (without touching) a small uncharged metal sphere. The sphere will be:",
+        "hi": "एक धनावेशित छड़ को एक छोटे अनावेशित धातु गोले के पास (बिना छुए) लाया जाता है। गोला:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Repelled from the rod", "hi": "छड़ से प्रतिकर्षित होगा"}},
+        {"id": "B", "text": {"en": "Attracted towards the rod", "hi": "छड़ की ओर आकर्षित होगा"}},
+        {"id": "C", "text": {"en": "Unaffected, since it has no net charge", "hi": "अप्रभावित रहेगा, क्योंकि उस पर कोई नेट आवेश नहीं है"}},
+        {"id": "D", "text": {"en": "Permanently positively charged", "hi": "स्थायी रूप से धनावेशित हो जाएगा"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The rod induces negative charge on the near side of the sphere and an equal positive charge on the far side. The near (negative) charge is closer to the rod, so its attraction is stronger than the repulsion on the far side — net attraction. Revision points: (1) attraction can happen between a charged and a neutral body, so only repulsion is a sure test that a body is charged; (2) to charge a conductor by induction: bring the rod near, earth the far side, remove the earth, then remove the rod; (3) charge by induction is opposite in sign to the inducing charge; (4) the total charge of an isolated system is conserved — induction only separates charge.",
+        "hi": "छड़ गोले के निकट वाले भाग पर ऋणावेश और दूर वाले भाग पर बराबर धनावेश प्रेरित करती है। निकट (ऋण) आवेश छड़ के अधिक पास है, अतः उसका आकर्षण दूर वाले भाग के प्रतिकर्षण से प्रबल है — नेट आकर्षण। पुनरावृत्ति बिंदु: (1) आकर्षण आवेशित और उदासीन पिंड के बीच भी हो सकता है, अतः केवल प्रतिकर्षण ही पिंड के आवेशित होने का पक्का परीक्षण है; (2) प्रेरण द्वारा चालक को आवेशित करना: छड़ पास लाएँ, दूर वाले भाग को भू-संपर्कित करें, भू-संपर्क हटाएँ, फिर छड़ हटाएँ; (3) प्रेरण द्वारा मिला आवेश प्रेरक आवेश के विपरीत चिह्न का होता है; (4) विलगित निकाय का कुल आवेश संरक्षित रहता है — प्रेरण केवल आवेश को अलग करता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-02",
+      "subject": "physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An electron and a proton have the same kinetic energy. Which has the longer de Broglie wavelength?",
+        "hi": "एक इलेक्ट्रॉन और एक प्रोटॉन की गतिज ऊर्जा समान है। किसकी दे ब्रॉग्ली तरंगदैर्ध्य अधिक है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "The proton", "hi": "प्रोटॉन"}},
+        {"id": "B", "text": {"en": "Both are equal", "hi": "दोनों बराबर हैं"}},
+        {"id": "C", "text": {"en": "The electron", "hi": "इलेक्ट्रॉन"}},
+        {"id": "D", "text": {"en": "It depends on their charges", "hi": "यह उनके आवेशों पर निर्भर करता है"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}}$. For the same $K$, $\\lambda \\propto \\frac{1}{\\sqrt{m}}$. The electron is about 1836 times lighter, so its wavelength is about $\\sqrt{1836} \\approx 43$ times longer. Revision points: (1) for the same momentum, the wavelengths would be equal; (2) for particles accelerated through the same potential $V$: $\\lambda = \\frac{h}{\\sqrt{2mqV}}$, so charge matters too; (3) for an electron, $\\lambda \\approx \\frac{12.27}{\\sqrt{V}}$ Å; (4) the Davisson–Germer experiment confirmed electron waves by diffraction from a nickel crystal.",
+        "hi": "$\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}}$। समान $K$ के लिए $\\lambda \\propto \\frac{1}{\\sqrt{m}}$। इलेक्ट्रॉन लगभग 1836 गुना हल्का है, अतः उसकी तरंगदैर्ध्य लगभग $\\sqrt{1836} \\approx 43$ गुना अधिक है। पुनरावृत्ति बिंदु: (1) समान संवेग के लिए तरंगदैर्ध्य बराबर होती; (2) समान विभव $V$ से त्वरित कणों के लिए: $\\lambda = \\frac{h}{\\sqrt{2mqV}}$, अतः आवेश भी मायने रखता है; (3) इलेक्ट्रॉन के लिए $\\lambda \\approx \\frac{12.27}{\\sqrt{V}}$ Å; (4) डेविसन–जर्मर प्रयोग ने निकेल क्रिस्टल से विवर्तन द्वारा इलेक्ट्रॉन तरंगों की पुष्टि की।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-03",
+      "subject": "physics",
+      "chapter": "Alternating Current",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A series LCR circuit has $L = 1$ H, $C = 100\\,\\mu$F and $R = 10\\,\\Omega$. Find the quality factor (Q-factor) of the circuit at resonance.",
+        "hi": "एक श्रेणी LCR परिपथ में $L = 1$ H, $C = 100\\,\\mu$F और $R = 10\\,\\Omega$ हैं। अनुनाद पर परिपथ का गुणता गुणांक (Q-गुणांक) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 10,
+      "solution": {
+        "en": "$Q = \\frac{\\omega_0L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$. Here $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{10^{-4}}} = 100$ rad/s, so $Q = \\frac{100 \\times 1}{10} = 10$. At resonance, the voltage across $L$ (or $C$) is $Q$ times the supply voltage. Revision points: (1) higher $Q$ means a sharper resonance curve and better tuning (radio receivers); (2) bandwidth $= \\frac{\\omega_0}{Q} = \\frac{R}{L}$; (3) reducing $R$ raises $Q$ without changing $\\omega_0$; (4) at resonance the circuit is purely resistive: $Z = R$, power factor 1, maximum current.",
+        "hi": "$Q = \\frac{\\omega_0L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$। यहाँ $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{10^{-4}}} = 100$ rad/s, अतः $Q = \\frac{100 \\times 1}{10} = 10$। अनुनाद पर $L$ (या $C$) के सिरों पर वोल्टता आपूर्ति वोल्टता की $Q$ गुनी होती है। पुनरावृत्ति बिंदु: (1) अधिक $Q$ का अर्थ तीक्ष्ण अनुनाद वक्र और बेहतर समस्वरण (रेडियो अभिग्राही); (2) बैंड चौड़ाई $= \\frac{\\omega_0}{Q} = \\frac{R}{L}$; (3) $R$ घटाने से $\\omega_0$ बदले बिना $Q$ बढ़ता है; (4) अनुनाद पर परिपथ शुद्ध प्रतिरोधी है: $Z = R$, शक्ति गुणांक 1, अधिकतम धारा।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-04",
+      "subject": "chemistry",
+      "chapter": "Redox Reactions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In which of the following compounds does oxygen have a positive oxidation state?",
+        "hi": "निम्नलिखित में से किस यौगिक में ऑक्सीजन की ऑक्सीकरण अवस्था धनात्मक है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "H₂O", "hi": "H₂O"}},
+        {"id": "B", "text": {"en": "OF₂", "hi": "OF₂"}},
+        {"id": "C", "text": {"en": "Na₂O₂", "hi": "Na₂O₂"}},
+        {"id": "D", "text": {"en": "KO₂", "hi": "KO₂"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "F is more electronegative than O, so in OF₂ each F is −1 and oxygen is $+2$. Revision points: (1) oxygen is −2 in most compounds (H₂O); (2) −1 in peroxides (Na₂O₂, H₂O₂); (3) $-\\frac{1}{2}$ in superoxides (KO₂); (4) in O₂F₂ oxygen is +1 — fluorine, the most electronegative element, is always −1 in its compounds.",
+        "hi": "F, O से अधिक विद्युत ऋणात्मक है, अतः OF₂ में प्रत्येक F, −1 और ऑक्सीजन $+2$ है। पुनरावृत्ति बिंदु: (1) अधिकांश यौगिकों (H₂O) में ऑक्सीजन −2 है; (2) परॉक्साइडों (Na₂O₂, H₂O₂) में −1; (3) सुपरऑक्साइडों (KO₂) में $-\\frac{1}{2}$; (4) O₂F₂ में ऑक्सीजन +1 है — सबसे अधिक विद्युत ऋणात्मक तत्व फ्लुओरीन अपने यौगिकों में सदैव −1 होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-05",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A reaction is spontaneous at low temperatures but non-spontaneous at high temperatures. The signs of ΔH and ΔS are:",
+        "hi": "एक अभिक्रिया निम्न ताप पर स्वतः प्रवर्तित है परंतु उच्च ताप पर नहीं। ΔH और ΔS के चिह्न हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "ΔH > 0, ΔS > 0", "hi": "ΔH > 0, ΔS > 0"}},
+        {"id": "B", "text": {"en": "ΔH < 0, ΔS > 0", "hi": "ΔH < 0, ΔS > 0"}},
+        {"id": "C", "text": {"en": "ΔH < 0, ΔS < 0", "hi": "ΔH < 0, ΔS < 0"}},
+        {"id": "D", "text": {"en": "ΔH > 0, ΔS < 0", "hi": "ΔH > 0, ΔS < 0"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$\\Delta G = \\Delta H - T\\Delta S$. With $\\Delta H < 0$ and $\\Delta S < 0$, the $-T\\Delta S$ term is positive and grows with $T$. At low $T$ the negative $\\Delta H$ wins ($\\Delta G < 0$); above $T = \\frac{\\Delta H}{\\Delta S}$, $\\Delta G > 0$. Example: freezing of water — spontaneous below 0°C only. Revision points: (1) $\\Delta H > 0$, $\\Delta S > 0$: spontaneous only at high $T$ (melting of ice); (2) $\\Delta H < 0$, $\\Delta S > 0$: spontaneous at all $T$; (3) $\\Delta H > 0$, $\\Delta S < 0$: never spontaneous; (4) at the crossover temperature $\\Delta G = 0$ and the system is at equilibrium.",
+        "hi": "$\\Delta G = \\Delta H - T\\Delta S$। $\\Delta H < 0$ और $\\Delta S < 0$ के साथ $-T\\Delta S$ पद धनात्मक है और $T$ के साथ बढ़ता है। निम्न $T$ पर ऋणात्मक $\\Delta H$ हावी रहता है ($\\Delta G < 0$); $T = \\frac{\\Delta H}{\\Delta S}$ से ऊपर $\\Delta G > 0$। उदाहरण: जल का जमना — केवल 0°C से नीचे स्वतः प्रवर्तित। पुनरावृत्ति बिंदु: (1) $\\Delta H > 0$, $\\Delta S > 0$: केवल उच्च $T$ पर स्वतः प्रवर्तित (बर्फ़ का पिघलना); (2) $\\Delta H < 0$, $\\Delta S > 0$: सभी $T$ पर स्वतः प्रवर्तित; (3) $\\Delta H > 0$, $\\Delta S < 0$: कभी स्वतः प्रवर्तित नहीं; (4) संक्रमण ताप पर $\\Delta G = 0$ और निकाय साम्य में होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-06",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A first-order reaction is 75% complete in 30 minutes. Find the time (in minutes) required for it to be 50% complete.",
+        "hi": "एक प्रथम कोटि की अभिक्रिया 30 मिनट में 75% पूर्ण होती है। इसके 50% पूर्ण होने में लगने वाला समय (मिनट में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 15,
+      "solution": {
+        "en": "75% completion leaves 25% $= \\left(\\frac{1}{2}\\right)^2$, i.e. exactly 2 half-lives. So $2t_{1/2} = 30$ min and $t_{1/2} = 15$ min. Revision points: (1) for first order, $t_{1/2} = \\frac{0.693}{k}$, independent of starting concentration; (2) 87.5% completion = 3 half-lives, 93.75% = 4; (3) $t_{99.9\\%} \\approx 10\\,t_{1/2}$; (4) for zero order, $t_{1/2} = \\frac{[A]_0}{2k}$ depends on the starting concentration — the trick above works only for first order.",
+        "hi": "75% पूर्णता पर 25% $= \\left(\\frac{1}{2}\\right)^2$ बचता है, अर्थात ठीक 2 अर्धायु। अतः $2t_{1/2} = 30$ मिनट और $t_{1/2} = 15$ मिनट। पुनरावृत्ति बिंदु: (1) प्रथम कोटि के लिए $t_{1/2} = \\frac{0.693}{k}$, प्रारंभिक सांद्रता से स्वतंत्र; (2) 87.5% पूर्णता = 3 अर्धायु, 93.75% = 4; (3) $t_{99.9\\%} \\approx 10\\,t_{1/2}$; (4) शून्य कोटि के लिए $t_{1/2} = \\frac{[A]_0}{2k}$ प्रारंभिक सांद्रता पर निर्भर करती है — ऊपर की तरकीब केवल प्रथम कोटि के लिए है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-07",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "For any real $\\theta$, the modulus of $z = \\cos\\theta + i\\sin\\theta$ is:",
+        "hi": "किसी भी वास्तविक $\\theta$ के लिए $z = \\cos\\theta + i\\sin\\theta$ का मापांक है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "θ", "hi": "θ"}},
+        {"id": "C", "text": {"en": "cos θ", "hi": "cos θ"}},
+        {"id": "D", "text": {"en": "2", "hi": "2"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$|z| = \\sqrt{\\cos^2\\theta + \\sin^2\\theta} = 1$. So $z$ always lies on the unit circle, at angle $\\theta$ from the positive real axis. Revision points: (1) polar form: $z = r(\\cos\\theta + i\\sin\\theta)$, with $r = |z|$ and $\\theta = \\arg z$; (2) multiplying complex numbers multiplies moduli and adds arguments; (3) De Moivre: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$; (4) for $|z| = 1$, $\\frac{1}{z} = \\bar{z} = \\cos\\theta - i\\sin\\theta$.",
+        "hi": "$|z| = \\sqrt{\\cos^2\\theta + \\sin^2\\theta} = 1$। अतः $z$ सदैव इकाई वृत्त पर, धनात्मक वास्तविक अक्ष से $\\theta$ कोण पर, होता है। पुनरावृत्ति बिंदु: (1) ध्रुवीय रूप: $z = r(\\cos\\theta + i\\sin\\theta)$, जहाँ $r = |z|$ और $\\theta = \\arg z$; (2) सम्मिश्र संख्याओं के गुणन में मापांक गुणा होते हैं और कोणांक जुड़ते हैं; (3) डी-मॉयवर: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$; (4) $|z| = 1$ के लिए $\\frac{1}{z} = \\bar{z} = \\cos\\theta - i\\sin\\theta$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-08",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For $|x| < 1$, the derivative of $\\tan^{-1}\\left(\\frac{2x}{1 - x^2}\\right)$ with respect to $x$ is:",
+        "hi": "$|x| < 1$ के लिए $x$ के सापेक्ष $\\tan^{-1}\\left(\\frac{2x}{1 - x^2}\\right)$ का अवकलज है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1/(1 + x²)", "hi": "1/(1 + x²)"}},
+        {"id": "B", "text": {"en": "−2/(1 + x²)", "hi": "−2/(1 + x²)"}},
+        {"id": "C", "text": {"en": "2x/(1 + x²)", "hi": "2x/(1 + x²)"}},
+        {"id": "D", "text": {"en": "2/(1 + x²)", "hi": "2/(1 + x²)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Substitute $x = \\tan\\theta$ with $\\theta \\in \\left(-\\frac{\\pi}{4}, \\frac{\\pi}{4}\\right)$: $\\frac{2x}{1 - x^2} = \\tan 2\\theta$, and $2\\theta$ lies in the principal range, so $\\tan^{-1}(\\tan 2\\theta) = 2\\theta = 2\\tan^{-1}x$. Its derivative is $\\frac{2}{1 + x^2}$. Revision points: (1) trigonometric substitution simplifies inverse-trig expressions before differentiating; (2) for $|x| > 1$ the identity picks up a $\\pm\\pi$, but the derivative is still $\\frac{2}{1 + x^2}$; (3) similar: $\\sin^{-1}\\frac{2x}{1 + x^2} = 2\\tan^{-1}x$ for $|x| \\le 1$; (4) $\\cos^{-1}\\frac{1 - x^2}{1 + x^2} = 2\\tan^{-1}x$ for $x \\ge 0$.",
+        "hi": "$x = \\tan\\theta$ रखें, जहाँ $\\theta \\in \\left(-\\frac{\\pi}{4}, \\frac{\\pi}{4}\\right)$: $\\frac{2x}{1 - x^2} = \\tan 2\\theta$, और $2\\theta$ मुख्य परिसर में है, अतः $\\tan^{-1}(\\tan 2\\theta) = 2\\theta = 2\\tan^{-1}x$। इसका अवकलज $\\frac{2}{1 + x^2}$ है। पुनरावृत्ति बिंदु: (1) अवकलन से पहले त्रिकोणमितीय प्रतिस्थापन प्रतिलोम त्रिकोणमितीय व्यंजकों को सरल बनाता है; (2) $|x| > 1$ के लिए सर्वसमिका में $\\pm\\pi$ जुड़ता है, फिर भी अवकलज $\\frac{2}{1 + x^2}$ ही है; (3) इसी प्रकार: $|x| \\le 1$ के लिए $\\sin^{-1}\\frac{2x}{1 + x^2} = 2\\tan^{-1}x$; (4) $x \\ge 0$ के लिए $\\cos^{-1}\\frac{1 - x^2}{1 + x^2} = 2\\tan^{-1}x$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-09",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The equation of the circle with centre $(3, 4)$ that passes through the origin is:",
+        "hi": "केंद्र $(3, 4)$ वाले तथा मूलबिंदु से गुजरने वाले वृत्त का समीकरण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x² + y² + 6x + 8y = 0", "hi": "x² + y² + 6x + 8y = 0"}},
+        {"id": "B", "text": {"en": "x² + y² − 6x − 8y = 25", "hi": "x² + y² − 6x − 8y = 25"}},
+        {"id": "C", "text": {"en": "x² + y² − 3x − 4y = 0", "hi": "x² + y² − 3x − 4y = 0"}},
+        {"id": "D", "text": {"en": "x² + y² − 6x − 8y = 0", "hi": "x² + y² − 6x − 8y = 0"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "The radius is the distance from the centre to the origin: $\\sqrt{9 + 16} = 5$. So $(x - 3)^2 + (y - 4)^2 = 25 \\Rightarrow x^2 + y^2 - 6x - 8y + 25 = 25 \\Rightarrow x^2 + y^2 - 6x - 8y = 0$. Revision points: (1) a circle passes through the origin exactly when the constant term $c = 0$; (2) general form $x^2 + y^2 + 2gx + 2fy + c = 0$ has centre $(-g, -f)$ and radius $\\sqrt{g^2 + f^2 - c}$; (3) the x-intercept here is 6 and the y-intercept is 8; (4) diameter form: $(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0$.",
+        "hi": "त्रिज्या केंद्र से मूलबिंदु की दूरी है: $\\sqrt{9 + 16} = 5$। अतः $(x - 3)^2 + (y - 4)^2 = 25 \\Rightarrow x^2 + y^2 - 6x - 8y + 25 = 25 \\Rightarrow x^2 + y^2 - 6x - 8y = 0$। पुनरावृत्ति बिंदु: (1) वृत्त मूलबिंदु से ठीक तब गुजरता है जब अचर पद $c = 0$ हो; (2) व्यापक रूप $x^2 + y^2 + 2gx + 2fy + c = 0$ का केंद्र $(-g, -f)$ और त्रिज्या $\\sqrt{g^2 + f^2 - c}$ है; (3) यहाँ x-अंतःखंड 6 और y-अंतःखंड 8 है; (4) व्यास रूप: $(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-23-10",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The curve $y = f(x)$ satisfies $\\frac{dy}{dx} = \\frac{y}{x}$ (for $x > 0$) and passes through $(1, 2)$. Find $f(5)$.",
+        "hi": "वक्र $y = f(x)$, $\\frac{dy}{dx} = \\frac{y}{x}$ ($x > 0$ के लिए) को संतुष्ट करता है और $(1, 2)$ से गुजरता है। $f(5)$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 10,
+      "solution": {
+        "en": "Separate variables: $\\frac{dy}{y} = \\frac{dx}{x} \\Rightarrow \\ln|y| = \\ln x + c \\Rightarrow y = Cx$. Using $(1, 2)$: $C = 2$, so $y = 2x$ and $f(5) = 10$. Revision points: (1) the general solution is the family of lines through the origin — geometrically, the slope at each point equals $\\frac{y}{x}$, the slope of the line to the origin; (2) variable separable: put all $y$ terms with $dy$ and all $x$ terms with $dx$; (3) $\\frac{dy}{dx} = -\\frac{x}{y}$ gives circles $x^2 + y^2 = c$ instead; (4) an equation like $\\frac{dy}{dx} = \\frac{x + y}{x}$ is homogeneous and is solved with $y = vx$.",
+        "hi": "चरों को पृथक करें: $\\frac{dy}{y} = \\frac{dx}{x} \\Rightarrow \\ln|y| = \\ln x + c \\Rightarrow y = Cx$। $(1, 2)$ से: $C = 2$, अतः $y = 2x$ और $f(5) = 10$। पुनरावृत्ति बिंदु: (1) व्यापक हल मूलबिंदु से गुजरने वाली रेखाओं का कुल है — ज्यामितीय रूप से हर बिंदु पर ढाल $\\frac{y}{x}$, अर्थात मूलबिंदु तक की रेखा के ढाल के बराबर है; (2) चर पृथक्करणीय: सभी $y$ पद $dy$ के साथ और सभी $x$ पद $dx$ के साथ रखें; (3) $\\frac{dy}{dx} = -\\frac{x}{y}$ इसके बजाय वृत्त $x^2 + y^2 = c$ देता है; (4) $\\frac{dy}{dx} = \\frac{x + y}{x}$ जैसा समीकरण समघातीय है और $y = vx$ से हल होता है।"
+      }
+    }
+  ]
+}

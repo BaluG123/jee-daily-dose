@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-22",
+  "questions": [
+    {
+      "id": "dd-2026-12-22-01",
+      "subject": "physics",
+      "chapter": "Units and Measurements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A vernier calliper has a positive zero error of 0.02 cm. If the observed reading is 3.45 cm, the correct reading is:",
+        "hi": "एक वर्नियर कैलिपर्स में 0.02 cm की धनात्मक शून्यांक त्रुटि है। यदि प्रेक्षित पाठ्यांक 3.45 cm है, तो सही पाठ्यांक है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "3.47 cm", "hi": "3.47 cm"}},
+        {"id": "B", "text": {"en": "3.45 cm", "hi": "3.45 cm"}},
+        {"id": "C", "text": {"en": "3.25 cm", "hi": "3.25 cm"}},
+        {"id": "D", "text": {"en": "3.43 cm", "hi": "3.43 cm"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "A positive zero error means the instrument already reads +0.02 cm when the jaws are closed, so every reading is too large by that amount. Correct reading = observed − zero error $= 3.45 - 0.02 = 3.43$ cm. Revision points: (1) for a negative zero error, subtracting a negative value means adding; (2) least count of a vernier $= 1\\text{ MSD} - 1\\text{ VSD}$, e.g. $1\\text{ mm} - 0.9\\text{ mm} = 0.1$ mm; (3) zero error is a systematic error — it can be corrected, unlike random errors, which are reduced by repeating readings; (4) a screw gauge's least count $= \\frac{\\text{pitch}}{\\text{number of circular scale divisions}}$.",
+        "hi": "धनात्मक शून्यांक त्रुटि का अर्थ है कि जबड़े बंद होने पर ही उपकरण +0.02 cm पढ़ता है, अतः हर पाठ्यांक उतना अधिक होता है। सही पाठ्यांक = प्रेक्षित − शून्यांक त्रुटि $= 3.45 - 0.02 = 3.43$ cm। पुनरावृत्ति बिंदु: (1) ऋणात्मक शून्यांक त्रुटि के लिए ऋणात्मक मान घटाने का अर्थ जोड़ना है; (2) वर्नियर का अल्पतमांक $= 1\\text{ MSD} - 1\\text{ VSD}$, जैसे $1\\text{ mm} - 0.9\\text{ mm} = 0.1$ mm; (3) शून्यांक त्रुटि क्रमबद्ध त्रुटि है — इसे संशोधित किया जा सकता है, यादृच्छिक त्रुटियों के विपरीत, जो पाठ्यांक दोहराने से घटती हैं; (4) स्क्रूगेज का अल्पतमांक $= \\frac{\\text{pitch}}{\\text{number of circular scale divisions}}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-02",
+      "subject": "physics",
+      "chapter": "Mechanical Properties of Fluids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Small raindrops and mercury droplets are nearly spherical mainly because:",
+        "hi": "वर्षा की छोटी बूँदें और पारे की बूँदें लगभग गोलाकार होती हैं, मुख्यतः क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Gravity pulls equally on all sides", "hi": "गुरुत्व सभी ओर बराबर खींचता है"}},
+        {"id": "B", "text": {"en": "Surface tension makes a liquid minimise its surface area, and a sphere has the least area for a given volume", "hi": "पृष्ठ तनाव द्रव को अपना पृष्ठीय क्षेत्रफल न्यूनतम करने को बाध्य करता है, और दिए गए आयतन के लिए गोले का क्षेत्रफल सबसे कम होता है"}},
+        {"id": "C", "text": {"en": "Air pressure is greater at the bottom", "hi": "तल पर वायु दाब अधिक होता है"}},
+        {"id": "D", "text": {"en": "Viscosity of the liquid is very high", "hi": "द्रव की श्यानता बहुत अधिक है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Surface molecules have higher energy than interior ones, so a liquid tends to minimise its surface energy $= T \\times \\text{area}$. For a fixed volume, a sphere has the smallest surface area. For small drops surface tension dominates over gravity; large drops flatten. Revision points: (1) excess pressure inside a drop $= \\frac{2T}{r}$, inside a soap bubble $= \\frac{4T}{r}$ (two surfaces); (2) surface tension decreases with rise in temperature and on adding detergent; (3) angle of contact: acute for water–glass (rises in a capillary), obtuse for mercury–glass (falls); (4) work done to increase a film's area $= T \\times \\Delta A$ (twice the area for a film with two surfaces).",
+        "hi": "पृष्ठ पर अणुओं की ऊर्जा भीतरी अणुओं से अधिक होती है, अतः द्रव अपनी पृष्ठ ऊर्जा $= T \\times \\text{area}$ न्यूनतम करने की प्रवृत्ति रखता है। नियत आयतन के लिए गोले का पृष्ठीय क्षेत्रफल सबसे कम होता है। छोटी बूँदों में पृष्ठ तनाव गुरुत्व पर हावी रहता है; बड़ी बूँदें चपटी हो जाती हैं। पुनरावृत्ति बिंदु: (1) बूँद के भीतर आधिक्य दाब $= \\frac{2T}{r}$, साबुन के बुलबुले में $= \\frac{4T}{r}$ (दो पृष्ठ); (2) ताप बढ़ने और अपमार्जक मिलाने पर पृष्ठ तनाव घटता है; (3) स्पर्श कोण: जल–काँच के लिए न्यून (केशनली में चढ़ता है), पारा–काँच के लिए अधिक (गिरता है); (4) फ़िल्म का क्षेत्रफल बढ़ाने में कार्य $= T \\times \\Delta A$ (दो पृष्ठों वाली फ़िल्म के लिए दोगुना क्षेत्रफल)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-03",
+      "subject": "physics",
+      "chapter": "Thermal Properties of Matter",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A steel rod is clamped rigidly at both ends at 20°C and then heated to 120°C. Find the thermal stress developed in the rod, in units of $10^8$ Pa. (Coefficient of linear expansion of steel = $1.2 \\times 10^{-5}$ K⁻¹; Young's modulus of steel = $2 \\times 10^{11}$ Pa)",
+        "hi": "एक इस्पात की छड़ को 20°C पर दोनों सिरों पर दृढ़ता से जकड़ा जाता है और फिर 120°C तक गर्म किया जाता है। छड़ में उत्पन्न तापीय प्रतिबल $10^8$ Pa के मात्रकों में ज्ञात कीजिए। (इस्पात का रेखीय प्रसार गुणांक = $1.2 \\times 10^{-5}$ K⁻¹; इस्पात का यंग गुणांक = $2 \\times 10^{11}$ Pa)"
+      },
+      "options": [],
+      "correctAnswer": 2.4,
+      "solution": {
+        "en": "The rod would expand by strain $\\alpha\\Delta T$, but the clamps prevent this, so they supply a compressive stress that produces the same strain: stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 100 = 2.4 \\times 10^8$ Pa. Notice the length of the rod does not matter. Revision points: (1) this is why railway tracks have gaps and bridges have expansion joints; (2) thermal force $= YA\\alpha\\Delta T$; (3) for an isotropic solid, $\\beta = 2\\alpha$ and $\\gamma = 3\\alpha$; (4) a bimetallic strip bends towards the metal with the smaller $\\alpha$ when heated — used in thermostats.",
+        "hi": "छड़ विकृति $\\alpha\\Delta T$ से फैलती, परंतु शिकंजे इसे रोकते हैं, अतः वे संपीडक प्रतिबल देते हैं जो उतनी ही विकृति उत्पन्न करता है: प्रतिबल $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 100 = 2.4 \\times 10^8$ Pa। ध्यान दें कि छड़ की लंबाई मायने नहीं रखती। पुनरावृत्ति बिंदु: (1) इसीलिए रेल पटरियों में अंतराल और पुलों में प्रसार जोड़ होते हैं; (2) तापीय बल $= YA\\alpha\\Delta T$; (3) समदैशिक ठोस के लिए $\\beta = 2\\alpha$ और $\\gamma = 3\\alpha$; (4) द्विधात्विक पट्टी गर्म करने पर कम $\\alpha$ वाली धातु की ओर मुड़ती है — तापस्थापी में प्रयुक्त।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-04",
+      "subject": "chemistry",
+      "chapter": "Hydrocarbons",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Benzene reacts with CH₃Cl in the presence of anhydrous AlCl₃ to give:",
+        "hi": "निर्जल AlCl₃ की उपस्थिति में बेन्ज़ीन CH₃Cl से अभिक्रिया करके देती है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Chlorobenzene", "hi": "क्लोरोबेन्ज़ीन"}},
+        {"id": "B", "text": {"en": "Benzyl chloride", "hi": "बेन्ज़िल क्लोराइड"}},
+        {"id": "C", "text": {"en": "Cyclohexane", "hi": "साइक्लोहेक्सेन"}},
+        {"id": "D", "text": {"en": "Toluene (methylbenzene)", "hi": "टॉलूईन (मेथिलबेन्ज़ीन)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "This is Friedel–Crafts alkylation, an electrophilic substitution. AlCl₃ (a Lewis acid) pulls Cl⁻ from CH₃Cl, generating the electrophile CH₃⁺, which attacks the ring: C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl. Revision points: (1) Friedel–Crafts acylation (CH₃COCl/AlCl₃) gives acetophenone; (2) the reaction fails on strongly deactivated rings such as nitrobenzene; (3) anhydrous conditions are essential — water destroys AlCl₃; (4) polyalkylation can occur because the alkyl group activates the ring further, while acylation stops at one substitution.",
+        "hi": "यह फ़्रीडेल–क्राफ़्ट्स ऐल्किलीकरण, एक इलेक्ट्रॉनस्नेही प्रतिस्थापन है। AlCl₃ (लूइस अम्ल) CH₃Cl से Cl⁻ खींचकर इलेक्ट्रॉनस्नेही CH₃⁺ बनाता है, जो वलय पर आक्रमण करता है: C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl। पुनरावृत्ति बिंदु: (1) फ़्रीडेल–क्राफ़्ट्स ऐसिलीकरण (CH₃COCl/AlCl₃) से ऐसीटोफ़ीनोन बनता है; (2) यह अभिक्रिया नाइट्रोबेन्ज़ीन जैसे प्रबल निष्क्रिय वलयों पर विफल होती है; (3) निर्जल परिस्थितियाँ आवश्यक हैं — जल AlCl₃ को नष्ट कर देता है; (4) बहुऐल्किलीकरण हो सकता है क्योंकि ऐल्किल समूह वलय को और सक्रिय करता है, जबकि ऐसिलीकरण एक प्रतिस्थापन पर रुक जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-05",
+      "subject": "chemistry",
+      "chapter": "Amines",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Benzenediazonium chloride reacts with phenol in a mildly alkaline medium to give:",
+        "hi": "बेन्ज़ीनडाइऐज़ोनियम क्लोराइड दुर्बल क्षारीय माध्यम में फ़ीनॉल से अभिक्रिया करके देता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Chlorobenzene", "hi": "क्लोरोबेन्ज़ीन"}},
+        {"id": "B", "text": {"en": "Aniline", "hi": "ऐनिलीन"}},
+        {"id": "C", "text": {"en": "p-Hydroxyazobenzene, an orange dye", "hi": "p-हाइड्रॉक्सीऐज़ोबेन्ज़ीन, एक नारंगी रंजक"}},
+        {"id": "D", "text": {"en": "Benzoic acid", "hi": "बेन्ज़ोइक अम्ल"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "This is a coupling reaction: the diazonium ion (a weak electrophile) attacks the electron-rich para position of phenoxide, joining the two rings through –N=N– and keeping the nitrogens. The extended conjugation makes the azo compound coloured — the basis of azo dyes. Revision points: (1) coupling with aniline (in mild acid) gives p-aminoazobenzene, a yellow dye; (2) warming the diazonium salt with water gives phenol, with loss of N₂; (3) Sandmeyer reaction: Cu₂Cl₂/HCl → chlorobenzene, Cu₂Br₂/HBr → bromobenzene, CuCN → benzonitrile; (4) KI gives iodobenzene directly, and H₃PO₂ replaces the group by H (benzene).",
+        "hi": "यह युग्मन अभिक्रिया है: डाइऐज़ोनियम आयन (दुर्बल इलेक्ट्रॉनस्नेही) फ़ीनॉक्साइड की इलेक्ट्रॉन-समृद्ध पैरा स्थिति पर आक्रमण करता है, और नाइट्रोजनों को बनाए रखते हुए दोनों वलयों को –N=N– से जोड़ता है। विस्तारित संयुग्मन ऐज़ो यौगिक को रंगीन बनाता है — ऐज़ो रंजकों का आधार। पुनरावृत्ति बिंदु: (1) ऐनिलीन के साथ युग्मन (दुर्बल अम्ल में) p-ऐमीनोऐज़ोबेन्ज़ीन, एक पीला रंजक, देता है; (2) डाइऐज़ोनियम लवण को जल के साथ गर्म करने पर N₂ निकलकर फ़ीनॉल बनता है; (3) सैंडमेयर अभिक्रिया: Cu₂Cl₂/HCl → क्लोरोबेन्ज़ीन, Cu₂Br₂/HBr → ब्रोमोबेन्ज़ीन, CuCN → बेन्ज़ोनाइट्राइल; (4) KI सीधे आयोडोबेन्ज़ीन देता है, और H₃PO₂ समूह को H से बदल देता है (बेन्ज़ीन)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-06",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The solubility product of Mg(OH)₂ is $1.0 \\times 10^{-11}$. Find the pH at which Mg(OH)₂ just begins to precipitate from a solution in which [Mg²⁺] = 0.1 M. (25°C)",
+        "hi": "Mg(OH)₂ का विलेयता गुणनफल $1.0 \\times 10^{-11}$ है। उस pH को ज्ञात कीजिए जिस पर [Mg²⁺] = 0.1 M वाले विलयन से Mg(OH)₂ ठीक अवक्षेपित होना शुरू होता है। (25°C)"
+      },
+      "options": [],
+      "correctAnswer": 9,
+      "solution": {
+        "en": "Precipitation starts when the ionic product reaches $K_{sp}$: $[\\text{Mg}^{2+}][\\text{OH}^-]^2 = 10^{-11} \\Rightarrow [\\text{OH}^-]^2 = \\frac{10^{-11}}{0.1} = 10^{-10} \\Rightarrow [\\text{OH}^-] = 10^{-5}$ M. pOH $= 5$, so pH $= 14 - 5 = 9$. Revision points: (1) ionic product $< K_{sp}$: no precipitate; $> K_{sp}$: precipitation; (2) this principle is used in qualitative analysis — group reagents are chosen so only some ions exceed their $K_{sp}$; (3) NH₄Cl suppresses [OH⁻] from NH₄OH (common-ion effect), so Mg(OH)₂ stays in solution in group III; (4) for AB₂ salts, solubility $s = \\left(\\frac{K_{sp}}{4}\\right)^{1/3}$.",
+        "hi": "अवक्षेपण तब शुरू होता है जब आयनिक गुणनफल $K_{sp}$ तक पहुँचे: $[\\text{Mg}^{2+}][\\text{OH}^-]^2 = 10^{-11} \\Rightarrow [\\text{OH}^-]^2 = \\frac{10^{-11}}{0.1} = 10^{-10} \\Rightarrow [\\text{OH}^-] = 10^{-5}$ M। pOH $= 5$, अतः pH $= 14 - 5 = 9$। पुनरावृत्ति बिंदु: (1) आयनिक गुणनफल $< K_{sp}$: कोई अवक्षेप नहीं; $> K_{sp}$: अवक्षेपण; (2) यह सिद्धांत गुणात्मक विश्लेषण में प्रयुक्त होता है — समूह अभिकर्मक इस प्रकार चुने जाते हैं कि केवल कुछ आयन अपने $K_{sp}$ से अधिक हों; (3) NH₄Cl, NH₄OH से [OH⁻] को दबाता है (सम-आयन प्रभाव), अतः समूह III में Mg(OH)₂ विलयन में रहता है; (4) AB₂ लवणों के लिए विलेयता $s = \\left(\\frac{K_{sp}}{4}\\right)^{1/3}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-07",
+      "subject": "maths",
+      "chapter": "Sets",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If a set $A$ has 5 elements, the number of elements in its power set $P(A)$ is:",
+        "hi": "यदि समुच्चय $A$ में 5 अवयव हैं, तो उसके घात समुच्चय $P(A)$ में अवयवों की संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "25", "hi": "25"}},
+        {"id": "B", "text": {"en": "10", "hi": "10"}},
+        {"id": "C", "text": {"en": "32", "hi": "32"}},
+        {"id": "D", "text": {"en": "31", "hi": "31"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "The power set contains every subset of $A$. Each of the 5 elements is either in or out of a subset, so there are $2^5 = 32$ subsets. Revision points: (1) the number of proper subsets is $2^n - 1 = 31$ (excluding $A$ itself); (2) non-empty proper subsets: $2^n - 2 = 30$; (3) subsets with exactly $r$ elements: ${}^nC_r$, and $\\sum_r {}^nC_r = 2^n$; (4) $P(\\phi) = \\{\\phi\\}$ has one element.",
+        "hi": "घात समुच्चय में $A$ के सभी उपसमुच्चय होते हैं। 5 अवयवों में से प्रत्येक किसी उपसमुच्चय में या तो होता है या नहीं, अतः $2^5 = 32$ उपसमुच्चय हैं। पुनरावृत्ति बिंदु: (1) उचित उपसमुच्चयों की संख्या $2^n - 1 = 31$ है ($A$ स्वयं को छोड़कर); (2) अरिक्त उचित उपसमुच्चय: $2^n - 2 = 30$; (3) ठीक $r$ अवयवों वाले उपसमुच्चय: ${}^nC_r$, और $\\sum_r {}^nC_r = 2^n$; (4) $P(\\phi) = \\{\\phi\\}$ में एक अवयव है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-08",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int\\frac{dx}{1 + e^x}$ is equal to:",
+        "hi": "$\\int\\frac{dx}{1 + e^x}$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x − ln(1 + eˣ) + C", "hi": "x − ln(1 + eˣ) + C"}},
+        {"id": "B", "text": {"en": "ln(1 + eˣ) + C", "hi": "ln(1 + eˣ) + C"}},
+        {"id": "C", "text": {"en": "x + ln(1 + eˣ) + C", "hi": "x + ln(1 + eˣ) + C"}},
+        {"id": "D", "text": {"en": "−ln(1 + e⁻ˣ) + x + C", "hi": "−ln(1 + e⁻ˣ) + x + C"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Add and subtract $e^x$ in the numerator: $\\frac{1}{1 + e^x} = \\frac{(1 + e^x) - e^x}{1 + e^x} = 1 - \\frac{e^x}{1 + e^x}$. The second term has the form $\\frac{f'}{f}$, so $\\int = x - \\ln(1 + e^x) + C$. Revision points: (1) the 'add and subtract' trick turns awkward fractions into standard forms; (2) alternatively, divide by $e^x$: $\\int\\frac{e^{-x}}{e^{-x} + 1}\\,dx = -\\ln(1 + e^{-x}) + C$ — the same answer up to a constant; (3) $\\int\\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C$; (4) check any indefinite integral by differentiating the answer.",
+        "hi": "अंश में $e^x$ जोड़ें और घटाएँ: $\\frac{1}{1 + e^x} = \\frac{(1 + e^x) - e^x}{1 + e^x} = 1 - \\frac{e^x}{1 + e^x}$। दूसरा पद $\\frac{f'}{f}$ रूप का है, अतः $\\int = x - \\ln(1 + e^x) + C$। पुनरावृत्ति बिंदु: (1) 'जोड़ो और घटाओ' तरकीब कठिन भिन्नों को मानक रूपों में बदल देती है; (2) वैकल्पिक रूप से $e^x$ से भाग दें: $\\int\\frac{e^{-x}}{e^{-x} + 1}\\,dx = -\\ln(1 + e^{-x}) + C$ — अचर के अंतर से वही उत्तर; (3) $\\int\\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C$; (4) किसी भी अनिश्चित समाकल को उत्तर का अवकलन करके जाँचें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-09",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\omega$ is a non-real cube root of unity, the value of $\\begin{vmatrix} 1 & \\omega & \\omega^2 \\\\ \\omega & \\omega^2 & 1 \\\\ \\omega^2 & 1 & \\omega \\end{vmatrix}$ is:",
+        "hi": "यदि $\\omega$ इकाई का एक अवास्तविक घनमूल है, तो $\\begin{vmatrix} 1 & \\omega & \\omega^2 \\\\ \\omega & \\omega^2 & 1 \\\\ \\omega^2 & 1 & \\omega \\end{vmatrix}$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "0", "hi": "0"}},
+        {"id": "B", "text": {"en": "1", "hi": "1"}},
+        {"id": "C", "text": {"en": "3", "hi": "3"}},
+        {"id": "D", "text": {"en": "ω", "hi": "ω"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Apply $C_1 \\to C_1 + C_2 + C_3$: every entry of the first column becomes $1 + \\omega + \\omega^2 = 0$. A determinant with a column of zeros is 0. Revision points: (1) $\\omega^3 = 1$ and $1 + \\omega + \\omega^2 = 0$; (2) adding all rows or all columns is a powerful first move for symmetric or cyclic determinants; (3) column operations of the form $C_i \\to C_i + kC_j$ never change the value; (4) $\\omega = \\frac{-1 + i\\sqrt{3}}{2}$ and $\\omega^2 = \\bar{\\omega}$.",
+        "hi": "$C_1 \\to C_1 + C_2 + C_3$ लगाएँ: पहले स्तंभ का हर अवयव $1 + \\omega + \\omega^2 = 0$ बन जाता है। शून्य स्तंभ वाला सारणिक 0 होता है। पुनरावृत्ति बिंदु: (1) $\\omega^3 = 1$ और $1 + \\omega + \\omega^2 = 0$; (2) सममित या चक्रीय सारणिकों के लिए सभी पंक्तियों या स्तंभों को जोड़ना प्रभावी पहला कदम है; (3) $C_i \\to C_i + kC_j$ रूप की स्तंभ संक्रियाएँ मान कभी नहीं बदलतीं; (4) $\\omega = \\frac{-1 + i\\sqrt{3}}{2}$ और $\\omega^2 = \\bar{\\omega}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-22-10",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the sum of all two-digit natural numbers that leave a remainder of 1 when divided by 4.",
+        "hi": "उन सभी दो-अंकीय प्राकृत संख्याओं का योग ज्ञात कीजिए जिन्हें 4 से भाग देने पर शेषफल 1 बचता है।"
+      },
+      "options": [],
+      "correctAnswer": 1210,
+      "solution": {
+        "en": "The numbers are $13, 17, 21, \\ldots, 97$ — an AP with $a = 13$, $d = 4$, $l = 97$. Number of terms: $n = \\frac{97 - 13}{4} + 1 = 22$. Sum $= \\frac{n}{2}(a + l) = 11 \\times 110 = 1210$. Revision points: (1) such numbers have the form $4k + 1$; check the first one: 9 is single-digit, so start at 13; (2) $l = a + (n - 1)d$ finds the number of terms; (3) $S_n = \\frac{n}{2}[2a + (n - 1)d]$ when the last term isn't known; (4) the sum of an AP equals (number of terms) × (average of first and last).",
+        "hi": "संख्याएँ $13, 17, 21, \\ldots, 97$ हैं — $a = 13$, $d = 4$, $l = 97$ वाली समांतर श्रेणी। पदों की संख्या: $n = \\frac{97 - 13}{4} + 1 = 22$। योग $= \\frac{n}{2}(a + l) = 11 \\times 110 = 1210$। पुनरावृत्ति बिंदु: (1) ऐसी संख्याएँ $4k + 1$ रूप की होती हैं; पहली की जाँच करें: 9 एक-अंकीय है, अतः 13 से शुरू करें; (2) $l = a + (n - 1)d$ से पदों की संख्या मिलती है; (3) अंतिम पद अज्ञात हो तो $S_n = \\frac{n}{2}[2a + (n - 1)d]$; (4) समांतर श्रेणी का योग = (पदों की संख्या) × (पहले और अंतिम का औसत)।"
+      }
+    }
+  ]
+}
