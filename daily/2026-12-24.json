@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-24",
+  "questions": [
+    {
+      "id": "dd-2026-12-24-01",
+      "subject": "physics",
+      "chapter": "Kinetic Theory",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Hydrogen and oxygen gases are kept at the same temperature. Which statement about their molecules is correct?",
+        "hi": "हाइड्रोजन और ऑक्सीजन गैसें समान ताप पर रखी हैं। उनके अणुओं के बारे में कौन-सा कथन सही है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Their rms speeds are equal", "hi": "उनकी rms चालें बराबर हैं"}},
+        {"id": "B", "text": {"en": "Oxygen molecules have greater average kinetic energy", "hi": "ऑक्सीजन अणुओं की औसत गतिज ऊर्जा अधिक है"}},
+        {"id": "C", "text": {"en": "Hydrogen molecules have greater average kinetic energy", "hi": "हाइड्रोजन अणुओं की औसत गतिज ऊर्जा अधिक है"}},
+        {"id": "D", "text": {"en": "Their average translational kinetic energies are equal", "hi": "उनकी औसत स्थानांतरीय गतिज ऊर्जाएँ बराबर हैं"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Average translational KE per molecule $= \\frac{3}{2}k_BT$ depends only on temperature, so it is the same for both gases. But speeds differ: $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, so H₂ ($M = 2$) moves 4 times faster than O₂ ($M = 32$). Revision points: (1) $\\frac{v_{\\text{rms}}(\\text{H}_2)}{v_{\\text{rms}}(\\text{O}_2)} = \\sqrt{\\frac{32}{2}} = 4$; (2) $v_{\\text{rms}} > v_{\\text{avg}} > v_{\\text{mp}}$, in ratio $\\sqrt{3} : \\sqrt{8/\\pi} : \\sqrt{2}$; (3) Graham's law of diffusion, rate $\\propto \\frac{1}{\\sqrt{M}}$, follows from this; (4) total KE also includes rotation for diatomic gases: $\\frac{5}{2}k_BT$ per molecule — still the same for H₂ and O₂.",
+        "hi": "प्रति अणु औसत स्थानांतरीय गतिज ऊर्जा $= \\frac{3}{2}k_BT$ केवल ताप पर निर्भर करती है, अतः दोनों गैसों के लिए समान है। परंतु चालें भिन्न हैं: $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, अतः H₂ ($M = 2$), O₂ ($M = 32$) से 4 गुना तेज़ चलती है। पुनरावृत्ति बिंदु: (1) $\\frac{v_{\\text{rms}}(\\text{H}_2)}{v_{\\text{rms}}(\\text{O}_2)} = \\sqrt{\\frac{32}{2}} = 4$; (2) $v_{\\text{rms}} > v_{\\text{avg}} > v_{\\text{mp}}$, अनुपात $\\sqrt{3} : \\sqrt{8/\\pi} : \\sqrt{2}$; (3) ग्राहम का विसरण नियम, दर $\\propto \\frac{1}{\\sqrt{M}}$, इसी से निकलता है; (4) द्विपरमाणुक गैसों में कुल गतिज ऊर्जा में घूर्णन भी शामिल है: प्रति अणु $\\frac{5}{2}k_BT$ — H₂ और O₂ के लिए फिर भी समान।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-02",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A convex glass lens of refractive index 1.5 is immersed in a liquid of refractive index 1.5. The lens will:",
+        "hi": "1.5 अपवर्तनांक वाले काँच के उत्तल लेंस को 1.5 अपवर्तनांक वाले द्रव में डुबोया जाता है। लेंस:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Become a diverging lens", "hi": "अपसारी लेंस बन जाएगा"}},
+        {"id": "B", "text": {"en": "Have a shorter focal length than in air", "hi": "वायु की अपेक्षा कम फोकस दूरी होगी"}},
+        {"id": "C", "text": {"en": "Have the same focal length as in air", "hi": "वायु के समान फोकस दूरी होगी"}},
+        {"id": "D", "text": {"en": "Behave like a plane glass plate (infinite focal length)", "hi": "समतल काँच की पट्टिका की तरह व्यवहार करेगा (अनंत फोकस दूरी)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Lens maker's formula in a medium: $\\frac{1}{f} = \\left(\\frac{n_{\\text{lens}}}{n_{\\text{medium}}} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$. With equal indices, the bracket is $1 - 1 = 0$, so $\\frac{1}{f} = 0$ and $f \\to \\infty$: no bending at the surfaces, and the lens even becomes nearly invisible. Revision points: (1) in water ($n = 1.33$), a glass lens ($n = 1.5$) keeps its nature but its focal length becomes about 4 times longer; (2) if the medium is denser than the lens, a convex lens diverges; (3) an air bubble in water acts as a diverging lens; (4) power $P = \\frac{1}{f}$ in dioptres, with $f$ in metres.",
+        "hi": "माध्यम में लेंस निर्माता सूत्र: $\\frac{1}{f} = \\left(\\frac{n_{\\text{lens}}}{n_{\\text{medium}}} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$। समान अपवर्तनांकों पर कोष्ठक $1 - 1 = 0$ है, अतः $\\frac{1}{f} = 0$ और $f \\to \\infty$: पृष्ठों पर कोई मुड़ना नहीं, और लेंस लगभग अदृश्य हो जाता है। पुनरावृत्ति बिंदु: (1) जल ($n = 1.33$) में काँच का लेंस ($n = 1.5$) अपनी प्रकृति बनाए रखता है परंतु फोकस दूरी लगभग 4 गुनी हो जाती है; (2) यदि माध्यम लेंस से सघन हो, तो उत्तल लेंस अपसारी हो जाता है; (3) जल में वायु का बुलबुला अपसारी लेंस की तरह कार्य करता है; (4) क्षमता $P = \\frac{1}{f}$ डायॉप्टर में, $f$ मीटर में।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-03",
+      "subject": "physics",
+      "chapter": "Moving Charges and Magnetism",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Two long parallel straight wires, 0.1 m apart in air, each carry a current of 10 A. The force per unit length between them is $x \\times 10^{-4}$ N/m. Find $x$. ($\\mu_0 = 4\\pi \\times 10^{-7}$ T m A⁻¹)",
+        "hi": "वायु में 0.1 m दूर स्थित दो लंबे समांतर सीधे तारों में प्रत्येक में 10 A धारा है। उनके बीच प्रति इकाई लंबाई बल $x \\times 10^{-4}$ N/m है। $x$ ज्ञात कीजिए। ($\\mu_0 = 4\\pi \\times 10^{-7}$ T m A⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 2,
+      "solution": {
+        "en": "$\\frac{F}{l} = \\frac{\\mu_0I_1I_2}{2\\pi d} = \\frac{4\\pi \\times 10^{-7} \\times 10 \\times 10}{2\\pi \\times 0.1} = 2 \\times 10^{-4}$ N/m, so $x = 2$. Revision points: (1) currents in the same direction attract, opposite directions repel; (2) by Newton's third law, both wires feel equal and opposite forces even if their currents differ; (3) this force defines the ampere: 1 A in two wires 1 m apart gives $2 \\times 10^{-7}$ N/m; (4) the field of one wire at the other is $\\frac{\\mu_0I}{2\\pi d} = 2 \\times 10^{-5}$ T here, and $F = BIl$.",
+        "hi": "$\\frac{F}{l} = \\frac{\\mu_0I_1I_2}{2\\pi d} = \\frac{4\\pi \\times 10^{-7} \\times 10 \\times 10}{2\\pi \\times 0.1} = 2 \\times 10^{-4}$ N/m, अतः $x = 2$। पुनरावृत्ति बिंदु: (1) समान दिशा की धाराएँ आकर्षित, विपरीत दिशा की प्रतिकर्षित करती हैं; (2) न्यूटन के तृतीय नियम से दोनों तारों पर बराबर और विपरीत बल लगते हैं, भले धाराएँ भिन्न हों; (3) यही बल ऐम्पियर को परिभाषित करता है: 1 m दूर दो तारों में 1 A से $2 \\times 10^{-7}$ N/m; (4) एक तार का दूसरे पर क्षेत्र यहाँ $\\frac{\\mu_0I}{2\\pi d} = 2 \\times 10^{-5}$ T है, और $F = BIl$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-04",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The oxidation state of nickel in nickel tetracarbonyl, [Ni(CO)₄], is:",
+        "hi": "निकेल टेट्राकार्बोनिल, [Ni(CO)₄], में निकेल की ऑक्सीकरण अवस्था है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "+2", "hi": "+2"}},
+        {"id": "B", "text": {"en": "+4", "hi": "+4"}},
+        {"id": "C", "text": {"en": "0", "hi": "0"}},
+        {"id": "D", "text": {"en": "−4", "hi": "−4"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "CO is a neutral ligand and the complex is neutral, so $x + 4(0) = 0 \\Rightarrow x = 0$. Revision points: (1) Ni(0) is 3d⁸4s²; strong-field CO pairs the electrons, giving sp³ hybridisation — tetrahedral and diamagnetic; (2) metal–CO bonds have σ donation (CO → M) plus π back-bonding (M → CO), a synergic bond; (3) [Ni(CO)₄] is used in the Mond process to purify nickel (forms at ~330 K, decomposes at ~450 K); (4) other zero-oxidation-state carbonyls: [Fe(CO)₅] (trigonal bipyramidal) and [Cr(CO)₆] (octahedral).",
+        "hi": "CO एक उदासीन लिगैंड है और संकुल उदासीन है, अतः $x + 4(0) = 0 \\Rightarrow x = 0$। पुनरावृत्ति बिंदु: (1) Ni(0) 3d⁸4s² है; प्रबल क्षेत्र CO इलेक्ट्रॉनों को युग्मित करता है, जिससे sp³ संकरण — चतुष्फलकीय और प्रतिचुंबकीय; (2) धातु–CO आबंधों में σ दान (CO → M) और π पश्च आबंधन (M → CO) होता है, एक सहक्रियाशील आबंध; (3) [Ni(CO)₄] का प्रयोग निकेल शोधन की मॉन्ड विधि में होता है (~330 K पर बनता, ~450 K पर अपघटित); (4) शून्य ऑक्सीकरण अवस्था वाले अन्य कार्बोनिल: [Fe(CO)₅] (त्रिकोणीय द्विपिरामिडी) और [Cr(CO)₆] (अष्टफलकीय)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-05",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which reagent oxidises a primary alcohol to an aldehyde without oxidising it further to a carboxylic acid?",
+        "hi": "कौन-सा अभिकर्मक प्राथमिक ऐल्कोहॉल को ऐल्डिहाइड में ऑक्सीकृत करता है, उसे आगे कार्बोक्सिलिक अम्ल में ऑक्सीकृत किए बिना?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Pyridinium chlorochromate (PCC)", "hi": "पिरिडिनियम क्लोरोक्रोमेट (PCC)"}},
+        {"id": "B", "text": {"en": "Acidified KMnO₄", "hi": "अम्लीय KMnO₄"}},
+        {"id": "C", "text": {"en": "Acidified K₂Cr₂O₇ in excess, with heating", "hi": "अधिक मात्रा में अम्लीय K₂Cr₂O₇, गर्म करके"}},
+        {"id": "D", "text": {"en": "Concentrated HNO₃", "hi": "सांद्र HNO₃"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "PCC is a mild oxidant used in anhydrous CH₂Cl₂: RCH₂OH → RCHO, and it stops there because there is no water to form the hydrate that gets oxidised further. Strong oxidants (KMnO₄, excess hot acidified K₂Cr₂O₇) take primary alcohols all the way to RCOOH. Revision points: (1) secondary alcohols oxidise to ketones; (2) tertiary alcohols resist oxidation (no H on the carbinol carbon); (3) heating an alcohol vapour over hot Cu at 573 K dehydrogenates it: 1° → aldehyde, 2° → ketone, 3° → alkene; (4) the orange → green colour change of dichromate is the basis of the old breath-alcohol test.",
+        "hi": "PCC एक मृदु ऑक्सीकारक है जो निर्जल CH₂Cl₂ में प्रयुक्त होता है: RCH₂OH → RCHO, और यह वहीं रुक जाता है क्योंकि आगे ऑक्सीकृत होने वाला हाइड्रेट बनाने के लिए जल नहीं होता। प्रबल ऑक्सीकारक (KMnO₄, अधिक गर्म अम्लीय K₂Cr₂O₇) प्राथमिक ऐल्कोहॉलों को सीधे RCOOH तक ले जाते हैं। पुनरावृत्ति बिंदु: (1) द्वितीयक ऐल्कोहॉल कीटोन में ऑक्सीकृत होते हैं; (2) तृतीयक ऐल्कोहॉल ऑक्सीकरण का विरोध करते हैं (कार्बिनॉल कार्बन पर H नहीं); (3) ऐल्कोहॉल वाष्प को 573 K पर गर्म Cu पर प्रवाहित करने से निर्जलीकरण होता है: 1° → ऐल्डिहाइड, 2° → कीटोन, 3° → ऐल्कीन; (4) डाइक्रोमेट का नारंगी → हरा रंग परिवर्तन पुराने श्वास-ऐल्कोहॉल परीक्षण का आधार है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-06",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the energy (in eV) of a photon of violet light of wavelength 400 nm. (Take $hc = 1240$ eV nm)",
+        "hi": "400 nm तरंगदैर्ध्य वाले बैंगनी प्रकाश के एक फ़ोटॉन की ऊर्जा (eV में) ज्ञात कीजिए। ($hc = 1240$ eV nm लीजिए)"
+      },
+      "options": [],
+      "correctAnswer": 3.1,
+      "solution": {
+        "en": "$E = \\frac{hc}{\\lambda} = \\frac{1240}{400} = 3.1$ eV ($\\approx 4.97 \\times 10^{-19}$ J). Revision points: (1) red light (700 nm) photons carry only about 1.77 eV — energy is inversely proportional to wavelength; (2) 1 eV $= 1.602 \\times 10^{-19}$ J; (3) a mole of 400 nm photons (an einstein) carries about $3.1 \\times 96.5 \\approx 299$ kJ — enough to break some chemical bonds, which is why UV and violet light drive photochemistry; (4) the visible range 400–700 nm corresponds to roughly 1.8–3.1 eV.",
+        "hi": "$E = \\frac{hc}{\\lambda} = \\frac{1240}{400} = 3.1$ eV ($\\approx 4.97 \\times 10^{-19}$ J)। पुनरावृत्ति बिंदु: (1) लाल प्रकाश (700 nm) के फ़ोटॉनों में केवल लगभग 1.77 eV होती है — ऊर्जा तरंगदैर्ध्य के व्युत्क्रमानुपाती है; (2) 1 eV $= 1.602 \\times 10^{-19}$ J; (3) 400 nm फ़ोटॉनों के एक मोल (एक आइंस्टाइन) में लगभग $3.1 \\times 96.5 \\approx 299$ kJ होती है — कुछ रासायनिक आबंध तोड़ने के लिए पर्याप्त, इसीलिए UV और बैंगनी प्रकाश प्रकाश-रासायनिक अभिक्रियाएँ चलाते हैं; (4) दृश्य परिसर 400–700 nm लगभग 1.8–3.1 eV के संगत है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-07",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The inverse of the diagonal matrix $A = \\begin{bmatrix} 2 & 0 \\\\ 0 & 3 \\end{bmatrix}$ is:",
+        "hi": "विकर्ण आव्यूह $A = \\begin{bmatrix} 2 & 0 \\\\ 0 & 3 \\end{bmatrix}$ का व्युत्क्रम है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "[[3, 0], [0, 2]]", "hi": "[[3, 0], [0, 2]]"}},
+        {"id": "B", "text": {"en": "[[1/2, 0], [0, 1/3]]", "hi": "[[1/2, 0], [0, 1/3]]"}},
+        {"id": "C", "text": {"en": "[[−2, 0], [0, −3]]", "hi": "[[−2, 0], [0, −3]]"}},
+        {"id": "D", "text": {"en": "[[1/3, 0], [0, 1/2]]", "hi": "[[1/3, 0], [0, 1/2]]"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For a diagonal matrix with non-zero diagonal entries, the inverse is the diagonal matrix of reciprocals: $A^{-1} = \\text{diag}\\left(\\frac{1}{2}, \\frac{1}{3}\\right)$. Check: $AA^{-1} = I$ ✓. Revision points: (1) a diagonal matrix is invertible iff no diagonal entry is 0; (2) $A^n = \\text{diag}(2^n, 3^n)$; (3) $|A|$ = product of diagonal entries $= 6$; (4) diagonal matrices of the same order commute with each other.",
+        "hi": "शून्येतर विकर्ण अवयवों वाले विकर्ण आव्यूह का व्युत्क्रम व्युत्क्रमों का विकर्ण आव्यूह होता है: $A^{-1} = \\text{diag}\\left(\\frac{1}{2}, \\frac{1}{3}\\right)$। जाँच: $AA^{-1} = I$ ✓। पुनरावृत्ति बिंदु: (1) विकर्ण आव्यूह व्युत्क्रमणीय है यदि और केवल यदि कोई विकर्ण अवयव 0 न हो; (2) $A^n = \\text{diag}(2^n, 3^n)$; (3) $|A|$ = विकर्ण अवयवों का गुणनफल $= 6$; (4) समान कोटि के विकर्ण आव्यूह परस्पर क्रमविनिमेय होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-08",
+      "subject": "maths",
+      "chapter": "Trigonometric Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\sin x + \\sin^2 x = 1$, then $\\cos^2 x + \\cos^4 x$ is equal to:",
+        "hi": "यदि $\\sin x + \\sin^2 x = 1$ है, तो $\\cos^2 x + \\cos^4 x$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "0", "hi": "0"}},
+        {"id": "C", "text": {"en": "2", "hi": "2"}},
+        {"id": "D", "text": {"en": "−1", "hi": "−1"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "From the given, $\\sin x = 1 - \\sin^2 x = \\cos^2 x$. Then $\\cos^4 x = (\\cos^2 x)^2 = \\sin^2 x$. So $\\cos^2 x + \\cos^4 x = \\sin x + \\sin^2 x = 1$. Revision points: (1) look for a substitution that converts one function into the other using $\\sin^2 x + \\cos^2 x = 1$; (2) such identity questions rarely need the actual value of $x$; (3) also $1 + \\tan^2 x = \\sec^2 x$ and $1 + \\cot^2 x = \\text{cosec}^2 x$; (4) here $\\sin x = \\frac{\\sqrt{5} - 1}{2}$ — interestingly, the reciprocal of the golden ratio.",
+        "hi": "दिए गए से $\\sin x = 1 - \\sin^2 x = \\cos^2 x$। तब $\\cos^4 x = (\\cos^2 x)^2 = \\sin^2 x$। अतः $\\cos^2 x + \\cos^4 x = \\sin x + \\sin^2 x = 1$। पुनरावृत्ति बिंदु: (1) ऐसा प्रतिस्थापन खोजें जो $\\sin^2 x + \\cos^2 x = 1$ से एक फलन को दूसरे में बदल दे; (2) ऐसे सर्वसमिका प्रश्नों में $x$ का वास्तविक मान शायद ही चाहिए; (3) साथ ही $1 + \\tan^2 x = \\sec^2 x$ और $1 + \\cot^2 x = \\text{cosec}^2 x$; (4) यहाँ $\\sin x = \\frac{\\sqrt{5} - 1}{2}$ — रोचक रूप से स्वर्ण अनुपात का व्युत्क्रम।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-09",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For a binomial distribution with $n = 10$ and $p = 0.4$, the variance is:",
+        "hi": "$n = 10$ और $p = 0.4$ वाले द्विपद बंटन का प्रसरण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4", "hi": "4"}},
+        {"id": "B", "text": {"en": "6", "hi": "6"}},
+        {"id": "C", "text": {"en": "2.4", "hi": "2.4"}},
+        {"id": "D", "text": {"en": "1.55", "hi": "1.55"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Variance $= npq = 10 \\times 0.4 \\times 0.6 = 2.4$. (Mean $= np = 4$; standard deviation $= \\sqrt{2.4} \\approx 1.55$.) Revision points: (1) $q = 1 - p$; (2) variance is always less than the mean in a binomial distribution, since $q < 1$; (3) variance is maximum when $p = q = \\frac{1}{2}$; (4) $P(X = r) = {}^nC_r p^r q^{n-r}$.",
+        "hi": "प्रसरण $= npq = 10 \\times 0.4 \\times 0.6 = 2.4$। (माध्य $= np = 4$; मानक विचलन $= \\sqrt{2.4} \\approx 1.55$।) पुनरावृत्ति बिंदु: (1) $q = 1 - p$; (2) द्विपद बंटन में प्रसरण सदैव माध्य से कम होता है, क्योंकि $q < 1$; (3) $p = q = \\frac{1}{2}$ होने पर प्रसरण अधिकतम होता है; (4) $P(X = r) = {}^nC_r p^r q^{n-r}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-24-10",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For what value of $\\lambda$ does the system $x + y + z = 6$, $x + 2y + 3z = 10$, $x + 2y + \\lambda z = 12$ have no solution?",
+        "hi": "$\\lambda$ के किस मान के लिए निकाय $x + y + z = 6$, $x + 2y + 3z = 10$, $x + 2y + \\lambda z = 12$ का कोई हल नहीं है?"
+      },
+      "options": [],
+      "correctAnswer": 3,
+      "solution": {
+        "en": "$D = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 2 & \\lambda \\end{vmatrix} = 1(2\\lambda - 6) - 1(\\lambda - 3) + 1(2 - 2) = \\lambda - 3$. For $\\lambda \\ne 3$ there is a unique solution. At $\\lambda = 3$, equations 2 and 3 become $x + 2y + 3z = 10$ and $x + 2y + 3z = 12$ — the same left side with different right sides, a contradiction, so there is no solution. Revision points: (1) $D \\ne 0$: unique solution (consistent); (2) $D = 0$ and $(\\text{adj }A)B \\ne O$: no solution; (3) $D = 0$ and all $D_x = D_y = D_z = 0$: infinitely many or none — check directly; (4) if the right side were also 10, there would be infinitely many solutions.",
+        "hi": "$D = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 2 & \\lambda \\end{vmatrix} = 1(2\\lambda - 6) - 1(\\lambda - 3) + 1(2 - 2) = \\lambda - 3$। $\\lambda \\ne 3$ के लिए अद्वितीय हल है। $\\lambda = 3$ पर समीकरण 2 और 3 बन जाते हैं $x + 2y + 3z = 10$ और $x + 2y + 3z = 12$ — समान बायाँ पक्ष, भिन्न दायाँ पक्ष, एक विरोधाभास, अतः कोई हल नहीं। पुनरावृत्ति बिंदु: (1) $D \\ne 0$: अद्वितीय हल (संगत); (2) $D = 0$ और $(\\text{adj }A)B \\ne O$: कोई हल नहीं; (3) $D = 0$ और सभी $D_x = D_y = D_z = 0$: अनंत हल या कोई नहीं — सीधे जाँचें; (4) यदि दायाँ पक्ष भी 10 होता, तो अनंत हल होते।"
+      }
+    }
+  ]
+}
