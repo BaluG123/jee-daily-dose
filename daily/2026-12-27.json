@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-27",
+  "questions": [
+    {
+      "id": "dd-2026-12-27-01",
+      "subject": "physics",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In which of the following situations is NO emf induced in a stationary closed loop of wire?",
+        "hi": "निम्नलिखित में से किस स्थिति में तार के एक स्थिर बंद लूप में कोई विद्युत वाहक बल प्रेरित नहीं होता?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "A magnet is moved towards the loop", "hi": "एक चुंबक को लूप की ओर ले जाया जाता है"}},
+        {"id": "B", "text": {"en": "The loop is in a constant, uniform magnetic field", "hi": "लूप एक नियत, एकसमान चुंबकीय क्षेत्र में है"}},
+        {"id": "C", "text": {"en": "The current in a nearby coil is switched on", "hi": "पास की कुंडली में धारा चालू की जाती है"}},
+        {"id": "D", "text": {"en": "The magnetic field through the loop is decreasing", "hi": "लूप से गुजरने वाला चुंबकीय क्षेत्र घट रहा है"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Faraday's law: $\\varepsilon = -\\frac{d\\Phi}{dt}$. An emf needs a changing flux. A strong but constant field through a stationary loop gives constant flux, so no emf. The other three all change the flux. Revision points: (1) flux $\\Phi = BA\\cos\\theta$ can change through $B$, $A$ or $\\theta$ — rotating a loop (generator) changes $\\theta$; (2) Lenz's law gives the direction, opposing the change; (3) motional emf $\\varepsilon = Bvl$ arises when a conductor moves through a field; (4) induced charge $\\Delta Q = \\frac{\\Delta\\Phi}{R}$ depends only on the total change in flux, not on how fast it changes.",
+        "hi": "फैराडे का नियम: $\\varepsilon = -\\frac{d\\Phi}{dt}$। विद्युत वाहक बल के लिए परिवर्ती फ्लक्स चाहिए। स्थिर लूप से गुजरने वाला प्रबल परंतु नियत क्षेत्र नियत फ्लक्स देता है, अतः कोई विद्युत वाहक बल नहीं। अन्य तीनों फ्लक्स बदलते हैं। पुनरावृत्ति बिंदु: (1) फ्लक्स $\\Phi = BA\\cos\\theta$, $B$, $A$ या $\\theta$ से बदल सकता है — लूप घुमाने (जनित्र) से $\\theta$ बदलता है; (2) लेंज़ नियम दिशा देता है, जो परिवर्तन का विरोध करती है; (3) गतिक विद्युत वाहक बल $\\varepsilon = Bvl$ तब उत्पन्न होता है जब चालक क्षेत्र में चलता है; (4) प्रेरित आवेश $\\Delta Q = \\frac{\\Delta\\Phi}{R}$ केवल फ्लक्स के कुल परिवर्तन पर निर्भर करता है, उसकी गति पर नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-02",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "An ideal gas expands from volume $V$ to $2V$ by three different processes starting from the same state: isobaric, isothermal and adiabatic. The work done by the gas is greatest in the:",
+        "hi": "एक आदर्श गैस एक ही अवस्था से शुरू होकर तीन भिन्न प्रक्रमों — समदाबी, समतापीय और रुद्धोष्म — द्वारा आयतन $V$ से $2V$ तक प्रसारित होती है। गैस द्वारा किया गया कार्य सबसे अधिक है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Isobaric process", "hi": "समदाबी प्रक्रम में"}},
+        {"id": "B", "text": {"en": "Isothermal process", "hi": "समतापीय प्रक्रम में"}},
+        {"id": "C", "text": {"en": "Adiabatic process", "hi": "रुद्धोष्म प्रक्रम में"}},
+        {"id": "D", "text": {"en": "All three are equal", "hi": "तीनों में बराबर"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Work = area under the P–V curve. In the isobaric process the pressure stays at its starting value, so the area is largest. In the isothermal process pressure falls as $\\frac{1}{V}$; in the adiabatic process it falls faster ($PV^\\gamma$ = const), giving the least area. Order: isobaric > isothermal > adiabatic. Revision points: (1) the adiabatic curve is steeper than the isothermal by a factor $\\gamma$; (2) isothermal work $= nRT\\ln\\frac{V_2}{V_1}$; (3) adiabatic work $= \\frac{P_1V_1 - P_2V_2}{\\gamma - 1}$; (4) for compression from the same state the order of work done on the gas reverses: adiabatic needs the most.",
+        "hi": "कार्य = P–V वक्र के नीचे का क्षेत्रफल। समदाबी प्रक्रम में दाब प्रारंभिक मान पर रहता है, अतः क्षेत्रफल सबसे अधिक है। समतापीय में दाब $\\frac{1}{V}$ के अनुसार गिरता है; रुद्धोष्म में और तेज़ी से ($PV^\\gamma$ = नियत), जिससे सबसे कम क्षेत्रफल। क्रम: समदाबी > समतापीय > रुद्धोष्म। पुनरावृत्ति बिंदु: (1) रुद्धोष्म वक्र, समतापीय से $\\gamma$ गुना अधिक ढलवाँ है; (2) समतापीय कार्य $= nRT\\ln\\frac{V_2}{V_1}$; (3) रुद्धोष्म कार्य $= \\frac{P_1V_1 - P_2V_2}{\\gamma - 1}$; (4) उसी अवस्था से संपीडन में गैस पर किए गए कार्य का क्रम उलट जाता है: रुद्धोष्म में सबसे अधिक।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-03",
+      "subject": "physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "An ice skater spins at 2 revolutions per second with arms outstretched, when her moment of inertia is 4 kg m². She pulls her arms in, reducing her moment of inertia to 1 kg m². Find her new rate of spin (in revolutions per second).",
+        "hi": "एक बर्फ़ स्केटर बाँहें फैलाकर 2 चक्कर प्रति सेकंड से घूम रही है, तब उसका जड़त्व आघूर्ण 4 kg m² है। वह बाँहें अंदर खींचती है, जिससे जड़त्व आघूर्ण 1 kg m² हो जाता है। उसकी नई घूर्णन दर (चक्कर प्रति सेकंड में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 8,
+      "solution": {
+        "en": "No external torque about the vertical axis, so angular momentum is conserved: $I_1\\omega_1 = I_2\\omega_2 \\Rightarrow 4 \\times 2 = 1 \\times \\omega_2 \\Rightarrow \\omega_2 = 8$ rev/s. Revision points: (1) rotational KE $= \\frac{L^2}{2I}$ increases 4 times — the extra energy comes from the work her muscles do pulling the arms in; (2) divers and gymnasts tuck in to spin faster; (3) the same law explains Kepler's second law and the fast spin of collapsing stars (pulsars); (4) angular momentum is conserved only when the net external torque is zero.",
+        "hi": "ऊर्ध्वाधर अक्ष के परितः कोई बाह्य बल आघूर्ण नहीं, अतः कोणीय संवेग संरक्षित है: $I_1\\omega_1 = I_2\\omega_2 \\Rightarrow 4 \\times 2 = 1 \\times \\omega_2 \\Rightarrow \\omega_2 = 8$ चक्कर/s। पुनरावृत्ति बिंदु: (1) घूर्णी गतिज ऊर्जा $= \\frac{L^2}{2I}$, 4 गुनी बढ़ती है — अतिरिक्त ऊर्जा बाँहें अंदर खींचने में उसकी मांसपेशियों के कार्य से आती है; (2) गोताखोर और जिम्नास्ट तेज़ घूमने के लिए शरीर सिकोड़ते हैं; (3) यही नियम केप्लर के द्वितीय नियम और सिकुड़ते तारों (पल्सर) के तेज़ घूर्णन की व्याख्या करता है; (4) कोणीय संवेग तभी संरक्षित है जब नेट बाह्य बल आघूर्ण शून्य हो।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-04",
+      "subject": "chemistry",
+      "chapter": "d- and f-Block Elements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Interstitial compounds of transition metals, such as TiC, Mn₄N and Fe₃H, are typically:",
+        "hi": "संक्रमण धातुओं के अंतराकाशी यौगिक, जैसे TiC, Mn₄N और Fe₃H, प्रायः होते हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Soft, low-melting and ionic", "hi": "मुलायम, निम्न गलनांक वाले और आयनिक"}},
+        {"id": "B", "text": {"en": "Gases at room temperature", "hi": "कमरे के ताप पर गैसें"}},
+        {"id": "C", "text": {"en": "Very hard, with high melting points, and they retain metallic conductivity", "hi": "बहुत कठोर, उच्च गलनांक वाले, और धात्विक चालकता बनाए रखते हैं"}},
+        {"id": "D", "text": {"en": "Highly reactive towards water", "hi": "जल के प्रति अत्यधिक क्रियाशील"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Small atoms (H, C, N) get trapped in the gaps (interstices) of the metal lattice. This makes the solid harder and higher-melting than the pure metal, while the metallic bonding — and so the conductivity — remains. They are usually chemically inert and non-stoichiometric. Revision points: (1) steel is iron hardened by interstitial carbon; (2) transition metals have high melting points because of many unpaired d electrons in metallic bonding; (3) they also form alloys readily because their atomic radii are similar; (4) many transition metals and their compounds are catalysts (Fe in Haber process, V₂O₅ in contact process).",
+        "hi": "छोटे परमाणु (H, C, N) धातु जालक के रिक्त स्थानों (अंतराकाशों) में फँस जाते हैं। इससे ठोस शुद्ध धातु से अधिक कठोर और उच्च गलनांक वाला हो जाता है, जबकि धात्विक आबंधन — और इसलिए चालकता — बनी रहती है। ये प्रायः रासायनिक रूप से अक्रिय और अरससमीकरणमितीय होते हैं। पुनरावृत्ति बिंदु: (1) इस्पात अंतराकाशी कार्बन से कठोर किया गया लोहा है; (2) धात्विक आबंधन में अनेक अयुग्मित d इलेक्ट्रॉनों के कारण संक्रमण धातुओं के गलनांक उच्च हैं; (3) समान परमाणु त्रिज्याओं के कारण ये आसानी से मिश्रधातुएँ भी बनाती हैं; (4) अनेक संक्रमण धातुएँ और उनके यौगिक उत्प्रेरक हैं (हेबर प्रक्रम में Fe, संपर्क प्रक्रम में V₂O₅)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-05",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Carboxylic acids have higher boiling points than alcohols of comparable molar mass because:",
+        "hi": "कार्बोक्सिलिक अम्लों के क्वथनांक तुल्य मोलर द्रव्यमान वाले ऐल्कोहॉलों से अधिक होते हैं क्योंकि:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "They are ionic compounds", "hi": "वे आयनिक यौगिक हैं"}},
+        {"id": "B", "text": {"en": "They cannot form hydrogen bonds", "hi": "वे हाइड्रोजन आबंध नहीं बना सकते"}},
+        {"id": "C", "text": {"en": "They have lower molar masses", "hi": "उनके मोलर द्रव्यमान कम होते हैं"}},
+        {"id": "D", "text": {"en": "They form stable dimers through two hydrogen bonds", "hi": "वे दो हाइड्रोजन आबंधों द्वारा स्थायी द्वितय बनाते हैं"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Two carboxylic acid molecules pair up through two O–H···O=C hydrogen bonds, forming a cyclic dimer that persists even in the vapour phase. This effectively doubles the molar mass and needs more energy to separate. Example: acetic acid (M = 60) boils at 391 K, propan-1-ol (M = 60) at 370 K. Revision points: (1) aldehydes and ketones boil lower than alcohols — they cannot H-bond among themselves; (2) lower acids (up to C₄) are water-soluble due to H-bonding with water; (3) carboxylic acids are more acidic than phenols and alcohols due to resonance-stabilised carboxylate; (4) electron-withdrawing groups increase acid strength, electron-donating groups decrease it.",
+        "hi": "दो कार्बोक्सिलिक अम्ल अणु दो O–H···O=C हाइड्रोजन आबंधों से जुड़कर चक्रीय द्वितय बनाते हैं, जो वाष्प प्रावस्था में भी बना रहता है। यह प्रभावी रूप से मोलर द्रव्यमान को दोगुना कर देता है और अलग करने में अधिक ऊर्जा लगती है। उदाहरण: ऐसीटिक अम्ल (M = 60) 391 K पर, प्रोपेन-1-ऑल (M = 60) 370 K पर उबलता है। पुनरावृत्ति बिंदु: (1) ऐल्डिहाइड और कीटोन ऐल्कोहॉलों से कम ताप पर उबलते हैं — वे आपस में H-आबंध नहीं बना सकते; (2) निम्न अम्ल (C₄ तक) जल के साथ H-आबंधन के कारण जल में विलेय हैं; (3) अनुनाद-स्थायी कार्बोक्सिलेट के कारण कार्बोक्सिलिक अम्ल फ़ीनॉल और ऐल्कोहॉलों से अधिक अम्लीय हैं; (4) इलेक्ट्रॉन-आकर्षी समूह अम्ल सामर्थ्य बढ़ाते हैं, इलेक्ट्रॉन-दाता समूह घटाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-06",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "1 mol of an ideal gas expands isothermally and reversibly at 300 K from 1 L to 10 L. Find the magnitude of the work done by the gas (in kJ), rounded to three decimal places. (R = 8.314 J K⁻¹ mol⁻¹)",
+        "hi": "1 mol आदर्श गैस 300 K पर समतापीय और उत्क्रमणीय रूप से 1 L से 10 L तक प्रसारित होती है। गैस द्वारा किए गए कार्य का परिमाण (kJ में), तीन दशमलव स्थानों तक, ज्ञात कीजिए। (R = 8.314 J K⁻¹ mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 5.744,
+      "solution": {
+        "en": "$|w| = 2.303\\,nRT\\log\\frac{V_2}{V_1} = 2.303 \\times 1 \\times 8.314 \\times 300 \\times \\log 10 = 5744$ J $\\approx 5.744$ kJ. Revision points: (1) for an ideal gas in an isothermal process $\\Delta U = 0$, so $q = -w$: the gas absorbs 5.744 kJ of heat; (2) expansion against a constant external pressure of 1 atm (irreversible) would give only $P\\Delta V = 9$ L atm $\\approx 0.912$ kJ — reversible work is the maximum possible; (3) free expansion (into vacuum) does zero work; (4) chemistry sign convention: work done by the system is negative, $w = -5.744$ kJ.",
+        "hi": "$|w| = 2.303\\,nRT\\log\\frac{V_2}{V_1} = 2.303 \\times 1 \\times 8.314 \\times 300 \\times \\log 10 = 5744$ J $\\approx 5.744$ kJ। पुनरावृत्ति बिंदु: (1) आदर्श गैस के समतापीय प्रक्रम में $\\Delta U = 0$, अतः $q = -w$: गैस 5.744 kJ ऊष्मा अवशोषित करती है; (2) 1 atm के नियत बाह्य दाब के विरुद्ध प्रसार (अनुत्क्रमणीय) केवल $P\\Delta V = 9$ L atm $\\approx 0.912$ kJ देता — उत्क्रमणीय कार्य अधिकतम संभव है; (3) मुक्त प्रसार (निर्वात में) शून्य कार्य करता है; (4) रसायन की चिह्न परिपाटी: निकाय द्वारा किया गया कार्य ऋणात्मक, $w = -5.744$ kJ।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-07",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If the probability of an event $A$ is $\\frac{2}{3}$, the odds in favour of $A$ are:",
+        "hi": "यदि घटना $A$ की प्रायिकता $\\frac{2}{3}$ है, तो $A$ के पक्ष में संयोगानुपात है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1 : 2", "hi": "1 : 2"}},
+        {"id": "B", "text": {"en": "2 : 1", "hi": "2 : 1"}},
+        {"id": "C", "text": {"en": "2 : 3", "hi": "2 : 3"}},
+        {"id": "D", "text": {"en": "3 : 2", "hi": "3 : 2"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Odds in favour $= P(A) : P(A') = \\frac{2}{3} : \\frac{1}{3} = 2 : 1$. Odds against $= 1 : 2$. Revision points: (1) if odds in favour are $a : b$, then $P(A) = \\frac{a}{a + b}$; (2) $P(A) + P(A') = 1$; (3) probability is always in $[0, 1]$, odds can be any non-negative ratio; (4) trap: $2 : 3$ confuses odds with probability.",
+        "hi": "पक्ष में संयोगानुपात $= P(A) : P(A') = \\frac{2}{3} : \\frac{1}{3} = 2 : 1$। विपक्ष में $= 1 : 2$। पुनरावृत्ति बिंदु: (1) यदि पक्ष में संयोगानुपात $a : b$ है, तो $P(A) = \\frac{a}{a + b}$; (2) $P(A) + P(A') = 1$; (3) प्रायिकता सदैव $[0, 1]$ में होती है, संयोगानुपात कोई भी ऋणेतर अनुपात हो सकता है; (4) ध्यान दें: $2 : 3$ संयोगानुपात को प्रायिकता से मिला देता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-08",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For a point $P(x_1, y_1)$ on the parabola $y^2 = 4ax$, the distance of $P$ from the focus (focal distance) is:",
+        "hi": "परवलय $y^2 = 4ax$ पर बिंदु $P(x_1, y_1)$ की नाभि से दूरी (नाभीय दूरी) है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x₁ − a", "hi": "x₁ − a"}},
+        {"id": "B", "text": {"en": "y₁ + a", "hi": "y₁ + a"}},
+        {"id": "C", "text": {"en": "√(x₁² + a²)", "hi": "√(x₁² + a²)"}},
+        {"id": "D", "text": {"en": "x₁ + a", "hi": "x₁ + a"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "By definition, every point of a parabola is equidistant from the focus $(a, 0)$ and the directrix $x = -a$. The distance from $P$ to the directrix is $x_1 + a$, so the focal distance is $x_1 + a$. Revision points: (1) the vertex $(0, 0)$ is the closest point to the focus, at distance $a$; (2) the ends of the latus rectum $(a, \\pm 2a)$ have focal distance $2a$; (3) the parametric point $(at^2, 2at)$ has focal distance $a(1 + t^2)$; (4) for an ellipse, the focal distances are $a \\pm ex_1$ and add up to $2a$.",
+        "hi": "परिभाषा से परवलय का हर बिंदु नाभि $(a, 0)$ और नियता $x = -a$ से समान दूरी पर होता है। $P$ से नियता की दूरी $x_1 + a$ है, अतः नाभीय दूरी $x_1 + a$ है। पुनरावृत्ति बिंदु: (1) शीर्ष $(0, 0)$ नाभि के सबसे निकट का बिंदु है, दूरी $a$; (2) नाभिलंब के अंत्य बिंदुओं $(a, \\pm 2a)$ की नाभीय दूरी $2a$ है; (3) प्राचलिक बिंदु $(at^2, 2at)$ की नाभीय दूरी $a(1 + t^2)$ है; (4) दीर्घवृत्त के लिए नाभीय दूरियाँ $a \\pm ex_1$ हैं और उनका योग $2a$ है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-09",
+      "subject": "maths",
+      "chapter": "Applications of Derivatives",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The function $f(x) = x^2 - 4x + 5$ is strictly decreasing on the interval:",
+        "hi": "फलन $f(x) = x^2 - 4x + 5$ निरंतर ह्रासमान है अंतराल:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(−∞, 2)", "hi": "(−∞, 2)"}},
+        {"id": "B", "text": {"en": "(2, ∞)", "hi": "(2, ∞)"}},
+        {"id": "C", "text": {"en": "(−∞, ∞)", "hi": "(−∞, ∞)"}},
+        {"id": "D", "text": {"en": "(0, 4)", "hi": "(0, 4)"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$f'(x) = 2x - 4 < 0 \\Rightarrow x < 2$. So $f$ decreases on $(-\\infty, 2)$ and increases on $(2, \\infty)$; $x = 2$ is the minimum, $f(2) = 1$. Revision points: (1) $f' > 0$ on an interval means strictly increasing, $f' < 0$ means strictly decreasing; (2) for any upward parabola $ax^2 + bx + c$ ($a > 0$), the turning point is $x = -\\frac{b}{2a}$; (3) endpoints where $f' = 0$ can be included in increasing/decreasing intervals: $(-\\infty, 2]$ also works; (4) critical points split the number line into test intervals.",
+        "hi": "$f'(x) = 2x - 4 < 0 \\Rightarrow x < 2$। अतः $f$, $(-\\infty, 2)$ पर ह्रासमान और $(2, \\infty)$ पर वर्धमान है; $x = 2$ निम्नतम है, $f(2) = 1$। पुनरावृत्ति बिंदु: (1) किसी अंतराल पर $f' > 0$ का अर्थ निरंतर वर्धमान, $f' < 0$ का अर्थ निरंतर ह्रासमान; (2) किसी भी ऊपर खुलने वाले परवलय $ax^2 + bx + c$ ($a > 0$) का वर्तन बिंदु $x = -\\frac{b}{2a}$ है; (3) जहाँ $f' = 0$ हो वे अंत्य बिंदु वर्धमान/ह्रासमान अंतरालों में शामिल किए जा सकते हैं: $(-\\infty, 2]$ भी सही है; (4) क्रांतिक बिंदु संख्या रेखा को परीक्षण अंतरालों में बाँटते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-27-10",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the value of $1^3 + 2^3 + 3^3 + \\cdots + 10^3$.",
+        "hi": "$1^3 + 2^3 + 3^3 + \\cdots + 10^3$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 3025,
+      "solution": {
+        "en": "$\\sum_{k=1}^{n}k^3 = \\left[\\frac{n(n + 1)}{2}\\right]^2 = 55^2 = 3025$. Beautiful fact: the sum of the first $n$ cubes equals the square of the sum of the first $n$ natural numbers. Revision points: (1) $\\sum k = \\frac{n(n + 1)}{2}$; (2) $\\sum k^2 = \\frac{n(n + 1)(2n + 1)}{6}$ (385 for $n = 10$); (3) for sums like $\\sum k(k + 1)$, expand and use these three formulas; (4) the sum of the first $n$ odd numbers is $n^2$.",
+        "hi": "$\\sum_{k=1}^{n}k^3 = \\left[\\frac{n(n + 1)}{2}\\right]^2 = 55^2 = 3025$। सुंदर तथ्य: प्रथम $n$ घनों का योग, प्रथम $n$ प्राकृत संख्याओं के योग के वर्ग के बराबर है। पुनरावृत्ति बिंदु: (1) $\\sum k = \\frac{n(n + 1)}{2}$; (2) $\\sum k^2 = \\frac{n(n + 1)(2n + 1)}{6}$ ($n = 10$ के लिए 385); (3) $\\sum k(k + 1)$ जैसे योगों के लिए प्रसार करके इन तीन सूत्रों का प्रयोग करें; (4) प्रथम $n$ विषम संख्याओं का योग $n^2$ है।"
+      }
+    }
+  ]
+}

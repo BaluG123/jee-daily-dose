@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-26",
+  "questions": [
+    {
+      "id": "dd-2026-12-26-01",
+      "subject": "physics",
+      "chapter": "Units and Measurements",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following pairs of physical quantities have the same dimensions?",
+        "hi": "भौतिक राशियों के निम्नलिखित में से किस युग्म की विमाएँ समान हैं?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Force and power", "hi": "बल और शक्ति"}},
+        {"id": "B", "text": {"en": "Momentum and energy", "hi": "संवेग और ऊर्जा"}},
+        {"id": "C", "text": {"en": "Work and torque", "hi": "कार्य और बल आघूर्ण"}},
+        {"id": "D", "text": {"en": "Pressure and force", "hi": "दाब और बल"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Work $= Fd$ and torque $= rF$, both $[ML^2T^{-2}]$. Yet they are different quantities: work is a scalar (unit joule), torque a vector (unit N m) — same dimensions do not mean same physical quantity. Revision points: (1) other same-dimension pairs: impulse & momentum $[MLT^{-1}]$; pressure, stress & energy density $[ML^{-1}T^{-2}]$; (2) Planck's constant and angular momentum share $[ML^2T^{-1}]$; (3) frequency and angular velocity share $[T^{-1}]$; (4) strain, angle and refractive index are dimensionless.",
+        "hi": "कार्य $= Fd$ और बल आघूर्ण $= rF$, दोनों $[ML^2T^{-2}]$। फिर भी ये भिन्न राशियाँ हैं: कार्य अदिश (मात्रक जूल), बल आघूर्ण सदिश (मात्रक N m) — समान विमाओं का अर्थ समान भौतिक राशि नहीं। पुनरावृत्ति बिंदु: (1) समान विमा वाले अन्य युग्म: आवेग और संवेग $[MLT^{-1}]$; दाब, प्रतिबल और ऊर्जा घनत्व $[ML^{-1}T^{-2}]$; (2) प्लांक नियतांक और कोणीय संवेग की विमा $[ML^2T^{-1}]$; (3) आवृत्ति और कोणीय वेग की विमा $[T^{-1}]$; (4) विकृति, कोण और अपवर्तनांक विमाहीन हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-02",
+      "subject": "physics",
+      "chapter": "Gravitation",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A body is projected vertically upward from the Earth's surface with a speed exactly equal to the escape speed. Its total mechanical energy (KE + gravitational PE) is:",
+        "hi": "एक पिंड को पृथ्वी की सतह से ठीक पलायन चाल के बराबर चाल से ऊर्ध्वाधर ऊपर प्रक्षेपित किया जाता है। इसकी कुल यांत्रिक ऊर्जा (गतिज + गुरुत्वीय स्थितिज) है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Zero", "hi": "शून्य"}},
+        {"id": "B", "text": {"en": "Negative", "hi": "ऋणात्मक"}},
+        {"id": "C", "text": {"en": "Positive", "hi": "धनात्मक"}},
+        {"id": "D", "text": {"en": "Equal to its kinetic energy", "hi": "उसकी गतिज ऊर्जा के बराबर"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Escape speed is defined so that KE just cancels the negative PE: $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$, giving $v_e = \\sqrt{\\frac{2GM}{R}}$. Total energy is zero, so the body just reaches infinity with zero speed. Revision points: (1) $E < 0$: bound (orbits or falls back); $E = 0$: just escapes; $E > 0$: escapes with leftover speed; (2) a satellite in a circular orbit has $E = -\\frac{GMm}{2r}$; (3) escape speed doesn't depend on the body's mass or the direction of projection; (4) the energy needed to launch a satellite into orbit from the surface is less than to make it escape.",
+        "hi": "पलायन चाल ऐसी परिभाषित है कि गतिज ऊर्जा ऋणात्मक स्थितिज ऊर्जा को ठीक निरस्त कर दे: $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$, जिससे $v_e = \\sqrt{\\frac{2GM}{R}}$। कुल ऊर्जा शून्य है, अतः पिंड शून्य चाल से ठीक अनंत तक पहुँचता है। पुनरावृत्ति बिंदु: (1) $E < 0$: बद्ध (परिक्रमा या वापस गिरना); $E = 0$: ठीक पलायन; $E > 0$: शेष चाल के साथ पलायन; (2) वृत्तीय कक्षा में उपग्रह की $E = -\\frac{GMm}{2r}$; (3) पलायन चाल पिंड के द्रव्यमान या प्रक्षेपण दिशा पर निर्भर नहीं करती; (4) सतह से उपग्रह को कक्षा में भेजने की ऊर्जा, उसे पलायन कराने से कम है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-03",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A cell of emf 6 V and internal resistance 1 Ω is connected across an external resistance of 2 Ω. Find the terminal voltage (in V) of the cell.",
+        "hi": "6 V विद्युत वाहक बल और 1 Ω आंतरिक प्रतिरोध वाला एक सेल 2 Ω बाह्य प्रतिरोध से जुड़ा है। सेल की टर्मिनल वोल्टता (V में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 4,
+      "solution": {
+        "en": "Current $I = \\frac{E}{R + r} = \\frac{6}{3} = 2$ A. Terminal voltage $V = E - Ir = 6 - 2 = 4$ V (also $= IR = 4$ V ✓). The 'lost' 2 V drops inside the cell. Revision points: (1) on open circuit $V = E$; on short circuit $V = 0$ and $I = \\frac{E}{r} = 6$ A; (2) while charging a cell, $V = E + Ir$ (terminal voltage exceeds emf); (3) power delivered to $R$: $I^2R = 8$ W; wasted inside: $I^2r = 4$ W; (4) maximum power transfer occurs when $R = r$.",
+        "hi": "धारा $I = \\frac{E}{R + r} = \\frac{6}{3} = 2$ A। टर्मिनल वोल्टता $V = E - Ir = 6 - 2 = 4$ V ($= IR = 4$ V भी ✓)। 'खोए' 2 V सेल के भीतर गिरते हैं। पुनरावृत्ति बिंदु: (1) खुले परिपथ में $V = E$; लघु परिपथ में $V = 0$ और $I = \\frac{E}{r} = 6$ A; (2) सेल आवेशित करते समय $V = E + Ir$ (टर्मिनल वोल्टता विद्युत वाहक बल से अधिक); (3) $R$ को दी गई शक्ति: $I^2R = 8$ W; भीतर व्यर्थ: $I^2r = 4$ W; (4) अधिकतम शक्ति स्थानांतरण तब होता है जब $R = r$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-04",
+      "subject": "chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The total number of orbitals in the shell with principal quantum number $n = 3$ is:",
+        "hi": "मुख्य क्वांटम संख्या $n = 3$ वाले कोश में कक्षकों की कुल संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "9", "hi": "9"}},
+        {"id": "B", "text": {"en": "3", "hi": "3"}},
+        {"id": "C", "text": {"en": "6", "hi": "6"}},
+        {"id": "D", "text": {"en": "18", "hi": "18"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "The number of orbitals in shell $n$ is $n^2$: for $n = 3$, one 3s + three 3p + five 3d = 9. Each orbital holds 2 electrons, so the shell can hold $2n^2 = 18$ electrons. Revision points: (1) subshells in shell $n$: $l = 0$ to $n - 1$, i.e. $n$ subshells; (2) orbitals in a subshell: $2l + 1$; (3) total nodes in an orbital $= n - 1$, of which $l$ are angular; (4) the (n + l) rule decides filling order: 4s (n + l = 4) fills before 3d (n + l = 5).",
+        "hi": "कोश $n$ में कक्षकों की संख्या $n^2$ है: $n = 3$ के लिए एक 3s + तीन 3p + पाँच 3d = 9। प्रत्येक कक्षक में 2 इलेक्ट्रॉन, अतः कोश में $2n^2 = 18$ इलेक्ट्रॉन आ सकते हैं। पुनरावृत्ति बिंदु: (1) कोश $n$ में उपकोश: $l = 0$ से $n - 1$, अर्थात $n$ उपकोश; (2) उपकोश में कक्षक: $2l + 1$; (3) किसी कक्षक में कुल नोड $= n - 1$, जिनमें $l$ कोणीय हैं; (4) (n + l) नियम भरने का क्रम तय करता है: 4s (n + l = 4), 3d (n + l = 5) से पहले भरता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-05",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following mixtures acts as a buffer solution?",
+        "hi": "निम्नलिखित में से कौन-सा मिश्रण बफ़र विलयन की तरह कार्य करता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "HCl + NaCl", "hi": "HCl + NaCl"}},
+        {"id": "B", "text": {"en": "CH₃COOH + CH₃COONa", "hi": "CH₃COOH + CH₃COONa"}},
+        {"id": "C", "text": {"en": "NaOH + NaCl", "hi": "NaOH + NaCl"}},
+        {"id": "D", "text": {"en": "HCl + NaOH in equal moles", "hi": "समान मोल में HCl + NaOH"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "A buffer needs a weak acid with its conjugate base (or a weak base with its conjugate acid). Acetic acid neutralises added OH⁻, and acetate neutralises added H⁺, so pH barely changes. HCl/NaCl and NaOH/NaCl involve strong electrolytes whose conjugate partners can't neutralise anything; equal HCl + NaOH is just salt water. Revision points: (1) basic buffer example: NH₄OH + NH₄Cl; (2) Henderson equation: pH $=$ pKa $+ \\log\\frac{[\\text{salt}]}{[\\text{acid}]}$; (3) buffer capacity is greatest when [salt] = [acid]; (4) blood is buffered mainly by H₂CO₃/HCO₃⁻ at pH ≈ 7.4.",
+        "hi": "बफ़र के लिए दुर्बल अम्ल और उसका संयुग्मी क्षारक (या दुर्बल क्षारक और उसका संयुग्मी अम्ल) चाहिए। ऐसीटिक अम्ल मिलाए गए OH⁻ को और ऐसीटेट मिलाए गए H⁺ को उदासीन करता है, अतः pH लगभग नहीं बदलता। HCl/NaCl और NaOH/NaCl में प्रबल वैद्युतअपघट्य हैं जिनके संयुग्मी कुछ उदासीन नहीं कर सकते; समान HCl + NaOH केवल लवण जल है। पुनरावृत्ति बिंदु: (1) क्षारकीय बफ़र उदाहरण: NH₄OH + NH₄Cl; (2) हेंडरसन समीकरण: pH $=$ pKa $+ \\log\\frac{[\\text{salt}]}{[\\text{acid}]}$; (3) बफ़र क्षमता [लवण] = [अम्ल] होने पर अधिकतम होती है; (4) रक्त मुख्यतः H₂CO₃/HCO₃⁻ द्वारा pH ≈ 7.4 पर बफ़रित है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A conductivity cell filled with 0.1 M KCl solution (conductivity 0.0129 S cm⁻¹) has a resistance of 50 Ω. Find the cell constant (in cm⁻¹).",
+        "hi": "0.1 M KCl विलयन (चालकता 0.0129 S cm⁻¹) से भरे एक चालकता सेल का प्रतिरोध 50 Ω है। सेल स्थिरांक (cm⁻¹ में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 0.645,
+      "solution": {
+        "en": "Conductivity $\\kappa = \\frac{1}{R} \\times \\frac{l}{A}$, so cell constant $G^* = \\frac{l}{A} = \\kappa R = 0.0129 \\times 50 = 0.645$ cm⁻¹. KCl of known conductivity is the standard used to calibrate the cell. Revision points: (1) once $G^*$ is known, any solution's conductivity is $\\kappa = \\frac{G^*}{R}$; (2) molar conductivity here: $\\Lambda_m = \\frac{\\kappa \\times 1000}{C} = 129$ S cm² mol⁻¹; (3) AC is used for measurement to avoid electrolysis and polarisation at the electrodes; (4) SI unit of cell constant is m⁻¹ (here 64.5 m⁻¹).",
+        "hi": "चालकता $\\kappa = \\frac{1}{R} \\times \\frac{l}{A}$, अतः सेल स्थिरांक $G^* = \\frac{l}{A} = \\kappa R = 0.0129 \\times 50 = 0.645$ cm⁻¹। ज्ञात चालकता वाला KCl सेल के अंशांकन का मानक है। पुनरावृत्ति बिंदु: (1) $G^*$ ज्ञात होने पर किसी भी विलयन की चालकता $\\kappa = \\frac{G^*}{R}$; (2) यहाँ मोलर चालकता: $\\Lambda_m = \\frac{\\kappa \\times 1000}{C} = 129$ S cm² mol⁻¹; (3) मापन में AC का प्रयोग इलेक्ट्रोडों पर विद्युत-अपघटन और ध्रुवण से बचने के लिए होता है; (4) सेल स्थिरांक का SI मात्रक m⁻¹ है (यहाँ 64.5 m⁻¹)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-07",
+      "subject": "maths",
+      "chapter": "Straight Lines",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The slope of the line $2x - 3y + 6 = 0$ is:",
+        "hi": "रेखा $2x - 3y + 6 = 0$ का ढाल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "−2/3", "hi": "−2/3"}},
+        {"id": "B", "text": {"en": "3/2", "hi": "3/2"}},
+        {"id": "C", "text": {"en": "2/3", "hi": "2/3"}},
+        {"id": "D", "text": {"en": "−3/2", "hi": "−3/2"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Rewrite as $y = \\frac{2}{3}x + 2$, so slope $= \\frac{2}{3}$. Shortcut for $ax + by + c = 0$: slope $= -\\frac{a}{b} = -\\frac{2}{-3} = \\frac{2}{3}$. Revision points: (1) y-intercept $= -\\frac{c}{b} = 2$, x-intercept $= -\\frac{c}{a} = -3$; (2) a parallel line is $2x - 3y + k = 0$; (3) a perpendicular line is $3x + 2y + k = 0$; (4) a positive slope means the line rises from left to right.",
+        "hi": "$y = \\frac{2}{3}x + 2$ के रूप में लिखें, अतः ढाल $= \\frac{2}{3}$। $ax + by + c = 0$ के लिए शॉर्टकट: ढाल $= -\\frac{a}{b} = -\\frac{2}{-3} = \\frac{2}{3}$। पुनरावृत्ति बिंदु: (1) y-अंतःखंड $= -\\frac{c}{b} = 2$, x-अंतःखंड $= -\\frac{c}{a} = -3$; (2) समांतर रेखा $2x - 3y + k = 0$ है; (3) लंबवत रेखा $3x + 2y + k = 0$ है; (4) धनात्मक ढाल का अर्थ है रेखा बाएँ से दाएँ ऊपर उठती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-08",
+      "subject": "maths",
+      "chapter": "Matrices",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For an invertible square matrix $A$, $(A^T)^{-1}$ is equal to:",
+        "hi": "व्युत्क्रमणीय वर्ग आव्यूह $A$ के लिए $(A^T)^{-1}$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "A", "hi": "A"}},
+        {"id": "B", "text": {"en": "(A⁻¹)ᵀ", "hi": "(A⁻¹)ᵀ"}},
+        {"id": "C", "text": {"en": "Aᵀ", "hi": "Aᵀ"}},
+        {"id": "D", "text": {"en": "−A⁻¹", "hi": "−A⁻¹"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Transpose $AA^{-1} = I$: $(A^{-1})^TA^T = I^T = I$. So $(A^{-1})^T$ is the inverse of $A^T$: $(A^T)^{-1} = (A^{-1})^T$ — inverse and transpose can be taken in either order. Revision points: (1) $(AB)^{-1} = B^{-1}A^{-1}$ and $(AB)^T = B^TA^T$ (order reverses); (2) $(kA)^{-1} = \\frac{1}{k}A^{-1}$; (3) $|A^T| = |A|$, so $A^T$ is invertible exactly when $A$ is; (4) $(A^{-1})^{-1} = A$.",
+        "hi": "$AA^{-1} = I$ का परिवर्त लें: $(A^{-1})^TA^T = I^T = I$। अतः $(A^{-1})^T$, $A^T$ का व्युत्क्रम है: $(A^T)^{-1} = (A^{-1})^T$ — व्युत्क्रम और परिवर्त किसी भी क्रम में लिए जा सकते हैं। पुनरावृत्ति बिंदु: (1) $(AB)^{-1} = B^{-1}A^{-1}$ और $(AB)^T = B^TA^T$ (क्रम उलटता है); (2) $(kA)^{-1} = \\frac{1}{k}A^{-1}$; (3) $|A^T| = |A|$, अतः $A^T$ ठीक तब व्युत्क्रमणीय है जब $A$ हो; (4) $(A^{-1})^{-1} = A$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-09",
+      "subject": "maths",
+      "chapter": "Inverse Trigonometric Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "For real $x$, $\\cos(\\tan^{-1}x)$ is equal to:",
+        "hi": "वास्तविक $x$ के लिए $\\cos(\\tan^{-1}x)$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "x/√(1 + x²)", "hi": "x/√(1 + x²)"}},
+        {"id": "B", "text": {"en": "√(1 + x²)", "hi": "√(1 + x²)"}},
+        {"id": "C", "text": {"en": "1/(1 + x²)", "hi": "1/(1 + x²)"}},
+        {"id": "D", "text": {"en": "1/√(1 + x²)", "hi": "1/√(1 + x²)"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Let $\\theta = \\tan^{-1}x$, $\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, so $\\tan\\theta = x$ and $\\cos\\theta > 0$. Draw a right triangle with opposite side $x$, adjacent 1, hypotenuse $\\sqrt{1 + x^2}$: $\\cos\\theta = \\frac{1}{\\sqrt{1 + x^2}}$. Revision points: (1) similarly $\\sin(\\tan^{-1}x) = \\frac{x}{\\sqrt{1 + x^2}}$; (2) $\\tan(\\sin^{-1}x) = \\frac{x}{\\sqrt{1 - x^2}}$; (3) the sign of the answer comes from the principal range — here cosine is always positive; (4) the triangle method is the fastest way to convert between inverse-trig forms.",
+        "hi": "माना $\\theta = \\tan^{-1}x$, $\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, अतः $\\tan\\theta = x$ और $\\cos\\theta > 0$। लंब $x$, आधार 1, कर्ण $\\sqrt{1 + x^2}$ वाला समकोण त्रिभुज बनाएँ: $\\cos\\theta = \\frac{1}{\\sqrt{1 + x^2}}$। पुनरावृत्ति बिंदु: (1) इसी प्रकार $\\sin(\\tan^{-1}x) = \\frac{x}{\\sqrt{1 + x^2}}$; (2) $\\tan(\\sin^{-1}x) = \\frac{x}{\\sqrt{1 - x^2}}$; (3) उत्तर का चिह्न मुख्य परिसर से आता है — यहाँ cosine सदैव धनात्मक है; (4) त्रिभुज विधि प्रतिलोम त्रिकोणमितीय रूपों के बीच बदलने का सबसे तेज़ तरीका है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-26-10",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the coefficient of $x^7$ in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^{11}$.",
+        "hi": "$\\left(x^2 + \\frac{1}{x}\\right)^{11}$ के प्रसार में $x^7$ का गुणांक ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 462,
+      "solution": {
+        "en": "General term: $T_{r+1} = {}^{11}C_r (x^2)^{11-r}\\left(\\frac{1}{x}\\right)^r = {}^{11}C_r\\,x^{22 - 3r}$. Set $22 - 3r = 7 \\Rightarrow r = 5$. Coefficient $= {}^{11}C_5 = 462$. Revision points: (1) always write the power of $x$ in the general term as a function of $r$ and solve; (2) if $r$ comes out non-integer, that power doesn't occur (e.g. $x^8$ here); (3) term independent of $x$: $22 - 3r = 0$ has no integer solution, so there is none; (4) ${}^nC_r = {}^nC_{n-r}$, so ${}^{11}C_5 = {}^{11}C_6$.",
+        "hi": "व्यापक पद: $T_{r+1} = {}^{11}C_r (x^2)^{11-r}\\left(\\frac{1}{x}\\right)^r = {}^{11}C_r\\,x^{22 - 3r}$। $22 - 3r = 7 \\Rightarrow r = 5$। गुणांक $= {}^{11}C_5 = 462$। पुनरावृत्ति बिंदु: (1) व्यापक पद में $x$ की घात को $r$ के फलन के रूप में लिखकर हल करें; (2) यदि $r$ पूर्णांक न आए, तो वह घात नहीं आती (जैसे यहाँ $x^8$); (3) $x$ से स्वतंत्र पद: $22 - 3r = 0$ का कोई पूर्णांक हल नहीं, अतः ऐसा पद नहीं है; (4) ${}^nC_r = {}^nC_{n-r}$, अतः ${}^{11}C_5 = {}^{11}C_6$।"
+      }
+    }
+  ]
+}

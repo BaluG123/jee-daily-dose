@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-25",
+  "questions": [
+    {
+      "id": "dd-2026-12-25-01",
+      "subject": "physics",
+      "chapter": "Work, Energy and Power",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A box rests on the floor of a truck that accelerates forward without the box slipping. The work done by static friction on the box, as seen from the ground, is:",
+        "hi": "एक डिब्बा ट्रक के फ़र्श पर रखा है और ट्रक आगे त्वरित होता है, डिब्बा फिसलता नहीं। भूमि से देखने पर डिब्बे पर स्थैतिक घर्षण द्वारा किया गया कार्य है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Positive", "hi": "धनात्मक"}},
+        {"id": "B", "text": {"en": "Negative", "hi": "ऋणात्मक"}},
+        {"id": "C", "text": {"en": "Zero, because static friction never does work", "hi": "शून्य, क्योंकि स्थैतिक घर्षण कभी कार्य नहीं करता"}},
+        {"id": "D", "text": {"en": "Infinite", "hi": "अनंत"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Static friction is the only horizontal force on the box, and it points forward — that is what accelerates the box along with the truck. Force and displacement are in the same direction, so friction does positive work, increasing the box's KE. Revision points: (1) friction opposes relative motion, not motion itself; (2) kinetic friction usually does negative work on a sliding body, turning energy into heat; (3) in pure rolling, static friction does no work at the contact point; (4) work–energy theorem: net work = change in KE.",
+        "hi": "स्थैतिक घर्षण डिब्बे पर एकमात्र क्षैतिज बल है, और यह आगे की ओर है — यही डिब्बे को ट्रक के साथ त्वरित करता है। बल और विस्थापन एक ही दिशा में हैं, अतः घर्षण धनात्मक कार्य करता है, जिससे डिब्बे की गतिज ऊर्जा बढ़ती है। पुनरावृत्ति बिंदु: (1) घर्षण आपेक्षिक गति का विरोध करता है, गति का नहीं; (2) गतिज घर्षण प्रायः फिसलते पिंड पर ऋणात्मक कार्य करता है, ऊर्जा को ऊष्मा में बदलता है; (3) शुद्ध लोटनिक गति में संपर्क बिंदु पर स्थैतिक घर्षण कार्य नहीं करता; (4) कार्य–ऊर्जा प्रमेय: नेट कार्य = गतिज ऊर्जा में परिवर्तन।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-02",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The capacitance of an isolated conducting sphere of radius $R$ in vacuum is:",
+        "hi": "निर्वात में $R$ त्रिज्या वाले एक विलगित चालक गोले की धारिता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4πε₀R²", "hi": "4πε₀R²"}},
+        {"id": "B", "text": {"en": "4πε₀R", "hi": "4πε₀R"}},
+        {"id": "C", "text": {"en": "ε₀/R", "hi": "ε₀/R"}},
+        {"id": "D", "text": {"en": "R/(4πε₀)", "hi": "R/(4πε₀)"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "A charge $Q$ on the sphere gives surface potential $V = \\frac{Q}{4\\pi\\varepsilon_0R}$, so $C = \\frac{Q}{V} = 4\\pi\\varepsilon_0R$ — proportional to the radius. Revision points: (1) even the whole Earth ($R \\approx 6.4 \\times 10^6$ m) has only about $711\\,\\mu$F — the farad is a huge unit; (2) when two charged spheres are joined, charge flows until their potentials are equal, sharing charge in the ratio of radii; (3) surface charge density then is inversely proportional to radius — why charge crowds at sharp points (lightning conductors, corona discharge); (4) a parallel plate capacitor has $C = \\frac{\\varepsilon_0A}{d}$, multiplied by $K$ with a dielectric.",
+        "hi": "गोले पर आवेश $Q$ से पृष्ठ विभव $V = \\frac{Q}{4\\pi\\varepsilon_0R}$ होता है, अतः $C = \\frac{Q}{V} = 4\\pi\\varepsilon_0R$ — त्रिज्या के अनुक्रमानुपाती। पुनरावृत्ति बिंदु: (1) पूरी पृथ्वी ($R \\approx 6.4 \\times 10^6$ m) की धारिता भी केवल लगभग $711\\,\\mu$F है — फैरड बहुत बड़ा मात्रक है; (2) दो आवेशित गोलों को जोड़ने पर आवेश तब तक बहता है जब तक विभव बराबर न हों, आवेश त्रिज्याओं के अनुपात में बँटता है; (3) तब पृष्ठ आवेश घनत्व त्रिज्या के व्युत्क्रमानुपाती होता है — इसीलिए आवेश नुकीले सिरों पर एकत्र होता है (तड़ित चालक, कोरोना विसर्जन); (4) समांतर प्लेट संधारित्र की $C = \\frac{\\varepsilon_0A}{d}$, परावैद्युत के साथ $K$ गुनी।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-03",
+      "subject": "physics",
+      "chapter": "Waves",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A wave travelling along a string is described by $y = 0.05\\sin(20\\pi t - 0.5\\pi x)$, where $x$ and $y$ are in metres and $t$ in seconds. Find the speed of the wave (in m/s).",
+        "hi": "एक डोरी के अनुदिश चलती तरंग $y = 0.05\\sin(20\\pi t - 0.5\\pi x)$ द्वारा वर्णित है, जहाँ $x$ और $y$ मीटर में तथा $t$ सेकंड में हैं। तरंग की चाल (m/s में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 40,
+      "solution": {
+        "en": "Compare with $y = A\\sin(\\omega t - kx)$: $\\omega = 20\\pi$ rad/s and $k = 0.5\\pi$ rad/m. Speed $v = \\frac{\\omega}{k} = \\frac{20\\pi}{0.5\\pi} = 40$ m/s, travelling in the $+x$ direction (the signs of $\\omega t$ and $kx$ differ). Revision points: (1) frequency $f = \\frac{\\omega}{2\\pi} = 10$ Hz and wavelength $\\lambda = \\frac{2\\pi}{k} = 4$ m, so $v = f\\lambda = 40$ ✓; (2) maximum particle speed $A\\omega = \\pi$ m/s — different from wave speed; (3) on a string $v = \\sqrt{\\frac{T}{\\mu}}$; (4) $y = A\\sin(\\omega t + kx)$ travels in the $-x$ direction.",
+        "hi": "$y = A\\sin(\\omega t - kx)$ से तुलना: $\\omega = 20\\pi$ rad/s और $k = 0.5\\pi$ rad/m। चाल $v = \\frac{\\omega}{k} = \\frac{20\\pi}{0.5\\pi} = 40$ m/s, $+x$ दिशा में ($\\omega t$ और $kx$ के चिह्न भिन्न)। पुनरावृत्ति बिंदु: (1) आवृत्ति $f = \\frac{\\omega}{2\\pi} = 10$ Hz और तरंगदैर्ध्य $\\lambda = \\frac{2\\pi}{k} = 4$ m, अतः $v = f\\lambda = 40$ ✓; (2) कण की अधिकतम चाल $A\\omega = \\pi$ m/s — तरंग चाल से भिन्न; (3) डोरी पर $v = \\sqrt{\\frac{T}{\\mu}}$; (4) $y = A\\sin(\\omega t + kx)$, $-x$ दिशा में चलती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-04",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Seawater can be converted into drinking water by applying a pressure greater than its osmotic pressure. This process is called:",
+        "hi": "समुद्री जल पर उसके परासरण दाब से अधिक दाब लगाकर उसे पेय जल में बदला जा सकता है। इस प्रक्रम को कहते हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Osmosis", "hi": "परासरण"}},
+        {"id": "B", "text": {"en": "Diffusion", "hi": "विसरण"}},
+        {"id": "C", "text": {"en": "Dialysis", "hi": "अपोहन"}},
+        {"id": "D", "text": {"en": "Reverse osmosis", "hi": "प्रतिलोम परासरण"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "In osmosis, solvent flows through a semipermeable membrane from dilute to concentrated solution. Applying pressure greater than the osmotic pressure on the concentrated side reverses this, pushing pure water out — reverse osmosis (RO), used in home purifiers and desalination plants. Revision points: (1) $\\pi = CRT$ (or $iCRT$ for electrolytes); (2) isotonic solutions have equal osmotic pressure — 0.9% NaCl (saline) is isotonic with blood; (3) cells shrink in hypertonic solution and swell in hypotonic solution; (4) cellulose acetate membranes are commonly used for RO.",
+        "hi": "परासरण में विलायक अर्धपारगम्य झिल्ली से तनु विलयन से सांद्र विलयन की ओर बहता है। सांद्र ओर परासरण दाब से अधिक दाब लगाने पर यह उलट जाता है और शुद्ध जल बाहर निकलता है — प्रतिलोम परासरण (RO), घरेलू शोधकों और विलवणीकरण संयंत्रों में प्रयुक्त। पुनरावृत्ति बिंदु: (1) $\\pi = CRT$ (या वैद्युतअपघट्यों के लिए $iCRT$); (2) समपरासरी विलयनों का परासरण दाब समान होता है — 0.9% NaCl (सेलाइन) रक्त के साथ समपरासरी है; (3) अतिपरासरी विलयन में कोशिकाएँ सिकुड़ती हैं और अल्पपरासरी में फूलती हैं; (4) RO के लिए प्रायः सेलुलोस ऐसीटेट झिल्लियाँ प्रयुक्त होती हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-05",
+      "subject": "chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following undergoes SN1 reaction fastest?",
+        "hi": "निम्नलिखित में से कौन SN1 अभिक्रिया सबसे तेज़ी से देता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Chlorobenzene (C₆H₅Cl)", "hi": "क्लोरोबेन्ज़ीन (C₆H₅Cl)"}},
+        {"id": "B", "text": {"en": "Benzyl chloride (C₆H₅CH₂Cl)", "hi": "बेन्ज़िल क्लोराइड (C₆H₅CH₂Cl)"}},
+        {"id": "C", "text": {"en": "Ethyl chloride (CH₃CH₂Cl)", "hi": "एथिल क्लोराइड (CH₃CH₂Cl)"}},
+        {"id": "D", "text": {"en": "Vinyl chloride (CH₂=CHCl)", "hi": "वाइनिल क्लोराइड (CH₂=CHCl)"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "SN1 goes through a carbocation. The benzyl cation C₆H₅CH₂⁺ is stabilised by resonance — its positive charge spreads over the ring — so benzyl chloride ionises readily even though it is a primary halide. Chlorobenzene and vinyl chloride have Cl on an sp² carbon with partial double-bond character and would give very unstable cations; ethyl gives an unstable 1° cation. Revision points: (1) allylic halides (CH₂=CH–CH₂Cl) are also very reactive for the same reason; (2) SN1 rate depends only on [substrate]; (3) polar protic solvents favour SN1; (4) SN1 at a chiral centre gives mainly racemisation.",
+        "hi": "SN1 कार्बधनायन से होकर जाती है। बेन्ज़िल धनायन C₆H₅CH₂⁺ अनुनाद से स्थायी है — इसका धनावेश वलय पर फैल जाता है — अतः प्राथमिक हैलाइड होते हुए भी बेन्ज़िल क्लोराइड आसानी से आयनित होता है। क्लोरोबेन्ज़ीन और वाइनिल क्लोराइड में Cl आंशिक द्विआबंध लक्षण वाले sp² कार्बन पर है और बहुत अस्थायी धनायन देगा; एथिल अस्थायी 1° धनायन देता है। पुनरावृत्ति बिंदु: (1) ऐलिलिक हैलाइड (CH₂=CH–CH₂Cl) भी इसी कारण बहुत क्रियाशील हैं; (2) SN1 वेग केवल [अभिकारक] पर निर्भर करता है; (3) ध्रुवीय प्रोटिक विलायक SN1 के पक्ष में हैं; (4) किरेल केंद्र पर SN1 मुख्यतः रेसिमीकरण देती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-06",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the number of molecules in 3.4 g of ammonia (NH₃), in units of $10^{23}$. (Molar mass of NH₃ = 17 g/mol; $N_A = 6.022 \\times 10^{23}$ mol⁻¹)",
+        "hi": "3.4 g अमोनिया (NH₃) में अणुओं की संख्या $10^{23}$ के मात्रकों में ज्ञात कीजिए। (NH₃ का मोलर द्रव्यमान = 17 g/mol; $N_A = 6.022 \\times 10^{23}$ mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 1.2044,
+      "solution": {
+        "en": "Moles $= \\frac{3.4}{17} = 0.2$ mol. Molecules $= 0.2 \\times 6.022 \\times 10^{23} = 1.2044 \\times 10^{23}$. Revision points: (1) atoms: each NH₃ has 4 atoms, so $4.8176 \\times 10^{23}$ atoms; (2) H atoms alone: $3 \\times 1.2044 \\times 10^{23} = 3.6132 \\times 10^{23}$; (3) volume at STP: $0.2 \\times 22.4 = 4.48$ L; (4) electrons: each NH₃ has 10 electrons, so $1.2044 \\times 10^{24}$ electrons — questions often switch between molecules, atoms and electrons.",
+        "hi": "मोल $= \\frac{3.4}{17} = 0.2$ mol। अणु $= 0.2 \\times 6.022 \\times 10^{23} = 1.2044 \\times 10^{23}$। पुनरावृत्ति बिंदु: (1) परमाणु: प्रत्येक NH₃ में 4 परमाणु, अतः $4.8176 \\times 10^{23}$ परमाणु; (2) केवल H परमाणु: $3 \\times 1.2044 \\times 10^{23} = 3.6132 \\times 10^{23}$; (3) STP पर आयतन: $0.2 \\times 22.4 = 4.48$ L; (4) इलेक्ट्रॉन: प्रत्येक NH₃ में 10 इलेक्ट्रॉन, अतः $1.2044 \\times 10^{24}$ इलेक्ट्रॉन — प्रश्न प्रायः अणुओं, परमाणुओं और इलेक्ट्रॉनों के बीच बदलते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-07",
+      "subject": "maths",
+      "chapter": "Statistics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The mean of the first 10 natural numbers is:",
+        "hi": "प्रथम 10 प्राकृत संख्याओं का माध्य है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "5", "hi": "5"}},
+        {"id": "B", "text": {"en": "55", "hi": "55"}},
+        {"id": "C", "text": {"en": "5.5", "hi": "5.5"}},
+        {"id": "D", "text": {"en": "10", "hi": "10"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Sum $= \\frac{10 \\times 11}{2} = 55$, so mean $= \\frac{55}{10} = 5.5$. In general the mean of the first $n$ natural numbers is $\\frac{n + 1}{2}$. Revision points: (1) median of the first $n$ natural numbers is also $\\frac{n + 1}{2}$; (2) variance is $\\frac{n^2 - 1}{12} = 8.25$ for $n = 10$; (3) the sum of deviations from the mean is always 0; (4) mean is affected by extreme values, the median is not.",
+        "hi": "योग $= \\frac{10 \\times 11}{2} = 55$, अतः माध्य $= \\frac{55}{10} = 5.5$। व्यापक रूप से प्रथम $n$ प्राकृत संख्याओं का माध्य $\\frac{n + 1}{2}$ है। पुनरावृत्ति बिंदु: (1) प्रथम $n$ प्राकृत संख्याओं की माध्यिका भी $\\frac{n + 1}{2}$ है; (2) $n = 10$ के लिए प्रसरण $\\frac{n^2 - 1}{12} = 8.25$ है; (3) माध्य से विचलनों का योग सदैव 0 होता है; (4) माध्य चरम मानों से प्रभावित होता है, माध्यिका नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-08",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "In how many ways can a team of 4 be chosen from 10 players if one particular player must always be included?",
+        "hi": "10 खिलाड़ियों में से 4 की टीम कितने प्रकार से चुनी जा सकती है यदि एक विशेष खिलाड़ी को सदैव शामिल करना है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "210", "hi": "210"}},
+        {"id": "B", "text": {"en": "126", "hi": "126"}},
+        {"id": "C", "text": {"en": "84", "hi": "84"}},
+        {"id": "D", "text": {"en": "120", "hi": "120"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Put the particular player in first; the remaining 3 places are filled from the other 9 players: ${}^9C_3 = 84$. Revision points: (1) if that player must be excluded: ${}^9C_4 = 126$; (2) check: $84 + 126 = 210 = {}^{10}C_4$ ✓; (3) Pascal's rule ${}^nC_r = {}^{n-1}C_{r-1} + {}^{n-1}C_r$ is exactly this include/exclude split; (4) if two particular players must both be included: ${}^8C_2 = 28$.",
+        "hi": "विशेष खिलाड़ी को पहले रखें; शेष 3 स्थान अन्य 9 खिलाड़ियों से भरें: ${}^9C_3 = 84$। पुनरावृत्ति बिंदु: (1) यदि उस खिलाड़ी को बाहर रखना हो: ${}^9C_4 = 126$; (2) जाँच: $84 + 126 = 210 = {}^{10}C_4$ ✓; (3) पास्कल नियम ${}^nC_r = {}^{n-1}C_{r-1} + {}^{n-1}C_r$ ठीक यही शामिल/बाहर विभाजन है; (4) यदि दो विशेष खिलाड़ी दोनों शामिल हों: ${}^8C_2 = 28$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-09",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $c$ in the Mean Value Theorem for $f(x) = x^2$ on $[1, 3]$ is:",
+        "hi": "$[1, 3]$ पर $f(x) = x^2$ के लिए माध्यमान प्रमेय में $c$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2", "hi": "2"}},
+        {"id": "B", "text": {"en": "1.5", "hi": "1.5"}},
+        {"id": "C", "text": {"en": "2.5", "hi": "2.5"}},
+        {"id": "D", "text": {"en": "4", "hi": "4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "MVT: there is $c \\in (1, 3)$ with $f'(c) = \\frac{f(3) - f(1)}{3 - 1} = \\frac{9 - 1}{2} = 4$. Since $f'(c) = 2c$, $c = 2$. Revision points: (1) geometrically, at $c$ the tangent is parallel to the chord joining the endpoints; (2) conditions: continuous on $[a, b]$, differentiable on $(a, b)$; (3) Rolle's theorem is the special case $f(a) = f(b)$; (4) for any quadratic, the MVT point is always the midpoint of the interval.",
+        "hi": "माध्यमान प्रमेय: ऐसा $c \\in (1, 3)$ है कि $f'(c) = \\frac{f(3) - f(1)}{3 - 1} = \\frac{9 - 1}{2} = 4$। चूँकि $f'(c) = 2c$, $c = 2$। पुनरावृत्ति बिंदु: (1) ज्यामितीय रूप से $c$ पर स्पर्श रेखा अंत्य बिंदुओं को मिलाने वाली जीवा के समांतर है; (2) प्रतिबंध: $[a, b]$ पर संतत, $(a, b)$ पर अवकलनीय; (3) रोले प्रमेय विशेष स्थिति $f(a) = f(b)$ है; (4) किसी भी द्विघात के लिए माध्यमान बिंदु सदैव अंतराल का मध्य बिंदु होता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-25-10",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If $I = \\int_0^{\\pi/2}\\cos^3 x\\,dx$, find $3I$.",
+        "hi": "यदि $I = \\int_0^{\\pi/2}\\cos^3 x\\,dx$ है, तो $3I$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 2,
+      "solution": {
+        "en": "Write $\\cos^3x = (1 - \\sin^2x)\\cos x$ and put $t = \\sin x$, $dt = \\cos x\\,dx$, limits 0 to 1: $I = \\int_0^1(1 - t^2)\\,dt = 1 - \\frac{1}{3} = \\frac{2}{3}$, so $3I = 2$. Revision points: (1) for odd powers of $\\cos x$, save one $\\cos x$ and convert the rest using $\\cos^2x = 1 - \\sin^2x$; (2) alternatively, $\\cos^3x = \\frac{3\\cos x + \\cos 3x}{4}$; (3) $\\int_0^{\\pi/2}\\sin^nx\\,dx = \\int_0^{\\pi/2}\\cos^nx\\,dx$ by the King's property; (4) Wallis-type values: $n = 2$ gives $\\frac{\\pi}{4}$, $n = 3$ gives $\\frac{2}{3}$, $n = 4$ gives $\\frac{3\\pi}{16}$.",
+        "hi": "$\\cos^3x = (1 - \\sin^2x)\\cos x$ लिखें और $t = \\sin x$, $dt = \\cos x\\,dx$ रखें, सीमाएँ 0 से 1: $I = \\int_0^1(1 - t^2)\\,dt = 1 - \\frac{1}{3} = \\frac{2}{3}$, अतः $3I = 2$। पुनरावृत्ति बिंदु: (1) $\\cos x$ की विषम घातों के लिए एक $\\cos x$ बचाएँ और शेष को $\\cos^2x = 1 - \\sin^2x$ से बदलें; (2) वैकल्पिक रूप से $\\cos^3x = \\frac{3\\cos x + \\cos 3x}{4}$; (3) किंग गुणधर्म से $\\int_0^{\\pi/2}\\sin^nx\\,dx = \\int_0^{\\pi/2}\\cos^nx\\,dx$; (4) वॉलिस-प्रकार मान: $n = 2$ से $\\frac{\\pi}{4}$, $n = 3$ से $\\frac{2}{3}$, $n = 4$ से $\\frac{3\\pi}{16}$।"
+      }
+    }
+  ]
+}
