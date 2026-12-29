@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-28",
+  "questions": [
+    {
+      "id": "dd-2026-12-28-01",
+      "subject": "physics",
+      "chapter": "Semiconductor Electronics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Pure silicon is converted into an n-type semiconductor by doping it with a small amount of:",
+        "hi": "शुद्ध सिलिकॉन को अल्प मात्रा में किसके साथ अपमिश्रित करके n-प्रकार का अर्धचालक बनाया जाता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Boron", "hi": "बोरॉन"}},
+        {"id": "B", "text": {"en": "Phosphorus", "hi": "फ़ॉस्फ़ोरस"}},
+        {"id": "C", "text": {"en": "Aluminium", "hi": "ऐलुमिनियम"}},
+        {"id": "D", "text": {"en": "Gallium", "hi": "गैलियम"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Phosphorus is pentavalent (group 15). Four of its five valence electrons bond with neighbouring Si atoms; the fifth is loosely bound and becomes a free electron. Phosphorus is therefore a donor impurity and electrons are the majority carriers. B, Al and Ga are trivalent (group 13) — they create holes and give p-type material. Revision points: (1) n-type: donor level lies just below the conduction band; p-type: acceptor level just above the valence band; (2) a doped semiconductor is still electrically neutral overall; (3) mass-action law: $n_en_h = n_i^2$; (4) raising temperature increases the conductivity of a semiconductor, unlike a metal.",
+        "hi": "फ़ॉस्फ़ोरस पंचसंयोजी (वर्ग 15) है। इसके पाँच संयोजी इलेक्ट्रॉनों में से चार पड़ोसी Si परमाणुओं से आबंध बनाते हैं; पाँचवाँ शिथिल रूप से बँधा रहता है और मुक्त इलेक्ट्रॉन बन जाता है। अतः फ़ॉस्फ़ोरस दाता अशुद्धि है और इलेक्ट्रॉन बहुसंख्यक वाहक हैं। B, Al और Ga त्रिसंयोजी (वर्ग 13) हैं — ये होल बनाते हैं और p-प्रकार पदार्थ देते हैं। पुनरावृत्ति बिंदु: (1) n-प्रकार: दाता स्तर चालन बैंड के ठीक नीचे; p-प्रकार: ग्राही स्तर संयोजी बैंड के ठीक ऊपर; (2) अपमिश्रित अर्धचालक कुल मिलाकर विद्युत उदासीन ही रहता है; (3) द्रव्यमान-क्रिया नियम: $n_en_h = n_i^2$; (4) ताप बढ़ाने पर अर्धचालक की चालकता बढ़ती है, धातु के विपरीत।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-02",
+      "subject": "physics",
+      "chapter": "Moving Charges and Magnetism",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field perpendicular to the field and moves in a circle. The time period of its revolution is:",
+        "hi": "एक आवेशित कण एकसमान चुंबकीय क्षेत्र में क्षेत्र के लंबवत प्रवेश करता है और वृत्त में गति करता है। इसके परिक्रमण का आवर्तकाल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Independent of its speed", "hi": "उसकी चाल से स्वतंत्र"}},
+        {"id": "B", "text": {"en": "Proportional to its speed", "hi": "उसकी चाल के अनुक्रमानुपाती"}},
+        {"id": "C", "text": {"en": "Inversely proportional to its speed", "hi": "उसकी चाल के व्युत्क्रमानुपाती"}},
+        {"id": "D", "text": {"en": "Proportional to the square of its speed", "hi": "उसकी चाल के वर्ग के अनुक्रमानुपाती"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Magnetic force provides the centripetal force: $qvB = \\frac{mv^2}{r} \\Rightarrow r = \\frac{mv}{qB}$. Period $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$ — the $v$ cancels. A faster particle moves in a bigger circle but takes the same time. Revision points: (1) this speed-independence is the working principle of the cyclotron, where the AC frequency is fixed at $f = \\frac{qB}{2\\pi m}$; (2) the magnetic force does no work, so speed and KE stay constant; (3) $r = \\frac{p}{qB} = \\frac{\\sqrt{2mK}}{qB}$; (4) if the velocity has a component along $B$, the path becomes a helix with pitch $v_\\parallel T$.",
+        "hi": "चुंबकीय बल अभिकेंद्र बल प्रदान करता है: $qvB = \\frac{mv^2}{r} \\Rightarrow r = \\frac{mv}{qB}$। आवर्तकाल $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$ — $v$ कट जाता है। तेज़ कण बड़े वृत्त में चलता है परंतु समय उतना ही लेता है। पुनरावृत्ति बिंदु: (1) चाल से यह स्वतंत्रता साइक्लोट्रॉन का कार्य सिद्धांत है, जहाँ AC आवृत्ति $f = \\frac{qB}{2\\pi m}$ पर स्थिर रहती है; (2) चुंबकीय बल कार्य नहीं करता, अतः चाल और गतिज ऊर्जा नियत रहती हैं; (3) $r = \\frac{p}{qB} = \\frac{\\sqrt{2mK}}{qB}$; (4) यदि वेग का एक घटक $B$ के अनुदिश हो, तो पथ कुंडलिनी बन जाता है जिसका चूड़ी अंतराल $v_\\parallel T$ है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-03",
+      "subject": "physics",
+      "chapter": "Mechanical Properties of Fluids",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A tank standing on the ground is filled with water to a height of 10 m. A small hole is made in its side 5 m below the water surface. Find the horizontal distance (in m) from the tank at which the water jet first strikes the ground. (Take $g = 10$ m/s²)",
+        "hi": "भूमि पर रखी एक टंकी में 10 m ऊँचाई तक जल भरा है। इसकी दीवार में जल सतह से 5 m नीचे एक छोटा छिद्र किया जाता है। जल धारा टंकी से कितनी क्षैतिज दूरी (m में) पर पहली बार भूमि से टकराएगी? ($g = 10$ m/s² लें)"
+      },
+      "options": [],
+      "correctAnswer": 10,
+      "solution": {
+        "en": "Torricelli's law: efflux speed $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10$ m/s, horizontal. The hole is $10 - 5 = 5$ m above the ground, so the fall time is $t = \\sqrt{\\frac{2 \\times 5}{10}} = 1$ s. Range $= vt = 10$ m. In general, range $= 2\\sqrt{h(H - h)}$ $= 2\\sqrt{5 \\times 5} = 10$ m. Revision points: (1) range is maximum (equal to $H$) when the hole is at half the height — exactly this case; (2) holes at depths $h$ and $H - h$ give the same range; (3) Torricelli's speed equals the speed of free fall through height $h$ — it follows from Bernoulli's theorem; (4) Bernoulli's theorem is energy conservation per unit volume: $P + \\frac{1}{2}\\rho v^2 + \\rho gh$ = constant.",
+        "hi": "टॉरिसेली का नियम: बहिःस्राव चाल $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10$ m/s, क्षैतिज। छिद्र भूमि से $10 - 5 = 5$ m ऊपर है, अतः गिरने का समय $t = \\sqrt{\\frac{2 \\times 5}{10}} = 1$ s। परास $= vt = 10$ m। व्यापक रूप से परास $= 2\\sqrt{h(H - h)}$ $= 2\\sqrt{5 \\times 5} = 10$ m। पुनरावृत्ति बिंदु: (1) छिद्र आधी ऊँचाई पर होने पर परास अधिकतम ($H$ के बराबर) होता है — ठीक यही स्थिति; (2) गहराई $h$ और $H - h$ वाले छिद्र समान परास देते हैं; (3) टॉरिसेली चाल, ऊँचाई $h$ से मुक्त पतन की चाल के बराबर है — यह बर्नूली प्रमेय से निकलती है; (4) बर्नूली प्रमेय प्रति एकांक आयतन ऊर्जा संरक्षण है: $P + \\frac{1}{2}\\rho v^2 + \\rho gh$ = नियत।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-04",
+      "subject": "chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following species contains a coordinate (dative) covalent bond?",
+        "hi": "निम्नलिखित में से किस स्पीशीज़ में उपसहसंयोजक (दातृ) सहसंयोजी आबंध है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "CH₄", "hi": "CH₄"}},
+        {"id": "B", "text": {"en": "H₂O", "hi": "H₂O"}},
+        {"id": "C", "text": {"en": "NH₃", "hi": "NH₃"}},
+        {"id": "D", "text": {"en": "NH₄⁺", "hi": "NH₄⁺"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "NH₄⁺ forms when NH₃ donates its lone pair to H⁺, which has no electrons: H₃N: → H⁺. Both electrons of that N–H bond come from nitrogen — a coordinate bond. Once formed, all four N–H bonds are identical (tetrahedral, 109.5°), so you can't tell which one was dative. CH₄, H₂O and NH₃ have only ordinary covalent bonds. Revision points: (1) H₃O⁺ (H₂O + H⁺) and the BF₃·NH₃ adduct also contain coordinate bonds; (2) the donor needs a lone pair, the acceptor an empty orbital — the Lewis base/acid idea; (3) ligand-to-metal bonds in complexes like [Cu(NH₃)₄]²⁺ are coordinate bonds; (4) formal charge on N in NH₄⁺ is +1.",
+        "hi": "NH₄⁺ तब बनता है जब NH₃ अपना एकाकी युग्म H⁺ को देता है, जिसके पास कोई इलेक्ट्रॉन नहीं: H₃N: → H⁺। उस N–H आबंध के दोनों इलेक्ट्रॉन नाइट्रोजन से आते हैं — उपसहसंयोजक आबंध। बनने के बाद चारों N–H आबंध समान होते हैं (चतुष्फलकीय, 109.5°), अतः यह नहीं बताया जा सकता कि कौन-सा दातृ था। CH₄, H₂O और NH₃ में केवल सामान्य सहसंयोजी आबंध हैं। पुनरावृत्ति बिंदु: (1) H₃O⁺ (H₂O + H⁺) और BF₃·NH₃ योगज में भी उपसहसंयोजक आबंध हैं; (2) दाता को एकाकी युग्म, ग्राही को रिक्त कक्षक चाहिए — लूइस क्षारक/अम्ल विचार; (3) [Cu(NH₃)₄]²⁺ जैसे संकुलों में लिगैंड–धातु आबंध उपसहसंयोजक आबंध हैं; (4) NH₄⁺ में N पर औपचारिक आवेश +1 है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The number of geometrical isomers of the square planar complex [Pt(NH₃)₂Cl₂] is:",
+        "hi": "वर्ग समतलीय संकुल [Pt(NH₃)₂Cl₂] के ज्यामितीय समावयवों की संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2", "hi": "2"}},
+        {"id": "B", "text": {"en": "1", "hi": "1"}},
+        {"id": "C", "text": {"en": "3", "hi": "3"}},
+        {"id": "D", "text": {"en": "4", "hi": "4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "In a square planar MA₂B₂ complex, the two Cl ligands can be on adjacent corners (cis) or opposite corners (trans): 2 isomers. cis-[Pt(NH₃)₂Cl₂] is cisplatin, an anticancer drug; the trans form is inactive. Revision points: (1) a tetrahedral MA₂B₂ shows no geometrical isomerism — all positions are adjacent; (2) octahedral MA₄B₂ and MA₃B₃ each give 2 geometrical isomers (cis/trans and fac/mer); (3) square planar complexes rarely show optical isomerism because they have a mirror plane; (4) Pt(II) is d⁸ and strong-field — typical of square planar geometry (dsp²).",
+        "hi": "वर्ग समतलीय MA₂B₂ संकुल में दोनों Cl लिगैंड आसन्न कोनों (सिस) या विपरीत कोनों (ट्रांस) पर हो सकते हैं: 2 समावयव। cis-[Pt(NH₃)₂Cl₂] सिसप्लैटिन है, एक कैंसररोधी औषधि; ट्रांस रूप निष्क्रिय है। पुनरावृत्ति बिंदु: (1) चतुष्फलकीय MA₂B₂ ज्यामितीय समावयवता नहीं दर्शाता — सभी स्थितियाँ आसन्न हैं; (2) अष्टफलकीय MA₄B₂ और MA₃B₃ प्रत्येक 2 ज्यामितीय समावयव देते हैं (सिस/ट्रांस और फ़ैक/मेर); (3) वर्ग समतलीय संकुल शायद ही प्रकाशिक समावयवता दर्शाते हैं क्योंकि उनमें दर्पण तल होता है; (4) Pt(II) d⁸ और प्रबल क्षेत्र है — वर्ग समतलीय ज्यामिति (dsp²) का विशिष्ट उदाहरण।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-06",
+      "subject": "chemistry",
+      "chapter": "Solutions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "1.8 g of glucose (C₆H₁₂O₆, molar mass 180 g/mol) is dissolved in 100 g of water. Find the depression in freezing point (in K). ($K_f$ of water = 1.86 K kg mol⁻¹)",
+        "hi": "1.8 g ग्लूकोस (C₆H₁₂O₆, मोलर द्रव्यमान 180 g/mol) को 100 g जल में घोला जाता है। हिमांक में अवनमन (K में) ज्ञात कीजिए। (जल का $K_f$ = 1.86 K kg mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 0.186,
+      "solution": {
+        "en": "Moles of glucose $= \\frac{1.8}{180} = 0.01$ mol. Molality $m = \\frac{0.01}{0.1\\ \\text{kg}} = 0.1$ mol/kg. $\\Delta T_f = K_fm = 1.86 \\times 0.1 = 0.186$ K, so the solution freezes at about $-0.186$ °C. Revision points: (1) glucose is a non-electrolyte, $i = 1$; the same molality of NaCl would give about twice the depression ($i \\approx 2$); (2) molality (not molarity) is used because it doesn't change with temperature; (3) $\\Delta T_f$ lets us find molar mass: $M = \\frac{K_f \\times w \\times 1000}{\\Delta T_f \\times W}$; (4) this is why salt is spread on icy roads and ethylene glycol is added to car radiators.",
+        "hi": "ग्लूकोस के मोल $= \\frac{1.8}{180} = 0.01$ mol। मोललता $m = \\frac{0.01}{0.1\\ \\text{kg}} = 0.1$ mol/kg। $\\Delta T_f = K_fm = 1.86 \\times 0.1 = 0.186$ K, अतः विलयन लगभग $-0.186$ °C पर जमता है। पुनरावृत्ति बिंदु: (1) ग्लूकोस अवैद्युतअपघट्य है, $i = 1$; NaCl की समान मोललता लगभग दोगुना अवनमन देगी ($i \\approx 2$); (2) मोलरता के स्थान पर मोललता प्रयुक्त होती है क्योंकि यह ताप से नहीं बदलती; (3) $\\Delta T_f$ से मोलर द्रव्यमान ज्ञात कर सकते हैं: $M = \\frac{K_f \\times w \\times 1000}{\\Delta T_f \\times W}$; (4) इसीलिए बर्फ़ीली सड़कों पर नमक डाला जाता है और कार रेडिएटर में एथिलीन ग्लाइकॉल मिलाया जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-07",
+      "subject": "maths",
+      "chapter": "Sets",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In a universal set $U$, $n(U) = 50$, $n(A) = 30$, $n(B) = 25$ and $n(A \\cap B) = 10$. Then $n(A' \\cap B')$ is:",
+        "hi": "सार्वत्रिक समुच्चय $U$ में $n(U) = 50$, $n(A) = 30$, $n(B) = 25$ और $n(A \\cap B) = 10$ है। तब $n(A' \\cap B')$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "15", "hi": "15"}},
+        {"id": "B", "text": {"en": "10", "hi": "10"}},
+        {"id": "C", "text": {"en": "0", "hi": "0"}},
+        {"id": "D", "text": {"en": "5", "hi": "5"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "By De Morgan's law $A' \\cap B' = (A \\cup B)'$. $n(A \\cup B) = 30 + 25 - 10 = 45$, so $n(A' \\cap B') = 50 - 45 = 5$ — the elements in neither set. Revision points: (1) the other De Morgan law: $(A \\cap B)' = A' \\cup B'$, here $50 - 10 = 40$; (2) only $A$: $n(A) - n(A \\cap B) = 20$; only $B$: 15; (3) exactly one of the two: $20 + 15 = 35$; (4) a Venn diagram with four regions (20, 10, 15, 5) adds up to 50 ✓ — always check this way.",
+        "hi": "डी मॉर्गन नियम से $A' \\cap B' = (A \\cup B)'$। $n(A \\cup B) = 30 + 25 - 10 = 45$, अतः $n(A' \\cap B') = 50 - 45 = 5$ — वे अवयव जो किसी भी समुच्चय में नहीं हैं। पुनरावृत्ति बिंदु: (1) दूसरा डी मॉर्गन नियम: $(A \\cap B)' = A' \\cup B'$, यहाँ $50 - 10 = 40$; (2) केवल $A$: $n(A) - n(A \\cap B) = 20$; केवल $B$: 15; (3) दोनों में से ठीक एक: $20 + 15 = 35$; (4) चार क्षेत्रों (20, 10, 15, 5) वाला वेन आरेख 50 देता है ✓ — सदैव ऐसे जाँचें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-08",
+      "subject": "maths",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $(1 + i)^4$ is:",
+        "hi": "$(1 + i)^4$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4", "hi": "4"}},
+        {"id": "B", "text": {"en": "−4", "hi": "−4"}},
+        {"id": "C", "text": {"en": "4i", "hi": "4i"}},
+        {"id": "D", "text": {"en": "−4i", "hi": "−4i"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$(1 + i)^2 = 1 + 2i + i^2 = 2i$, so $(1 + i)^4 = (2i)^2 = 4i^2 = -4$. Polar check: $1 + i = \\sqrt{2}\\,e^{i\\pi/4}$, so $(1 + i)^4 = 4e^{i\\pi} = -4$ ✓. Revision points: (1) $(1 - i)^2 = -2i$ and $\\frac{1 + i}{1 - i} = i$; (2) powers of $i$ repeat with period 4: $i, -1, -i, 1$; (3) De Moivre: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$; (4) $(1 + i)^8 = 16$ — a quick way to see large powers.",
+        "hi": "$(1 + i)^2 = 1 + 2i + i^2 = 2i$, अतः $(1 + i)^4 = (2i)^2 = 4i^2 = -4$। ध्रुवीय जाँच: $1 + i = \\sqrt{2}\\,e^{i\\pi/4}$, अतः $(1 + i)^4 = 4e^{i\\pi} = -4$ ✓। पुनरावृत्ति बिंदु: (1) $(1 - i)^2 = -2i$ और $\\frac{1 + i}{1 - i} = i$; (2) $i$ की घातें 4 के आवर्त से दोहराती हैं: $i, -1, -i, 1$; (3) द-मुआव्र: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$; (4) $(1 + i)^8 = 16$ — बड़ी घातें देखने का त्वरित तरीका।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-09",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The angle between the vectors $\\vec{a} = \\hat{i} + \\hat{j}$ and $\\vec{b} = \\hat{j} + \\hat{k}$ is:",
+        "hi": "सदिशों $\\vec{a} = \\hat{i} + \\hat{j}$ और $\\vec{b} = \\hat{j} + \\hat{k}$ के बीच का कोण है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "π/6", "hi": "π/6"}},
+        {"id": "B", "text": {"en": "π/4", "hi": "π/4"}},
+        {"id": "C", "text": {"en": "π/3", "hi": "π/3"}},
+        {"id": "D", "text": {"en": "π/2", "hi": "π/2"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$\\vec{a} \\cdot \\vec{b} = 0 + 1 + 0 = 1$ and $|\\vec{a}| = |\\vec{b}| = \\sqrt{2}$. So $\\cos\\theta = \\frac{1}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2}$, giving $\\theta = \\frac{\\pi}{3}$. Revision points: (1) $\\vec{a} \\perp \\vec{b} \\iff \\vec{a} \\cdot \\vec{b} = 0$; (2) projection of $\\vec{a}$ on $\\vec{b}$ $= \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|} = \\frac{1}{\\sqrt{2}}$; (3) $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$ gives the area of the parallelogram ($\\sqrt{3}$ here); (4) these two vectors are face diagonals of a unit cube, and adjacent face diagonals always meet at 60°.",
+        "hi": "$\\vec{a} \\cdot \\vec{b} = 0 + 1 + 0 = 1$ और $|\\vec{a}| = |\\vec{b}| = \\sqrt{2}$। अतः $\\cos\\theta = \\frac{1}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2}$, जिससे $\\theta = \\frac{\\pi}{3}$। पुनरावृत्ति बिंदु: (1) $\\vec{a} \\perp \\vec{b} \\iff \\vec{a} \\cdot \\vec{b} = 0$; (2) $\\vec{a}$ का $\\vec{b}$ पर प्रक्षेप $= \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|} = \\frac{1}{\\sqrt{2}}$; (3) $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$ समांतर चतुर्भुज का क्षेत्रफल देता है (यहाँ $\\sqrt{3}$); (4) ये दोनों सदिश एकक घन के फलक विकर्ण हैं, और आसन्न फलक विकर्ण सदैव 60° पर मिलते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-28-10",
+      "subject": "maths",
+      "chapter": "Three Dimensional Geometry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the perpendicular distance of the point $(1, 1, 1)$ from the plane $x + 2y + 2z + 4 = 0$.",
+        "hi": "बिंदु $(1, 1, 1)$ की समतल $x + 2y + 2z + 4 = 0$ से लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 3,
+      "solution": {
+        "en": "Distance $= \\frac{|ax_1 + by_1 + cz_1 + d|}{\\sqrt{a^2 + b^2 + c^2}} = \\frac{|1 + 2 + 2 + 4|}{\\sqrt{1 + 4 + 4}} = \\frac{9}{3} = 3$. Revision points: (1) the normal vector of the plane is $\\hat{i} + 2\\hat{j} + 2\\hat{k}$, read straight from the coefficients; (2) the foot of the perpendicular is $(1, 1, 1) - 1 \\cdot (1, 2, 2) = (0, -1, -1)$ — check: $0 - 2 - 2 + 4 = 0$ ✓; (3) distance between parallel planes $ax + by + cz + d_1 = 0$ and $ax + by + cz + d_2 = 0$ is $\\frac{|d_1 - d_2|}{\\sqrt{a^2 + b^2 + c^2}}$; (4) distance of the origin from this plane is $\\frac{4}{3}$.",
+        "hi": "दूरी $= \\frac{|ax_1 + by_1 + cz_1 + d|}{\\sqrt{a^2 + b^2 + c^2}} = \\frac{|1 + 2 + 2 + 4|}{\\sqrt{1 + 4 + 4}} = \\frac{9}{3} = 3$। पुनरावृत्ति बिंदु: (1) समतल का अभिलंब सदिश $\\hat{i} + 2\\hat{j} + 2\\hat{k}$ है, सीधे गुणांकों से; (2) लंब का पाद $(1, 1, 1) - 1 \\cdot (1, 2, 2) = (0, -1, -1)$ है — जाँच: $0 - 2 - 2 + 4 = 0$ ✓; (3) समांतर समतलों $ax + by + cz + d_1 = 0$ और $ax + by + cz + d_2 = 0$ के बीच की दूरी $\\frac{|d_1 - d_2|}{\\sqrt{a^2 + b^2 + c^2}}$ है; (4) इस समतल की मूल बिंदु से दूरी $\\frac{4}{3}$ है।"
+      }
+    }
+  ]
+}

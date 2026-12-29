@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-29",
+  "questions": [
+    {
+      "id": "dd-2026-12-29-01",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "In simple harmonic motion, the phase difference between the velocity and the displacement of the particle is:",
+        "hi": "सरल आवर्त गति में कण के वेग और विस्थापन के बीच कलांतर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "π/2", "hi": "π/2"}},
+        {"id": "B", "text": {"en": "0", "hi": "0"}},
+        {"id": "C", "text": {"en": "π", "hi": "π"}},
+        {"id": "D", "text": {"en": "π/4", "hi": "π/4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "If $x = A\\sin\\omega t$, then $v = \\frac{dx}{dt} = A\\omega\\cos\\omega t = A\\omega\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$. Velocity leads displacement by $\\frac{\\pi}{2}$: it is maximum at the mean position (where $x = 0$) and zero at the extremes. Revision points: (1) acceleration $a = -\\omega^2x$ is $\\pi$ out of phase with displacement and leads velocity by $\\frac{\\pi}{2}$; (2) $v = \\omega\\sqrt{A^2 - x^2}$; (3) the $v$–$x$ graph is an ellipse; (4) KE and PE each oscillate at twice the SHM frequency.",
+        "hi": "यदि $x = A\\sin\\omega t$, तो $v = \\frac{dx}{dt} = A\\omega\\cos\\omega t = A\\omega\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$। वेग विस्थापन से $\\frac{\\pi}{2}$ आगे है: यह माध्य स्थिति ($x = 0$) पर अधिकतम और चरम स्थितियों पर शून्य है। पुनरावृत्ति बिंदु: (1) त्वरण $a = -\\omega^2x$ विस्थापन से $\\pi$ कलांतर में है और वेग से $\\frac{\\pi}{2}$ आगे है; (2) $v = \\omega\\sqrt{A^2 - x^2}$; (3) $v$–$x$ ग्राफ़ दीर्घवृत्त है; (4) गतिज और स्थितिज ऊर्जा प्रत्येक SHM की दोगुनी आवृत्ति से दोलन करती हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-02",
+      "subject": "physics",
+      "chapter": "Atoms",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The energy required to remove the electron from a hydrogen atom in its first excited state is:",
+        "hi": "हाइड्रोजन परमाणु की प्रथम उत्तेजित अवस्था से इलेक्ट्रॉन को निकालने के लिए आवश्यक ऊर्जा है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "13.6 eV", "hi": "13.6 eV"}},
+        {"id": "B", "text": {"en": "3.4 eV", "hi": "3.4 eV"}},
+        {"id": "C", "text": {"en": "10.2 eV", "hi": "10.2 eV"}},
+        {"id": "D", "text": {"en": "1.51 eV", "hi": "1.51 eV"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Bohr energy $E_n = -\\frac{13.6}{n^2}$ eV. The first excited state is $n = 2$ (not $n = 1$): $E_2 = -\\frac{13.6}{4} = -3.4$ eV. Removing the electron means taking it to $E = 0$, which needs 3.4 eV. Revision points: (1) 13.6 eV is the ionisation energy from the ground state; (2) 10.2 eV is the energy to excite from $n = 1$ to $n = 2$ (first Lyman line, 122 nm); (3) 1.51 eV $= |E_3|$; (4) in the $n$th orbit KE $= +\\frac{13.6}{n^2}$ eV and PE $= -2 \\times$ KE, so total $= -$KE.",
+        "hi": "बोर ऊर्जा $E_n = -\\frac{13.6}{n^2}$ eV। प्रथम उत्तेजित अवस्था $n = 2$ है ($n = 1$ नहीं): $E_2 = -\\frac{13.6}{4} = -3.4$ eV। इलेक्ट्रॉन को निकालने का अर्थ है उसे $E = 0$ तक ले जाना, जिसके लिए 3.4 eV चाहिए। पुनरावृत्ति बिंदु: (1) 13.6 eV मूल अवस्था से आयनन ऊर्जा है; (2) 10.2 eV, $n = 1$ से $n = 2$ तक उत्तेजन की ऊर्जा है (प्रथम लाइमन रेखा, 122 nm); (3) 1.51 eV $= |E_3|$; (4) $n$वीं कक्षा में गतिज ऊर्जा $= +\\frac{13.6}{n^2}$ eV और स्थितिज ऊर्जा $= -2 \\times$ गतिज ऊर्जा, अतः कुल $= -$गतिज ऊर्जा।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-03",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A convex lens forms a real image of an object on a screen. The image is 3 times the size of the object, and the distance between the object and the screen is 80 cm. Find the focal length of the lens (in cm).",
+        "hi": "एक उत्तल लेंस किसी वस्तु का वास्तविक प्रतिबिंब परदे पर बनाता है। प्रतिबिंब वस्तु के आकार का 3 गुना है, और वस्तु तथा परदे के बीच की दूरी 80 cm है। लेंस की फ़ोकस दूरी (cm में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 15,
+      "solution": {
+        "en": "For a real image, $|v| = 3|u|$ and $|u| + |v| = 80$, so $|u| = 20$ cm and $v = +60$ cm. With $u = -20$ cm: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} = \\frac{1}{60} + \\frac{1}{20} = \\frac{4}{60}$, giving $f = 15$ cm. Revision points: (1) a real image on a screen means magnification is negative: $m = \\frac{v}{u} = -3$; (2) a real image is possible only if object–screen distance $D \\geq 4f$ (here $80 \\geq 60$ ✓); (3) displacement method: for $D > 4f$ there are two lens positions giving sharp images, and $f = \\frac{D^2 - d^2}{4D}$; (4) lens power $P = \\frac{100}{15} \\approx 6.67$ D.",
+        "hi": "वास्तविक प्रतिबिंब के लिए $|v| = 3|u|$ और $|u| + |v| = 80$, अतः $|u| = 20$ cm और $v = +60$ cm। $u = -20$ cm के साथ: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} = \\frac{1}{60} + \\frac{1}{20} = \\frac{4}{60}$, जिससे $f = 15$ cm। पुनरावृत्ति बिंदु: (1) परदे पर वास्तविक प्रतिबिंब का अर्थ है आवर्धन ऋणात्मक: $m = \\frac{v}{u} = -3$; (2) वास्तविक प्रतिबिंब तभी संभव है जब वस्तु–परदा दूरी $D \\geq 4f$ (यहाँ $80 \\geq 60$ ✓); (3) विस्थापन विधि: $D > 4f$ के लिए लेंस की दो स्थितियाँ स्पष्ट प्रतिबिंब देती हैं, और $f = \\frac{D^2 - d^2}{4D}$; (4) लेंस क्षमता $P = \\frac{100}{15} \\approx 6.67$ D।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-04",
+      "subject": "chemistry",
+      "chapter": "Classification of Elements and Periodicity in Properties",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The element with atomic number 117 (tennessine) is placed in the periodic table in:",
+        "hi": "परमाणु क्रमांक 117 वाला तत्व (टेनेसीन) आवर्त सारणी में कहाँ स्थित है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Group 7, period 17", "hi": "वर्ग 7, आवर्त 17"}},
+        {"id": "B", "text": {"en": "Group 15, period 7", "hi": "वर्ग 15, आवर्त 7"}},
+        {"id": "C", "text": {"en": "Group 17, period 7", "hi": "वर्ग 17, आवर्त 7"}},
+        {"id": "D", "text": {"en": "Group 17, period 6", "hi": "वर्ग 17, आवर्त 6"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Period 7 begins after radon (Z = 86): elements 87–112 fill the 7s, 5f and 6d subshells, and 113–118 fill 7p. Z = 117 is the fifth 7p element: $7s^27p^5$ outer configuration, like the halogens, so group 17, period 7, just before oganesson (118, group 18). Revision points: (1) for the p-block, group = 10 + number of valence (ns + np) electrons ($10 + 2 + 5 = 17$); (2) period = highest principal quantum number (7); (3) IUPAC temporary name for 117 was ununseptium (Uus) — 1 = un, 7 = sept; (4) superheavy elements are made in accelerators and decay in fractions of a second.",
+        "hi": "आवर्त 7 रेडॉन (Z = 86) के बाद शुरू होता है: तत्व 87–112 से 7s, 5f और 6d उपकोश भरते हैं, और 113–118 से 7p भरता है। Z = 117 पाँचवाँ 7p तत्व है: बाह्य विन्यास $7s^27p^5$, हैलोजेनों जैसा, अतः वर्ग 17, आवर्त 7, ओगानेसन (118, वर्ग 18) से ठीक पहले। पुनरावृत्ति बिंदु: (1) p-ब्लॉक के लिए वर्ग = 10 + संयोजी (ns + np) इलेक्ट्रॉनों की संख्या ($10 + 2 + 5 = 17$); (2) आवर्त = उच्चतम मुख्य क्वांटम संख्या (7); (3) 117 का IUPAC अस्थायी नाम अनअनसेप्टियम (Uus) था — 1 = un, 7 = sept; (4) अतिभारी तत्व त्वरकों में बनाए जाते हैं और सेकंड के अंशों में क्षयित हो जाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-05",
+      "subject": "chemistry",
+      "chapter": "Hydrocarbons",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The major product when propene reacts with HBr in the presence of benzoyl peroxide is:",
+        "hi": "बेन्ज़ॉयल परॉक्साइड की उपस्थिति में प्रोपीन की HBr से अभिक्रिया का मुख्य उत्पाद है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2-Bromopropane", "hi": "2-ब्रोमोप्रोपेन"}},
+        {"id": "B", "text": {"en": "1,2-Dibromopropane", "hi": "1,2-डाइब्रोमोप्रोपेन"}},
+        {"id": "C", "text": {"en": "Propan-2-ol", "hi": "प्रोपेन-2-ऑल"}},
+        {"id": "D", "text": {"en": "1-Bromopropane", "hi": "1-ब्रोमोप्रोपेन"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Peroxide starts a free-radical chain. Br• adds to the terminal CH₂ to form the more stable secondary radical CH₃–ĊH–CH₂Br, which then takes H from HBr. The product is 1-bromopropane: anti-Markovnikov addition (Kharasch or peroxide effect). Without peroxide the ionic route through the 2° carbocation gives 2-bromopropane (Markovnikov). Revision points: (1) the peroxide effect works only with HBr — not HCl (H–Cl bond too strong) or HI (I• combines with itself); (2) radical stability: 3° > 2° > 1°, the same order as carbocations; (3) hydroboration–oxidation also gives anti-Markovnikov alcohols; (4) 1,2-dibromopropane would need Br₂, not HBr.",
+        "hi": "परॉक्साइड मुक्त-मूलक शृंखला आरंभ करता है। Br• अंतस्थ CH₂ से जुड़कर अधिक स्थायी द्वितीयक मूलक CH₃–ĊH–CH₂Br बनाता है, जो फिर HBr से H लेता है। उत्पाद 1-ब्रोमोप्रोपेन है: प्रति-मार्कोनीकॉफ़ योग (खराश या परॉक्साइड प्रभाव)। परॉक्साइड के बिना 2° कार्बधनायन से होकर आयनिक मार्ग 2-ब्रोमोप्रोपेन देता है (मार्कोनीकॉफ़)। पुनरावृत्ति बिंदु: (1) परॉक्साइड प्रभाव केवल HBr के साथ होता है — HCl (H–Cl आबंध बहुत प्रबल) या HI (I• आपस में जुड़ जाता है) के साथ नहीं; (2) मूलक स्थायित्व: 3° > 2° > 1°, कार्बधनायनों जैसा क्रम; (3) हाइड्रोबोरेशन–ऑक्सीकरण भी प्रति-मार्कोनीकॉफ़ ऐल्कोहॉल देता है; (4) 1,2-डाइब्रोमोप्रोपेन के लिए Br₂ चाहिए, HBr नहीं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-06",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For the Daniell cell Zn | Zn²⁺ (1 M) || Cu²⁺ (1 M) | Cu, $E^\\circ_{\\text{cell}} = 1.10$ V. Find the magnitude of the standard Gibbs energy change (in kJ/mol) of the cell reaction. ($F = 96500$ C mol⁻¹)",
+        "hi": "डेनियल सेल Zn | Zn²⁺ (1 M) || Cu²⁺ (1 M) | Cu के लिए $E^\\circ_{\\text{cell}} = 1.10$ V है। सेल अभिक्रिया के मानक गिब्ज़ ऊर्जा परिवर्तन का परिमाण (kJ/mol में) ज्ञात कीजिए। ($F = 96500$ C mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 212.3,
+      "solution": {
+        "en": "Cell reaction: Zn + Cu²⁺ → Zn²⁺ + Cu, with $n = 2$ electrons. $\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96500 \\times 1.10 = -212300$ J/mol $= -212.3$ kJ/mol; magnitude 212.3. Revision points: (1) negative $\\Delta G^\\circ$ and positive $E^\\circ$ both mean the reaction is spontaneous; (2) $\\Delta G^\\circ = -RT\\ln K$, so $\\log K = \\frac{nE^\\circ}{0.059} \\approx 37.3$ — the reaction goes essentially to completion; (3) $E^\\circ$ is intensive (doesn't change if the equation is doubled) but $\\Delta G^\\circ$ is extensive; (4) Nernst equation at 298 K: $E = E^\\circ - \\frac{0.059}{n}\\log\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$.",
+        "hi": "सेल अभिक्रिया: Zn + Cu²⁺ → Zn²⁺ + Cu, $n = 2$ इलेक्ट्रॉन। $\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96500 \\times 1.10 = -212300$ J/mol $= -212.3$ kJ/mol; परिमाण 212.3। पुनरावृत्ति बिंदु: (1) ऋणात्मक $\\Delta G^\\circ$ और धनात्मक $E^\\circ$ दोनों का अर्थ है अभिक्रिया स्वतः प्रवर्तित है; (2) $\\Delta G^\\circ = -RT\\ln K$, अतः $\\log K = \\frac{nE^\\circ}{0.059} \\approx 37.3$ — अभिक्रिया लगभग पूर्ण होती है; (3) $E^\\circ$ गहन गुण है (समीकरण दोगुना करने पर नहीं बदलता) परंतु $\\Delta G^\\circ$ विस्तीर्ण है; (4) 298 K पर नेर्न्स्ट समीकरण: $E = E^\\circ - \\frac{0.059}{n}\\log\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-07",
+      "subject": "maths",
+      "chapter": "Trigonometric Functions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ lies in the second quadrant, then $\\tan\\theta$ is:",
+        "hi": "यदि $\\sin\\theta = \\frac{3}{5}$ है और $\\theta$ द्वितीय चतुर्थांश में है, तो $\\tan\\theta$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "3/4", "hi": "3/4"}},
+        {"id": "B", "text": {"en": "−4/3", "hi": "−4/3"}},
+        {"id": "C", "text": {"en": "−3/4", "hi": "−3/4"}},
+        {"id": "D", "text": {"en": "4/3", "hi": "4/3"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$\\cos^2\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$, so $\\cos\\theta = \\pm\\frac{4}{5}$. In the second quadrant cosine is negative: $\\cos\\theta = -\\frac{4}{5}$. Hence $\\tan\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$. Revision points: (1) ASTC rule: All positive in I, Sine in II, Tan in III, Cos in IV; (2) the 3-4-5 triangle gives the size, the quadrant gives the sign; (3) here $\\sec\\theta = -\\frac{5}{4}$ and $\\cot\\theta = -\\frac{4}{3}$; (4) $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta = -\\frac{24}{25}$.",
+        "hi": "$\\cos^2\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$, अतः $\\cos\\theta = \\pm\\frac{4}{5}$। द्वितीय चतुर्थांश में cosine ऋणात्मक है: $\\cos\\theta = -\\frac{4}{5}$। अतः $\\tan\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$। पुनरावृत्ति बिंदु: (1) ASTC नियम: I में सभी धनात्मक, II में sine, III में tan, IV में cos; (2) 3-4-5 त्रिभुज परिमाण देता है, चतुर्थांश चिह्न देता है; (3) यहाँ $\\sec\\theta = -\\frac{5}{4}$ और $\\cot\\theta = -\\frac{4}{3}$; (4) $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta = -\\frac{24}{25}$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-08",
+      "subject": "maths",
+      "chapter": "Limits and Derivatives",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The value of $\\lim_{x \\to 0}\\frac{\\sin 5x}{\\tan 3x}$ is:",
+        "hi": "$\\lim_{x \\to 0}\\frac{\\sin 5x}{\\tan 3x}$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "5/3", "hi": "5/3"}},
+        {"id": "B", "text": {"en": "3/5", "hi": "3/5"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "15", "hi": "15"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Write $\\frac{\\sin 5x}{\\tan 3x} = \\frac{\\sin 5x}{5x} \\cdot \\frac{3x}{\\tan 3x} \\cdot \\frac{5x}{3x}$. As $x \\to 0$ the first two factors tend to 1, leaving $\\frac{5}{3}$. Revision points: (1) standard limits $\\lim_{x \\to 0}\\frac{\\sin x}{x} = \\lim_{x \\to 0}\\frac{\\tan x}{x} = 1$, with $x$ in radians; (2) shortcut: near 0, $\\sin ax \\approx ax$ and $\\tan bx \\approx bx$, so the limit is $\\frac{a}{b}$; (3) L'Hôpital gives the same: $\\frac{5\\cos 5x}{3\\sec^2 3x} \\to \\frac{5}{3}$; (4) $\\lim_{x \\to 0}\\frac{\\sin x^\\circ}{x} = \\frac{\\pi}{180}$ — degrees change the answer.",
+        "hi": "$\\frac{\\sin 5x}{\\tan 3x} = \\frac{\\sin 5x}{5x} \\cdot \\frac{3x}{\\tan 3x} \\cdot \\frac{5x}{3x}$ लिखें। $x \\to 0$ पर पहले दो गुणनखंड 1 की ओर जाते हैं, शेष $\\frac{5}{3}$। पुनरावृत्ति बिंदु: (1) मानक सीमाएँ $\\lim_{x \\to 0}\\frac{\\sin x}{x} = \\lim_{x \\to 0}\\frac{\\tan x}{x} = 1$, $x$ रेडियन में; (2) शॉर्टकट: 0 के निकट $\\sin ax \\approx ax$ और $\\tan bx \\approx bx$, अतः सीमा $\\frac{a}{b}$; (3) लोपिताल से भी यही: $\\frac{5\\cos 5x}{3\\sec^2 3x} \\to \\frac{5}{3}$; (4) $\\lim_{x \\to 0}\\frac{\\sin x^\\circ}{x} = \\frac{\\pi}{180}$ — अंश में लेने पर उत्तर बदल जाता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-09",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If the points $(2, k)$, $(4, 6)$ and $(6, 10)$ are collinear, then the value of $k$ is:",
+        "hi": "यदि बिंदु $(2, k)$, $(4, 6)$ और $(6, 10)$ संरेख हैं, तो $k$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4", "hi": "4"}},
+        {"id": "B", "text": {"en": "2", "hi": "2"}},
+        {"id": "C", "text": {"en": "3", "hi": "3"}},
+        {"id": "D", "text": {"en": "−2", "hi": "−2"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Collinear points enclose zero area: $\\begin{vmatrix} 2 & k & 1 \\\\ 4 & 6 & 1 \\\\ 6 & 10 & 1 \\end{vmatrix} = 2(6 - 10) - k(4 - 6) + (40 - 36) = 2k - 4 = 0$, so $k = 2$. Check by slopes: $(4, 6)$ to $(6, 10)$ has slope 2, and $(2, 2)$ to $(4, 6)$ also has slope 2 ✓. Revision points: (1) area of a triangle $= \\frac{1}{2}|\\Delta|$ with the same determinant; (2) take the absolute value — the determinant's sign depends on vertex order; (3) the equation of the line through two points is $\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} = 0$ — here $y = 2x - 2$; (4) if the area is given as $A$, solve $\\Delta = \\pm 2A$ — two values of $k$.",
+        "hi": "संरेख बिंदु शून्य क्षेत्रफल घेरते हैं: $\\begin{vmatrix} 2 & k & 1 \\\\ 4 & 6 & 1 \\\\ 6 & 10 & 1 \\end{vmatrix} = 2(6 - 10) - k(4 - 6) + (40 - 36) = 2k - 4 = 0$, अतः $k = 2$। ढालों से जाँच: $(4, 6)$ से $(6, 10)$ का ढाल 2, और $(2, 2)$ से $(4, 6)$ का ढाल भी 2 ✓। पुनरावृत्ति बिंदु: (1) त्रिभुज का क्षेत्रफल $= \\frac{1}{2}|\\Delta|$, इसी सारणिक से; (2) निरपेक्ष मान लें — सारणिक का चिह्न शीर्षों के क्रम पर निर्भर करता है; (3) दो बिंदुओं से होकर जाने वाली रेखा का समीकरण $\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} = 0$ है — यहाँ $y = 2x - 2$; (4) यदि क्षेत्रफल $A$ दिया हो, तो $\\Delta = \\pm 2A$ हल करें — $k$ के दो मान।"
+      }
+    },
+    {
+      "id": "dd-2026-12-29-10",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A fair die is thrown 3 times. If $p$ is the probability of getting a six at least once, find $216p$.",
+        "hi": "एक अनभिनत पासा 3 बार फेंका जाता है। यदि $p$ कम से कम एक बार छक्का आने की प्रायिकता है, तो $216p$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 91,
+      "solution": {
+        "en": "Use the complement: P(no six in 3 throws) $= \\left(\\frac{5}{6}\\right)^3 = \\frac{125}{216}$. So $p = 1 - \\frac{125}{216} = \\frac{91}{216}$ and $216p = 91$. Revision points: (1) 'at least one' problems are almost always easiest through the complement; (2) a common error is adding $\\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} = \\frac{1}{2}$ — wrong, because the events are not mutually exclusive; (3) exactly one six: ${}^3C_1 \\cdot \\frac{1}{6} \\cdot \\left(\\frac{5}{6}\\right)^2 = \\frac{75}{216}$ (binomial); (4) the smallest $n$ with P(at least one six) $> \\frac{1}{2}$ is $n = 4$, since $\\left(\\frac{5}{6}\\right)^4 \\approx 0.482$.",
+        "hi": "पूरक का प्रयोग करें: P(3 फेंकों में कोई छक्का नहीं) $= \\left(\\frac{5}{6}\\right)^3 = \\frac{125}{216}$। अतः $p = 1 - \\frac{125}{216} = \\frac{91}{216}$ और $216p = 91$। पुनरावृत्ति बिंदु: (1) 'कम से कम एक' वाले प्रश्न लगभग सदैव पूरक से सबसे आसान होते हैं; (2) सामान्य त्रुटि $\\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} = \\frac{1}{2}$ जोड़ना है — गलत, क्योंकि घटनाएँ परस्पर अपवर्जी नहीं हैं; (3) ठीक एक छक्का: ${}^3C_1 \\cdot \\frac{1}{6} \\cdot \\left(\\frac{5}{6}\\right)^2 = \\frac{75}{216}$ (द्विपद); (4) सबसे छोटा $n$ जिसके लिए P(कम से कम एक छक्का) $> \\frac{1}{2}$, $n = 4$ है, क्योंकि $\\left(\\frac{5}{6}\\right)^4 \\approx 0.482$।"
+      }
+    }
+  ]
+}
