@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-30",
+  "questions": [
+    {
+      "id": "dd-2026-12-30-01",
+      "subject": "physics",
+      "chapter": "Electric Charges and Fields",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Two identical small metal spheres carry charges $+8\\,\\mu$C and $-2\\,\\mu$C and attract each other with force $F$. They are touched together and then put back at the same separation. The new force is:",
+        "hi": "दो सर्वसम छोटे धातु गोलों पर $+8\\,\\mu$C और $-2\\,\\mu$C आवेश हैं और वे एक-दूसरे को बल $F$ से आकर्षित करते हैं। उन्हें आपस में स्पर्श कराकर फिर उसी दूरी पर रख दिया जाता है। नया बल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "9F/16, attractive", "hi": "9F/16, आकर्षी"}},
+        {"id": "B", "text": {"en": "F, repulsive", "hi": "F, प्रतिकर्षी"}},
+        {"id": "C", "text": {"en": "9F/16, repulsive", "hi": "9F/16, प्रतिकर्षी"}},
+        {"id": "D", "text": {"en": "Zero", "hi": "शून्य"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "On touching, the total charge $+8 - 2 = +6\\,\\mu$C is shared equally (identical spheres), so each gets $+3\\,\\mu$C. By Coulomb's law $F \\propto |q_1q_2|$: before $8 \\times 2 = 16$, after $3 \\times 3 = 9$. New force $= \\frac{9}{16}F$, and since both are now positive it is repulsive. Revision points: (1) charge is conserved — the total stays $+6\\,\\mu$C; (2) unequal spheres share charge in the ratio of their radii (equal potentials), not equally; (3) if the charges were $+q$ and $-q$, the force after touching would be zero; (4) Coulomb force $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^2}$, reduced $K$ times in a medium of dielectric constant $K$.",
+        "hi": "स्पर्श कराने पर कुल आवेश $+8 - 2 = +6\\,\\mu$C बराबर बँट जाता है (सर्वसम गोले), अतः प्रत्येक को $+3\\,\\mu$C मिलता है। कूलॉम नियम से $F \\propto |q_1q_2|$: पहले $8 \\times 2 = 16$, बाद में $3 \\times 3 = 9$। नया बल $= \\frac{9}{16}F$, और अब दोनों धनात्मक हैं, अतः प्रतिकर्षी। पुनरावृत्ति बिंदु: (1) आवेश संरक्षित है — कुल $+6\\,\\mu$C ही रहता है; (2) असमान गोले आवेश को त्रिज्याओं के अनुपात में बाँटते हैं (समान विभव), बराबर नहीं; (3) यदि आवेश $+q$ और $-q$ होते, तो स्पर्श के बाद बल शून्य होता; (4) कूलॉम बल $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^2}$, परावैद्युतांक $K$ वाले माध्यम में $K$ गुना कम।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-02",
+      "subject": "physics",
+      "chapter": "Wave Optics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A Young's double-slit set-up gives fringe width $\\beta$ in air. If the entire apparatus is immersed in water (refractive index $\\frac{4}{3}$), the fringe width becomes:",
+        "hi": "यंग के द्वि-झिरी प्रयोग की व्यवस्था वायु में फ्रिंज चौड़ाई $\\beta$ देती है। यदि पूरा उपकरण जल (अपवर्तनांक $\\frac{4}{3}$) में डुबो दिया जाए, तो फ्रिंज चौड़ाई हो जाती है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "4β/3", "hi": "4β/3"}},
+        {"id": "B", "text": {"en": "β", "hi": "β"}},
+        {"id": "C", "text": {"en": "9β/16", "hi": "9β/16"}},
+        {"id": "D", "text": {"en": "3β/4", "hi": "3β/4"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Fringe width $\\beta = \\frac{\\lambda D}{d}$. In water the frequency stays the same but the wavelength becomes $\\lambda' = \\frac{\\lambda}{n} = \\frac{3\\lambda}{4}$. With $D$ and $d$ unchanged, $\\beta' = \\frac{3\\beta}{4}$ — fringes get closer together. Revision points: (1) frequency is set by the source and never changes on entering a new medium; speed and wavelength both fall by the factor $n$; (2) putting a thin glass sheet (thickness $t$) in front of one slit shifts the whole pattern by $\\frac{(\\mu - 1)tD}{d}$ without changing $\\beta$; (3) angular fringe width $\\frac{\\lambda}{d}$ also reduces by $n$; (4) the central fringe is bright because the path difference there is zero.",
+        "hi": "फ्रिंज चौड़ाई $\\beta = \\frac{\\lambda D}{d}$। जल में आवृत्ति वही रहती है परंतु तरंगदैर्ध्य $\\lambda' = \\frac{\\lambda}{n} = \\frac{3\\lambda}{4}$ हो जाती है। $D$ और $d$ अपरिवर्तित रहने पर $\\beta' = \\frac{3\\beta}{4}$ — फ्रिंजें पास-पास आ जाती हैं। पुनरावृत्ति बिंदु: (1) आवृत्ति स्रोत द्वारा तय होती है और नए माध्यम में जाने पर कभी नहीं बदलती; चाल और तरंगदैर्ध्य दोनों $n$ गुना घटती हैं; (2) एक झिरी के सामने पतली काँच की परत (मोटाई $t$) रखने से पूरा पैटर्न $\\frac{(\\mu - 1)tD}{d}$ खिसक जाता है, $\\beta$ नहीं बदलता; (3) कोणीय फ्रिंज चौड़ाई $\\frac{\\lambda}{d}$ भी $n$ गुना घटती है; (4) केंद्रीय फ्रिंज दीप्त होती है क्योंकि वहाँ पथांतर शून्य है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-03",
+      "subject": "physics",
+      "chapter": "Laws of Motion",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Three blocks of masses 2 kg, 3 kg and 5 kg are placed in contact in a row on a frictionless horizontal floor. A horizontal force of 20 N pushes the 2 kg block, which pushes the others. Find the force (in N) exerted by the 2 kg block on the 3 kg block.",
+        "hi": "2 kg, 3 kg और 5 kg द्रव्यमान के तीन गुटके घर्षणरहित क्षैतिज फ़र्श पर एक पंक्ति में संपर्क में रखे हैं। 20 N का क्षैतिज बल 2 kg गुटके को धकेलता है, जो अन्य गुटकों को धकेलता है। 2 kg गुटके द्वारा 3 kg गुटके पर लगाया गया बल (N में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 16,
+      "solution": {
+        "en": "All three move together: $a = \\frac{F}{m_{\\text{total}}} = \\frac{20}{10} = 2$ m/s². The contact force from the 2 kg block must accelerate everything ahead of it (3 + 5 = 8 kg): $N_1 = 8 \\times 2 = 16$ N. Check on the 2 kg block: $20 - 16 = 2 \\times 2$ ✓. Revision points: (1) force between the 3 kg and 5 kg blocks $= 5 \\times 2 = 10$ N; (2) if the 20 N pushed from the 5 kg side instead, the contact forces would change (to 10 N and 4 N) though $a$ stays the same; (3) by Newton's third law the 3 kg block pushes back on the 2 kg block with 16 N; (4) treat the whole system for $a$, then isolate a part for internal forces — the standard free-body method.",
+        "hi": "तीनों साथ चलते हैं: $a = \\frac{F}{m_{\\text{कुल}}} = \\frac{20}{10} = 2$ m/s²। 2 kg गुटके का संपर्क बल उसके आगे के सभी द्रव्यमान (3 + 5 = 8 kg) को त्वरित करता है: $N_1 = 8 \\times 2 = 16$ N। 2 kg गुटके पर जाँच: $20 - 16 = 2 \\times 2$ ✓। पुनरावृत्ति बिंदु: (1) 3 kg और 5 kg गुटकों के बीच बल $= 5 \\times 2 = 10$ N; (2) यदि 20 N, 5 kg की ओर से लगाया जाए, तो संपर्क बल बदल जाते हैं (10 N और 4 N) यद्यपि $a$ वही रहता है; (3) न्यूटन के तृतीय नियम से 3 kg गुटका 2 kg गुटके को 16 N से पीछे धकेलता है; (4) $a$ के लिए पूरे निकाय को लें, फिर आंतरिक बलों के लिए एक भाग को अलग करें — मानक मुक्त-पिंड विधि।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-04",
+      "subject": "chemistry",
+      "chapter": "Organic Chemistry: Some Basic Principles and Techniques",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following carbocations is the most stable?",
+        "hi": "निम्नलिखित में से कौन-सा कार्बधनायन सबसे स्थायी है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(CH₃)₃C⁺", "hi": "(CH₃)₃C⁺"}},
+        {"id": "B", "text": {"en": "(CH₃)₂CH⁺", "hi": "(CH₃)₂CH⁺"}},
+        {"id": "C", "text": {"en": "CH₃CH₂⁺", "hi": "CH₃CH₂⁺"}},
+        {"id": "D", "text": {"en": "CH₃⁺", "hi": "CH₃⁺"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Alkyl groups stabilise a positive carbon by +I effect and hyperconjugation. The tert-butyl cation has three methyl groups and 9 α-hydrogens available for hyperconjugation, so it is the most stable: 3° > 2° > 1° > methyl. Revision points: (1) number of hyperconjugative structures = number of α-H: 9 (3°), 6 (2°), 3 (ethyl), 0 (methyl); (2) a carbocation carbon is sp² and planar, with an empty p orbital; (3) resonance can outweigh this order — benzyl and allyl cations are about as stable as a 2° or 3° cation; (4) carbocation stability decides the rate of SN1 and E1 reactions and leads to rearrangements (1,2-H or methyl shifts).",
+        "hi": "ऐल्किल समूह +I प्रभाव और अतिसंयुग्मन से धनावेशित कार्बन को स्थायित्व देते हैं। tert-ब्यूटिल धनायन में तीन मेथिल समूह और अतिसंयुग्मन के लिए 9 α-हाइड्रोजन हैं, अतः यह सबसे स्थायी है: 3° > 2° > 1° > मेथिल। पुनरावृत्ति बिंदु: (1) अतिसंयुग्मी संरचनाओं की संख्या = α-H की संख्या: 9 (3°), 6 (2°), 3 (एथिल), 0 (मेथिल); (2) कार्बधनायन कार्बन sp² और समतलीय है, जिसमें एक रिक्त p कक्षक है; (3) अनुनाद इस क्रम पर भारी पड़ सकता है — बेन्ज़िल और ऐलिल धनायन लगभग 2° या 3° धनायन जितने स्थायी हैं; (4) कार्बधनायन का स्थायित्व SN1 और E1 अभिक्रियाओं का वेग तय करता है और पुनर्विन्यास (1,2-H या मेथिल विस्थापन) कराता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-05",
+      "subject": "chemistry",
+      "chapter": "p-Block Elements",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Phosphorous acid (H₃PO₃) has three hydrogen atoms, yet its basicity is:",
+        "hi": "फ़ॉस्फ़ोरस अम्ल (H₃PO₃) में तीन हाइड्रोजन परमाणु हैं, फिर भी इसकी क्षारकता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "3", "hi": "3"}},
+        {"id": "B", "text": {"en": "2", "hi": "2"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "0", "hi": "0"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "The structure is HP(=O)(OH)₂: two H atoms are on O–H groups and one is bonded directly to P. Only O–H hydrogens ionise, so H₃PO₃ is dibasic (it forms NaH₂PO₃ and Na₂HPO₃, but no Na₃PO₃). Revision points: (1) the P–H bond makes H₃PO₃ a good reducing agent; (2) H₃PO₂ (hypophosphorous acid) has two P–H bonds, so it is monobasic and an even stronger reducer; (3) H₃PO₄ has three O–H groups and is tribasic; (4) on heating, H₃PO₃ disproportionates: $4\\text{H}_3\\text{PO}_3 \\to 3\\text{H}_3\\text{PO}_4 + \\text{PH}_3$ (P goes from +3 to +5 and −3).",
+        "hi": "इसकी संरचना HP(=O)(OH)₂ है: दो H परमाणु O–H समूहों पर हैं और एक सीधे P से जुड़ा है। केवल O–H हाइड्रोजन आयनित होते हैं, अतः H₃PO₃ द्विक्षारकी है (यह NaH₂PO₃ और Na₂HPO₃ बनाता है, परंतु Na₃PO₃ नहीं)। पुनरावृत्ति बिंदु: (1) P–H आबंध के कारण H₃PO₃ अच्छा अपचायक है; (2) H₃PO₂ (हाइपोफ़ॉस्फ़ोरस अम्ल) में दो P–H आबंध हैं, अतः यह एकक्षारकी और और भी प्रबल अपचायक है; (3) H₃PO₄ में तीन O–H समूह हैं और यह त्रिक्षारकी है; (4) गर्म करने पर H₃PO₃ असमानुपातित होता है: $4\\text{H}_3\\text{PO}_3 \\to 3\\text{H}_3\\text{PO}_4 + \\text{PH}_3$ (P, +3 से +5 और −3 में जाता है)।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-06",
+      "subject": "chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "6 g of hydrogen gas reacts with 32 g of oxygen gas to form water: $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$. Find the mass of water formed (in g). (Molar masses: H₂ = 2, O₂ = 32, H₂O = 18 g/mol)",
+        "hi": "6 g हाइड्रोजन गैस 32 g ऑक्सीजन गैस से अभिक्रिया करके जल बनाती है: $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$। बने जल का द्रव्यमान (g में) ज्ञात कीजिए। (मोलर द्रव्यमान: H₂ = 2, O₂ = 32, H₂O = 18 g/mol)"
+      },
+      "options": [],
+      "correctAnswer": 36,
+      "solution": {
+        "en": "Moles: H₂ $= \\frac{6}{2} = 3$, O₂ $= \\frac{32}{32} = 1$. 1 mol O₂ needs only 2 mol H₂, so O₂ is the limiting reagent and 1 mol H₂ (2 g) is left over. Water formed $= 2$ mol $= 36$ g. Revision points: (1) always compare mole ratios, not masses — here the smaller mass (6 g) is in excess; (2) the product is fixed by the limiting reagent; (3) mass check: $6 + 32 = 38$ g $= 36$ g water $+ 2$ g unused H₂ ✓ (law of conservation of mass); (4) at STP the leftover H₂ would occupy $22.4$ L.",
+        "hi": "मोल: H₂ $= \\frac{6}{2} = 3$, O₂ $= \\frac{32}{32} = 1$। 1 mol O₂ को केवल 2 mol H₂ चाहिए, अतः O₂ सीमांत अभिकर्मक है और 1 mol H₂ (2 g) बचता है। बना जल $= 2$ mol $= 36$ g। पुनरावृत्ति बिंदु: (1) सदैव मोल अनुपातों की तुलना करें, द्रव्यमानों की नहीं — यहाँ कम द्रव्यमान (6 g) आधिक्य में है; (2) उत्पाद सीमांत अभिकर्मक से तय होता है; (3) द्रव्यमान जाँच: $6 + 32 = 38$ g $= 36$ g जल $+ 2$ g अप्रयुक्त H₂ ✓ (द्रव्यमान संरक्षण नियम); (4) STP पर बची H₂, $22.4$ L घेरेगी।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-07",
+      "subject": "maths",
+      "chapter": "Sets",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "If $A = \\{1, 2, 3\\}$ and $B = \\{3, 4\\}$, then the number of elements in $(A \\times B) \\cap (B \\times A)$ is:",
+        "hi": "यदि $A = \\{1, 2, 3\\}$ और $B = \\{3, 4\\}$ है, तो $(A \\times B) \\cap (B \\times A)$ में अवयवों की संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1", "hi": "1"}},
+        {"id": "B", "text": {"en": "0", "hi": "0"}},
+        {"id": "C", "text": {"en": "2", "hi": "2"}},
+        {"id": "D", "text": {"en": "4", "hi": "4"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "A pair $(x, y)$ lies in both only if $x \\in A \\cap B$ and $y \\in B \\cap A$. Since $A \\cap B = \\{3\\}$, the intersection is $\\{(3, 3)\\}$: 1 element. Identity: $(A \\times B) \\cap (C \\times D) = (A \\cap C) \\times (B \\cap D)$. Revision points: (1) $n(A \\times B) = n(B \\times A) = 6$, yet the two sets share only one pair — order matters in ordered pairs; (2) $A \\times B = B \\times A$ only if $A = B$ (or one is empty); (3) $A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$; (4) if $A \\cap B = \\phi$, then $(A \\times B) \\cap (B \\times A) = \\phi$.",
+        "hi": "कोई युग्म $(x, y)$ दोनों में तभी होगा जब $x \\in A \\cap B$ और $y \\in B \\cap A$। चूँकि $A \\cap B = \\{3\\}$, सर्वनिष्ठ $\\{(3, 3)\\}$ है: 1 अवयव। सर्वसमिका: $(A \\times B) \\cap (C \\times D) = (A \\cap C) \\times (B \\cap D)$। पुनरावृत्ति बिंदु: (1) $n(A \\times B) = n(B \\times A) = 6$, फिर भी दोनों समुच्चयों में केवल एक युग्म उभयनिष्ठ है — क्रमित युग्मों में क्रम महत्वपूर्ण है; (2) $A \\times B = B \\times A$ तभी जब $A = B$ (या कोई एक रिक्त हो); (3) $A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$; (4) यदि $A \\cap B = \\phi$, तो $(A \\times B) \\cap (B \\times A) = \\phi$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-08",
+      "subject": "maths",
+      "chapter": "Vector Algebra",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "If $|\\vec{a}| = 2$, $|\\vec{b}| = 3$ and $\\vec{a} \\cdot \\vec{b} = 4$, then $|\\vec{a} \\times \\vec{b}|$ is:",
+        "hi": "यदि $|\\vec{a}| = 2$, $|\\vec{b}| = 3$ और $\\vec{a} \\cdot \\vec{b} = 4$ है, तो $|\\vec{a} \\times \\vec{b}|$ है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2√13", "hi": "2√13"}},
+        {"id": "B", "text": {"en": "2√5", "hi": "2√5"}},
+        {"id": "C", "text": {"en": "5", "hi": "5"}},
+        {"id": "D", "text": {"en": "√5", "hi": "√5"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Lagrange's identity: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$, because $\\sin^2\\theta + \\cos^2\\theta = 1$. So $|\\vec{a} \\times \\vec{b}|^2 = 36 - 16 = 20$ and $|\\vec{a} \\times \\vec{b}| = 2\\sqrt{5}$. Revision points: (1) here $\\cos\\theta = \\frac{4}{6} = \\frac{2}{3}$, $\\sin\\theta = \\frac{\\sqrt{5}}{3}$; (2) $|\\vec{a} \\times \\vec{b}|$ is the area of the parallelogram on $\\vec{a}$ and $\\vec{b}$; the triangle has half; (3) $\\vec{a} \\times \\vec{b} = -\\vec{b} \\times \\vec{a}$ (not commutative); (4) $|\\vec{a} + \\vec{b}|^2 = 4 + 9 + 2 \\times 4 = 21$.",
+        "hi": "लाग्रांज सर्वसमिका: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$, क्योंकि $\\sin^2\\theta + \\cos^2\\theta = 1$। अतः $|\\vec{a} \\times \\vec{b}|^2 = 36 - 16 = 20$ और $|\\vec{a} \\times \\vec{b}| = 2\\sqrt{5}$। पुनरावृत्ति बिंदु: (1) यहाँ $\\cos\\theta = \\frac{4}{6} = \\frac{2}{3}$, $\\sin\\theta = \\frac{\\sqrt{5}}{3}$; (2) $|\\vec{a} \\times \\vec{b}|$, $\\vec{a}$ और $\\vec{b}$ पर बने समांतर चतुर्भुज का क्षेत्रफल है; त्रिभुज का आधा; (3) $\\vec{a} \\times \\vec{b} = -\\vec{b} \\times \\vec{a}$ (क्रमविनिमेय नहीं); (4) $|\\vec{a} + \\vec{b}|^2 = 4 + 9 + 2 \\times 4 = 21$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-09",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "$\\int\\frac{dx}{x(x + 1)}$ is equal to:",
+        "hi": "$\\int\\frac{dx}{x(x + 1)}$ बराबर है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "ln|x(x + 1)| + C", "hi": "ln|x(x + 1)| + C"}},
+        {"id": "B", "text": {"en": "ln|(x + 1)/x| + C", "hi": "ln|(x + 1)/x| + C"}},
+        {"id": "C", "text": {"en": "ln|x/(x + 1)| + C", "hi": "ln|x/(x + 1)| + C"}},
+        {"id": "D", "text": {"en": "1/(x + 1) + C", "hi": "1/(x + 1) + C"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Partial fractions: $\\frac{1}{x(x + 1)} = \\frac{1}{x} - \\frac{1}{x + 1}$ (check: $\\frac{(x + 1) - x}{x(x + 1)}$ ✓). Integrating: $\\ln|x| - \\ln|x + 1| + C = \\ln\\left|\\frac{x}{x + 1}\\right| + C$. Revision points: (1) cover-up rule: for $\\frac{1}{(x - a)(x - b)}$ the coefficients are $\\frac{1}{a - b}$ and $\\frac{1}{b - a}$; (2) the same split gives the telescoping sum $\\sum_{k=1}^{n}\\frac{1}{k(k + 1)} = 1 - \\frac{1}{n + 1}$; (3) $\\int\\frac{dx}{x^2 - a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right| + C$; (4) differentiate your answer to check: $\\frac{1}{x} - \\frac{1}{x + 1}$ ✓.",
+        "hi": "आंशिक भिन्न: $\\frac{1}{x(x + 1)} = \\frac{1}{x} - \\frac{1}{x + 1}$ (जाँच: $\\frac{(x + 1) - x}{x(x + 1)}$ ✓)। समाकलन: $\\ln|x| - \\ln|x + 1| + C = \\ln\\left|\\frac{x}{x + 1}\\right| + C$। पुनरावृत्ति बिंदु: (1) कवर-अप नियम: $\\frac{1}{(x - a)(x - b)}$ के लिए गुणांक $\\frac{1}{a - b}$ और $\\frac{1}{b - a}$ हैं; (2) यही विभाजन दूरदर्शी योग देता है: $\\sum_{k=1}^{n}\\frac{1}{k(k + 1)} = 1 - \\frac{1}{n + 1}$; (3) $\\int\\frac{dx}{x^2 - a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right| + C$; (4) उत्तर का अवकलन करके जाँचें: $\\frac{1}{x} - \\frac{1}{x + 1}$ ✓।"
+      }
+    },
+    {
+      "id": "dd-2026-12-30-10",
+      "subject": "maths",
+      "chapter": "Integrals",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Evaluate $\\int_{-2}^{2}\\left(x^3\\cos x + 3x^2\\right)dx$.",
+        "hi": "$\\int_{-2}^{2}\\left(x^3\\cos x + 3x^2\\right)dx$ का मान ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 16,
+      "solution": {
+        "en": "$x^3\\cos x$ is odd ($(-x)^3\\cos(-x) = -x^3\\cos x$), so its integral over $[-2, 2]$ is 0 — no need to integrate by parts. $3x^2$ is even: $\\int_{-2}^{2}3x^2\\,dx = 2\\int_0^2 3x^2\\,dx = 2 \\times 8 = 16$. Revision points: (1) $\\int_{-a}^{a}f(x)\\,dx = 0$ if $f$ is odd, $= 2\\int_0^af(x)\\,dx$ if $f$ is even; (2) odd × even = odd, odd × odd = even; (3) $\\sin x$, $\\tan x$, $x^3$ are odd; $\\cos x$, $|x|$, $x^2$ are even; (4) always look for symmetric limits before doing heavy integration — a classic JEE time-saver.",
+        "hi": "$x^3\\cos x$ विषम है ($(-x)^3\\cos(-x) = -x^3\\cos x$), अतः $[-2, 2]$ पर इसका समाकल 0 है — खंडशः समाकलन की आवश्यकता नहीं। $3x^2$ सम है: $\\int_{-2}^{2}3x^2\\,dx = 2\\int_0^2 3x^2\\,dx = 2 \\times 8 = 16$। पुनरावृत्ति बिंदु: (1) $\\int_{-a}^{a}f(x)\\,dx = 0$ यदि $f$ विषम है, $= 2\\int_0^af(x)\\,dx$ यदि $f$ सम है; (2) विषम × सम = विषम, विषम × विषम = सम; (3) $\\sin x$, $\\tan x$, $x^3$ विषम हैं; $\\cos x$, $|x|$, $x^2$ सम हैं; (4) भारी समाकलन से पहले सदैव सममित सीमाएँ देखें — JEE में समय बचाने की क्लासिक युक्ति।"
+      }
+    }
+  ]
+}
