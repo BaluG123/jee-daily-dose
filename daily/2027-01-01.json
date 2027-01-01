@@ -1,0 +1,210 @@
+{
+  "date": "2027-01-01",
+  "questions": [
+    {
+      "id": "dd-2027-01-01-01",
+      "subject": "physics",
+      "chapter": "Electromagnetic Waves",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The speed of electromagnetic waves in a non-magnetic medium of relative permittivity 4 is: ($c = 3 \\times 10^8$ m/s)",
+        "hi": "सापेक्ष विद्युतशीलता 4 वाले एक अचुंबकीय माध्यम में विद्युत चुंबकीय तरंगों की चाल है: ($c = 3 \\times 10^8$ m/s)"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "3 × 10⁸ m/s", "hi": "3 × 10⁸ m/s"}},
+        {"id": "B", "text": {"en": "1.5 × 10⁸ m/s", "hi": "1.5 × 10⁸ m/s"}},
+        {"id": "C", "text": {"en": "0.75 × 10⁸ m/s", "hi": "0.75 × 10⁸ m/s"}},
+        {"id": "D", "text": {"en": "6 × 10⁸ m/s", "hi": "6 × 10⁸ m/s"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "$v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}} = \\frac{3 \\times 10^8}{\\sqrt{1 \\times 4}} = 1.5 \\times 10^8$ m/s. Revision points: (1) refractive index $n = \\sqrt{\\mu_r\\varepsilon_r} = 2$ here; (2) in vacuum $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$ — Maxwell's prediction that light is an EM wave; (3) $\\vec{E}$, $\\vec{B}$ and the direction of travel are mutually perpendicular, with $E_0 = cB_0$ in vacuum; (4) EM waves carry energy and momentum and so exert radiation pressure.",
+        "hi": "$v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}} = \\frac{3 \\times 10^8}{\\sqrt{1 \\times 4}} = 1.5 \\times 10^8$ m/s। पुनरावृत्ति बिंदु: (1) यहाँ अपवर्तनांक $n = \\sqrt{\\mu_r\\varepsilon_r} = 2$; (2) निर्वात में $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$ — मैक्सवेल की भविष्यवाणी कि प्रकाश एक विद्युत चुंबकीय तरंग है; (3) $\\vec{E}$, $\\vec{B}$ और गमन की दिशा परस्पर लंबवत हैं, निर्वात में $E_0 = cB_0$; (4) विद्युत चुंबकीय तरंगें ऊर्जा और संवेग ले जाती हैं और इसलिए विकिरण दाब लगाती हैं।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-02",
+      "subject": "physics",
+      "chapter": "Current Electricity",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "A potential difference $V$ is applied across a metal wire. If the wire is replaced by another of the same material and cross-section but twice the length, with the same $V$, the drift velocity of the electrons:",
+        "hi": "एक धातु के तार के सिरों पर विभवांतर $V$ लगाया गया है। यदि तार को उसी पदार्थ और अनुप्रस्थ काट के परंतु दोगुनी लंबाई वाले तार से बदल दिया जाए और $V$ वही रहे, तो इलेक्ट्रॉनों का अपवाह वेग:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Doubles", "hi": "दोगुना हो जाता है"}},
+        {"id": "B", "text": {"en": "Stays the same", "hi": "वही रहता है"}},
+        {"id": "C", "text": {"en": "Becomes half", "hi": "आधा हो जाता है"}},
+        {"id": "D", "text": {"en": "Becomes four times", "hi": "चार गुना हो जाता है"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Drift velocity $v_d = \\frac{eE\\tau}{m}$, and the field inside the wire is $E = \\frac{V}{L}$. Doubling $L$ at the same $V$ halves $E$, so $v_d$ halves. Cross-check: $R$ doubles, so $I = \\frac{V}{R}$ halves, and $I = neAv_d$ with $n$, $A$ fixed ✓. Revision points: (1) $v_d$ is tiny (~mm/s), yet a bulb lights instantly because the field sets up through the circuit almost at the speed of light; (2) mobility $\\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$; (3) resistivity $\\rho = \\frac{m}{ne^2\\tau}$ depends on material and temperature, not on dimensions; (4) at fixed current, $v_d$ is inversely proportional to the cross-sectional area.",
+        "hi": "अपवाह वेग $v_d = \\frac{eE\\tau}{m}$, और तार के भीतर क्षेत्र $E = \\frac{V}{L}$। समान $V$ पर $L$ दोगुना करने से $E$ आधा होता है, अतः $v_d$ आधा होता है। जाँच: $R$ दोगुना होता है, अतः $I = \\frac{V}{R}$ आधी होती है, और $I = neAv_d$ में $n$, $A$ स्थिर हैं ✓। पुनरावृत्ति बिंदु: (1) $v_d$ बहुत छोटा (~mm/s) है, फिर भी बल्ब तुरंत जलता है क्योंकि क्षेत्र परिपथ में लगभग प्रकाश की चाल से स्थापित होता है; (2) गतिशीलता $\\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$; (3) प्रतिरोधकता $\\rho = \\frac{m}{ne^2\\tau}$ पदार्थ और ताप पर निर्भर करती है, आयामों पर नहीं; (4) स्थिर धारा पर $v_d$ अनुप्रस्थ काट के क्षेत्रफल के व्युत्क्रमानुपाती है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-03",
+      "subject": "physics",
+      "chapter": "Thermal Properties of Matter",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "100 g of water at 80 °C is mixed with 200 g of water at 20 °C in an insulated container of negligible heat capacity. Find the final temperature of the mixture (in °C).",
+        "hi": "नगण्य ऊष्मा धारिता वाले एक ऊष्मारोधी पात्र में 80 °C के 100 g जल को 20 °C के 200 g जल के साथ मिलाया जाता है। मिश्रण का अंतिम ताप (°C में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 40,
+      "solution": {
+        "en": "Principle of calorimetry: heat lost = heat gained. $100 \\times s \\times (80 - T) = 200 \\times s \\times (T - 20)$. The specific heat cancels: $8000 - 100T = 200T - 4000 \\Rightarrow 300T = 12000 \\Rightarrow T = 40$ °C. Shortcut for the same substance: $T = \\frac{m_1T_1 + m_2T_2}{m_1 + m_2}$ — a mass-weighted average. Revision points: (1) for different substances, weight by heat capacity $ms$: $T = \\frac{m_1s_1T_1 + m_2s_2T_2}{m_1s_1 + m_2s_2}$; (2) if ice is involved, first check whether there is enough heat to melt it all (latent heat 336 J/g); (3) water's high specific heat (4.2 J g⁻¹ K⁻¹) makes it a good coolant and moderates coastal climates; (4) the heat capacity of the container, if given, is added to the cold side.",
+        "hi": "ऊष्मामिति का सिद्धांत: दी गई ऊष्मा = ली गई ऊष्मा। $100 \\times s \\times (80 - T) = 200 \\times s \\times (T - 20)$। विशिष्ट ऊष्मा कट जाती है: $8000 - 100T = 200T - 4000 \\Rightarrow 300T = 12000 \\Rightarrow T = 40$ °C। समान पदार्थ के लिए शॉर्टकट: $T = \\frac{m_1T_1 + m_2T_2}{m_1 + m_2}$ — द्रव्यमान-भारित औसत। पुनरावृत्ति बिंदु: (1) भिन्न पदार्थों के लिए ऊष्मा धारिता $ms$ से भारित करें: $T = \\frac{m_1s_1T_1 + m_2s_2T_2}{m_1s_1 + m_2s_2}$; (2) यदि बर्फ़ हो, तो पहले जाँचें कि सारी बर्फ़ पिघलाने के लिए पर्याप्त ऊष्मा है या नहीं (गुप्त ऊष्मा 336 J/g); (3) जल की उच्च विशिष्ट ऊष्मा (4.2 J g⁻¹ K⁻¹) इसे अच्छा शीतलक बनाती है और तटीय जलवायु को संतुलित करती है; (4) पात्र की ऊष्मा धारिता, यदि दी हो, ठंडी ओर जोड़ी जाती है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-04",
+      "subject": "chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "An alcohol is best converted into an alkyl chloride, with both by-products escaping as gases, by using:",
+        "hi": "किसी ऐल्कोहॉल को ऐल्किल क्लोराइड में, दोनों उपोत्पाद गैस के रूप में निकलते हुए, सबसे अच्छी तरह किसके प्रयोग से बदला जाता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Thionyl chloride (SOCl₂)", "hi": "थायोनिल क्लोराइड (SOCl₂)"}},
+        {"id": "B", "text": {"en": "PCl₅", "hi": "PCl₅"}},
+        {"id": "C", "text": {"en": "PCl₃", "hi": "PCl₃"}},
+        {"id": "D", "text": {"en": "Dry HCl alone", "hi": "केवल शुष्क HCl"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "R–OH + SOCl₂ → R–Cl + SO₂↑ + HCl↑. Both by-products are gases and leave the mixture, so a pure alkyl chloride remains with no separation needed — the preferred method (usually with pyridine). PCl₅ gives liquid POCl₃, and PCl₃ gives H₃PO₃, which must be separated. Revision points: (1) the Lucas reagent (HCl + anhydrous ZnCl₂) works well for 3° alcohols but slowly for 1°; (2) reactivity of alcohols towards HX: 3° > 2° > 1°, via carbocations; (3) phenols do not give aryl halides this way — the C–O bond has partial double-bond character; (4) alkyl bromides and iodides are made with PBr₃ or red P/I₂ generated in situ.",
+        "hi": "R–OH + SOCl₂ → R–Cl + SO₂↑ + HCl↑। दोनों उपोत्पाद गैसें हैं और मिश्रण से निकल जाते हैं, अतः बिना पृथक्करण के शुद्ध ऐल्किल क्लोराइड बचता है — पसंदीदा विधि (प्रायः पिरिडीन के साथ)। PCl₅ द्रव POCl₃ देता है और PCl₃, H₃PO₃ देता है, जिन्हें अलग करना पड़ता है। पुनरावृत्ति बिंदु: (1) लूकास अभिकर्मक (HCl + निर्जल ZnCl₂) 3° ऐल्कोहॉलों के लिए अच्छा है परंतु 1° के लिए धीमा; (2) HX के प्रति ऐल्कोहॉलों की क्रियाशीलता: 3° > 2° > 1°, कार्बधनायनों द्वारा; (3) फ़ीनॉल इस प्रकार ऐरिल हैलाइड नहीं देते — C–O आबंध में आंशिक द्विआबंध लक्षण है; (4) ऐल्किल ब्रोमाइड और आयोडाइड PBr₃ या स्वस्थाने बने लाल P/I₂ से बनाए जाते हैं।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-05",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following undergoes the Cannizzaro reaction with concentrated NaOH?",
+        "hi": "निम्नलिखित में से कौन सांद्र NaOH के साथ कैनिज़ारो अभिक्रिया देता है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "CH₃CHO", "hi": "CH₃CHO"}},
+        {"id": "B", "text": {"en": "CH₃COCH₃", "hi": "CH₃COCH₃"}},
+        {"id": "C", "text": {"en": "CH₃CH₂CHO", "hi": "CH₃CH₂CHO"}},
+        {"id": "D", "text": {"en": "HCHO", "hi": "HCHO"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "The Cannizzaro reaction needs an aldehyde with no α-hydrogen. Formaldehyde has none: 2HCHO + NaOH(conc.) → CH₃OH + HCOONa — one molecule is reduced, the other oxidised (disproportionation). CH₃CHO and CH₃CH₂CHO have α-H and undergo aldol condensation instead; ketones like acetone don't give Cannizzaro. Revision points: (1) benzaldehyde also gives Cannizzaro (benzyl alcohol + sodium benzoate); (2) crossed Cannizzaro with HCHO: HCHO is always oxidised to formate, so the other aldehyde is reduced to the alcohol; (3) aldol needs dilute base and at least one α-H; (4) the key step is hydride (H⁻) transfer from one molecule to another.",
+        "hi": "कैनिज़ारो अभिक्रिया के लिए बिना α-हाइड्रोजन वाला ऐल्डिहाइड चाहिए। फ़ॉर्मेल्डिहाइड में कोई नहीं: 2HCHO + NaOH(सांद्र) → CH₃OH + HCOONa — एक अणु अपचयित, दूसरा ऑक्सीकृत (असमानुपातन)। CH₃CHO और CH₃CH₂CHO में α-H है, वे ऐल्डोल संघनन देते हैं; ऐसीटोन जैसे कीटोन कैनिज़ारो नहीं देते। पुनरावृत्ति बिंदु: (1) बेन्ज़ैल्डिहाइड भी कैनिज़ारो देता है (बेन्ज़िल ऐल्कोहॉल + सोडियम बेन्ज़ोएट); (2) HCHO के साथ क्रॉस कैनिज़ारो: HCHO सदैव फ़ॉर्मेट में ऑक्सीकृत होता है, अतः दूसरा ऐल्डिहाइड ऐल्कोहॉल में अपचयित होता है; (3) ऐल्डोल के लिए तनु क्षार और कम से कम एक α-H चाहिए; (4) मुख्य चरण एक अणु से दूसरे में हाइड्राइड (H⁻) स्थानांतरण है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-06",
+      "subject": "chemistry",
+      "chapter": "Thermodynamics",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For the reaction N₂(g) + 3H₂(g) → 2NH₃(g) at 300 K, find the magnitude of $\\Delta H - \\Delta U$ (in kJ/mol), rounded to three decimal places. (R = 8.314 J K⁻¹ mol⁻¹)",
+        "hi": "300 K पर अभिक्रिया N₂(g) + 3H₂(g) → 2NH₃(g) के लिए $\\Delta H - \\Delta U$ का परिमाण (kJ/mol में), तीन दशमलव स्थानों तक, ज्ञात कीजिए। (R = 8.314 J K⁻¹ mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 4.988,
+      "solution": {
+        "en": "$\\Delta H = \\Delta U + \\Delta n_gRT$, with $\\Delta n_g = 2 - (1 + 3) = -2$. So $\\Delta H - \\Delta U = -2 \\times 8.314 \\times 300 = -4988.4$ J/mol $\\approx -4.988$ kJ/mol; magnitude 4.988. Since the gas volume shrinks, the surroundings do work on the system and $\\Delta H$ is more negative than $\\Delta U$. Revision points: (1) $\\Delta n_g$ counts only gases: for C(s) + O₂(g) → CO₂(g), $\\Delta n_g = 0$ and $\\Delta H = \\Delta U$; (2) a bomb calorimeter (constant volume) measures $\\Delta U$; a coffee-cup calorimeter (constant pressure) measures $\\Delta H$; (3) for H₂O(l) → H₂O(g) at 373 K, $\\Delta H - \\Delta U = RT \\approx 3.1$ kJ/mol; (4) use R = 8.314 J for energies and 0.0821 L atm for gas-law volumes.",
+        "hi": "$\\Delta H = \\Delta U + \\Delta n_gRT$, जहाँ $\\Delta n_g = 2 - (1 + 3) = -2$। अतः $\\Delta H - \\Delta U = -2 \\times 8.314 \\times 300 = -4988.4$ J/mol $\\approx -4.988$ kJ/mol; परिमाण 4.988। गैस आयतन घटने से परिवेश निकाय पर कार्य करता है और $\\Delta H$, $\\Delta U$ से अधिक ऋणात्मक होता है। पुनरावृत्ति बिंदु: (1) $\\Delta n_g$ में केवल गैसें गिनें: C(s) + O₂(g) → CO₂(g) के लिए $\\Delta n_g = 0$ और $\\Delta H = \\Delta U$; (2) बम कैलोरीमीटर (नियत आयतन) $\\Delta U$ मापता है; कॉफ़ी-कप कैलोरीमीटर (नियत दाब) $\\Delta H$ मापता है; (3) 373 K पर H₂O(l) → H₂O(g) के लिए $\\Delta H - \\Delta U = RT \\approx 3.1$ kJ/mol; (4) ऊर्जाओं के लिए R = 8.314 J और गैस-नियम आयतनों के लिए 0.0821 L atm प्रयोग करें।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-07",
+      "subject": "maths",
+      "chapter": "Probability",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Two fair coins are tossed together. The probability of getting at least one head is:",
+        "hi": "दो अनभिनत सिक्के एक साथ उछाले जाते हैं। कम से कम एक चित आने की प्रायिकता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "1/2", "hi": "1/2"}},
+        {"id": "B", "text": {"en": "1/4", "hi": "1/4"}},
+        {"id": "C", "text": {"en": "1", "hi": "1"}},
+        {"id": "D", "text": {"en": "3/4", "hi": "3/4"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Sample space: {HH, HT, TH, TT}, 4 equally likely outcomes. Only TT has no head, so P(at least one head) $= 1 - \\frac{1}{4} = \\frac{3}{4}$. Revision points: (1) HT and TH are different outcomes — treating 'one head' as a single outcome out of 3 is the classic mistake; (2) P(exactly one head) $= \\frac{2}{4} = \\frac{1}{2}$; (3) for $n$ coins, P(at least one head) $= 1 - \\frac{1}{2^n}$; (4) the two tosses are independent: P(HH) $= \\frac{1}{2} \\times \\frac{1}{2}$.",
+        "hi": "प्रतिदर्श समष्टि: {HH, HT, TH, TT}, 4 समसंभाव्य परिणाम। केवल TT में कोई चित नहीं, अतः P(कम से कम एक चित) $= 1 - \\frac{1}{4} = \\frac{3}{4}$। पुनरावृत्ति बिंदु: (1) HT और TH भिन्न परिणाम हैं — 'एक चित' को 3 में से एक परिणाम मानना क्लासिक गलती है; (2) P(ठीक एक चित) $= \\frac{2}{4} = \\frac{1}{2}$; (3) $n$ सिक्कों के लिए P(कम से कम एक चित) $= 1 - \\frac{1}{2^n}$; (4) दोनों उछाल स्वतंत्र हैं: P(HH) $= \\frac{1}{2} \\times \\frac{1}{2}$।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-08",
+      "subject": "maths",
+      "chapter": "Sequences and Series",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Three numbers are in GP and their product is 216. The middle number is:",
+        "hi": "तीन संख्याएँ गुणोत्तर श्रेणी में हैं और उनका गुणनफल 216 है। बीच की संख्या है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "6", "hi": "6"}},
+        {"id": "B", "text": {"en": "8", "hi": "8"}},
+        {"id": "C", "text": {"en": "12", "hi": "12"}},
+        {"id": "D", "text": {"en": "36", "hi": "36"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Take the three numbers as $\\frac{a}{r}$, $a$, $ar$. Their product is $a^3 = 216$, so $a = 6$ — whatever the common ratio. Revision points: (1) for three numbers in AP with a known sum, take $a - d$, $a$, $a + d$ so that the sum is $3a$; (2) for four numbers in GP, take $\\frac{a}{r^3}$, $\\frac{a}{r}$, $ar$, $ar^3$; (3) the middle term of three numbers in GP is their geometric mean: $b^2 = ac$; (4) if the sum is also given (say 26), then $\\frac{6}{r} + 6 + 6r = 26$ gives $r = 3$ or $\\frac{1}{3}$: the numbers 2, 6, 18.",
+        "hi": "तीन संख्याओं को $\\frac{a}{r}$, $a$, $ar$ लें। उनका गुणनफल $a^3 = 216$, अतः $a = 6$ — सार्व अनुपात कुछ भी हो। पुनरावृत्ति बिंदु: (1) ज्ञात योग वाली समांतर श्रेणी की तीन संख्याओं के लिए $a - d$, $a$, $a + d$ लें ताकि योग $3a$ हो; (2) गुणोत्तर श्रेणी की चार संख्याओं के लिए $\\frac{a}{r^3}$, $\\frac{a}{r}$, $ar$, $ar^3$ लें; (3) गुणोत्तर श्रेणी की तीन संख्याओं का मध्य पद उनका गुणोत्तर माध्य है: $b^2 = ac$; (4) यदि योग भी दिया हो (मान लें 26), तो $\\frac{6}{r} + 6 + 6r = 26$ से $r = 3$ या $\\frac{1}{3}$: संख्याएँ 2, 6, 18।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-09",
+      "subject": "maths",
+      "chapter": "Three Dimensional Geometry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The direction cosines of a line that makes equal acute angles with all three coordinate axes are:",
+        "hi": "तीनों निर्देशांक अक्षों के साथ समान न्यून कोण बनाने वाली रेखा की दिक्-कोज्याएँ हैं:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "(1, 1, 1)", "hi": "(1, 1, 1)"}},
+        {"id": "B", "text": {"en": "(1/√3, 1/√3, 1/√3)", "hi": "(1/√3, 1/√3, 1/√3)"}},
+        {"id": "C", "text": {"en": "(1/3, 1/3, 1/3)", "hi": "(1/3, 1/3, 1/3)"}},
+        {"id": "D", "text": {"en": "(1/√2, 1/√2, 1/√2)", "hi": "(1/√2, 1/√2, 1/√2)"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "If the angles are all equal, then $l = m = n$. Since $l^2 + m^2 + n^2 = 1$, we get $3l^2 = 1$, so $l = \\pm\\frac{1}{\\sqrt{3}}$; acute angles mean the positive sign. Each angle is $\\cos^{-1}\\frac{1}{\\sqrt{3}} \\approx 54.7^\\circ$. Revision points: (1) $(1, 1, 1)$ are direction ratios, not direction cosines — divide by $\\sqrt{1^2 + 1^2 + 1^2}$ to get the cosines; (2) $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 2$ for any line; (3) the body diagonal of a cube is such a line; (4) the angle between two lines is $\\cos\\theta = |l_1l_2 + m_1m_2 + n_1n_2|$.",
+        "hi": "यदि सभी कोण समान हैं, तो $l = m = n$। चूँकि $l^2 + m^2 + n^2 = 1$, अतः $3l^2 = 1$ और $l = \\pm\\frac{1}{\\sqrt{3}}$; न्यून कोणों का अर्थ धनात्मक चिह्न। प्रत्येक कोण $\\cos^{-1}\\frac{1}{\\sqrt{3}} \\approx 54.7^\\circ$ है। पुनरावृत्ति बिंदु: (1) $(1, 1, 1)$ दिक्-अनुपात हैं, दिक्-कोज्याएँ नहीं — कोज्याएँ पाने के लिए $\\sqrt{1^2 + 1^2 + 1^2}$ से भाग दें; (2) किसी भी रेखा के लिए $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 2$; (3) घन का विकर्ण ऐसी ही रेखा है; (4) दो रेखाओं के बीच का कोण $\\cos\\theta = |l_1l_2 + m_1m_2 + n_1n_2|$।"
+      }
+    },
+    {
+      "id": "dd-2027-01-01-10",
+      "subject": "maths",
+      "chapter": "Application of Integrals",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Find the area (in square units) of the region bounded by the curve $y = \\sin x$ and the x-axis between $x = 0$ and $x = \\pi$.",
+        "hi": "वक्र $y = \\sin x$ और x-अक्ष द्वारा $x = 0$ से $x = \\pi$ के बीच घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाइयों में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 2,
+      "solution": {
+        "en": "On $[0, \\pi]$, $\\sin x \\ge 0$, so area $= \\int_0^\\pi\\sin x\\,dx = [-\\cos x]_0^\\pi = -\\cos\\pi + \\cos 0 = 1 + 1 = 2$. Revision points: (1) over $[0, 2\\pi]$, the integral $\\int_0^{2\\pi}\\sin x\\,dx = 0$, but the area is 4 — split the region where the curve goes below the axis and add absolute values; (2) one arch of $y = \\sin x$ has area 2, one arch of $y = \\sin 2x$ (width $\\frac{\\pi}{2}$) has area 1; (3) the area between two curves is $\\int(y_{\\text{upper}} - y_{\\text{lower}})\\,dx$; (4) average value of $\\sin x$ on $[0, \\pi]$ $= \\frac{2}{\\pi}$ — the same idea gives $\\frac{2}{\\pi}I_0$ as the average value of AC over a half cycle.",
+        "hi": "$[0, \\pi]$ पर $\\sin x \\ge 0$, अतः क्षेत्रफल $= \\int_0^\\pi\\sin x\\,dx = [-\\cos x]_0^\\pi = -\\cos\\pi + \\cos 0 = 1 + 1 = 2$। पुनरावृत्ति बिंदु: (1) $[0, 2\\pi]$ पर समाकल $\\int_0^{2\\pi}\\sin x\\,dx = 0$ है, परंतु क्षेत्रफल 4 है — जहाँ वक्र अक्ष के नीचे जाता है वहाँ क्षेत्र को बाँटें और निरपेक्ष मान जोड़ें; (2) $y = \\sin x$ की एक चाप का क्षेत्रफल 2 है, $y = \\sin 2x$ की एक चाप (चौड़ाई $\\frac{\\pi}{2}$) का 1; (3) दो वक्रों के बीच का क्षेत्रफल $\\int(y_{\\text{ऊपरी}} - y_{\\text{निचला}})\\,dx$ है; (4) $[0, \\pi]$ पर $\\sin x$ का औसत मान $= \\frac{2}{\\pi}$ — यही विचार अर्ध-चक्र पर AC का औसत मान $\\frac{2}{\\pi}I_0$ देता है।"
+      }
+    }
+  ]
+}

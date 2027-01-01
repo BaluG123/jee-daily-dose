@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-31",
+  "questions": [
+    {
+      "id": "dd-2026-12-31-01",
+      "subject": "physics",
+      "chapter": "Thermodynamics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "For an ideal gas taken through a complete cyclic process, which quantity is always zero?",
+        "hi": "किसी आदर्श गैस को पूर्ण चक्रीय प्रक्रम से ले जाने पर कौन-सी राशि सदैव शून्य होती है?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Change in internal energy", "hi": "आंतरिक ऊर्जा में परिवर्तन"}},
+        {"id": "B", "text": {"en": "Net work done", "hi": "कुल किया गया कार्य"}},
+        {"id": "C", "text": {"en": "Net heat absorbed", "hi": "कुल अवशोषित ऊष्मा"}},
+        {"id": "D", "text": {"en": "Heat rejected", "hi": "त्यागी गई ऊष्मा"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Internal energy is a state function — it depends only on the state, not the path. In a cycle the gas returns to its initial state, so $\\Delta U = 0$. Then the first law gives $Q_{\\text{net}} = W_{\\text{net}}$, which need not be zero: it equals the area enclosed by the cycle on the P–V diagram. Revision points: (1) a clockwise cycle on a P–V diagram means net work is done by the gas (heat engine); anticlockwise means work is done on it (refrigerator); (2) state functions: $U$, $H$, $S$, $T$, $P$, $V$; path functions: $Q$, $W$; (3) efficiency of an engine $\\eta = \\frac{W}{Q_1} = 1 - \\frac{Q_2}{Q_1}$; (4) for an ideal gas $U$ depends only on $T$, so $\\Delta U = 0$ in any isothermal process as well.",
+        "hi": "आंतरिक ऊर्जा अवस्था फलन है — यह केवल अवस्था पर निर्भर करती है, पथ पर नहीं। चक्र में गैस अपनी प्रारंभिक अवस्था में लौट आती है, अतः $\\Delta U = 0$। तब प्रथम नियम से $Q_{\\text{net}} = W_{\\text{net}}$, जो शून्य होना आवश्यक नहीं: यह P–V आरेख पर चक्र द्वारा घिरे क्षेत्रफल के बराबर है। पुनरावृत्ति बिंदु: (1) P–V आरेख पर दक्षिणावर्त चक्र का अर्थ है गैस द्वारा नेट कार्य (ऊष्मा इंजन); वामावर्त का अर्थ है गैस पर कार्य (प्रशीतित्र); (2) अवस्था फलन: $U$, $H$, $S$, $T$, $P$, $V$; पथ फलन: $Q$, $W$; (3) इंजन की दक्षता $\\eta = \\frac{W}{Q_1} = 1 - \\frac{Q_2}{Q_1}$; (4) आदर्श गैस के लिए $U$ केवल $T$ पर निर्भर है, अतः किसी भी समतापीय प्रक्रम में भी $\\Delta U = 0$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-02",
+      "subject": "physics",
+      "chapter": "Magnetism and Matter",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "When a ferromagnetic material is heated above its Curie temperature, it becomes:",
+        "hi": "जब किसी लौहचुंबकीय पदार्थ को उसके क्यूरी ताप से ऊपर गर्म किया जाता है, तो वह हो जाता है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "Diamagnetic", "hi": "प्रतिचुंबकीय"}},
+        {"id": "B", "text": {"en": "Paramagnetic", "hi": "अनुचुंबकीय"}},
+        {"id": "C", "text": {"en": "More strongly ferromagnetic", "hi": "और प्रबल लौहचुंबकीय"}},
+        {"id": "D", "text": {"en": "A superconductor", "hi": "अतिचालक"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Ferromagnetism comes from domains — regions where atomic moments are aligned together. Above the Curie temperature ($T_C$), thermal agitation destroys this alignment, the domains break up, and the material behaves as a paramagnet. For iron $T_C \\approx 1043$ K (770 °C). Revision points: (1) above $T_C$ the susceptibility follows the Curie–Weiss law $\\chi = \\frac{C}{T - T_C}$; (2) paramagnets obey Curie's law $\\chi \\propto \\frac{1}{T}$; diamagnetism hardly depends on temperature; (3) soft iron (low retentivity, low coercivity) suits electromagnets and transformer cores; steel (high coercivity) suits permanent magnets; (4) the area of the hysteresis loop is the energy lost per cycle per unit volume.",
+        "hi": "लौहचुंबकत्व डोमेनों से आता है — ऐसे क्षेत्र जहाँ परमाण्वीय आघूर्ण एक साथ संरेखित होते हैं। क्यूरी ताप ($T_C$) से ऊपर तापीय प्रक्षोभ यह संरेखण नष्ट कर देता है, डोमेन टूट जाते हैं और पदार्थ अनुचुंबक जैसा व्यवहार करता है। लोहे के लिए $T_C \\approx 1043$ K (770 °C)। पुनरावृत्ति बिंदु: (1) $T_C$ से ऊपर प्रवृत्ति क्यूरी–वाइस नियम $\\chi = \\frac{C}{T - T_C}$ का पालन करती है; (2) अनुचुंबक क्यूरी नियम $\\chi \\propto \\frac{1}{T}$ का पालन करते हैं; प्रतिचुंबकत्व ताप पर लगभग निर्भर नहीं करता; (3) नर्म लोहा (कम धारणशीलता, कम निग्राहिता) विद्युत चुंबकों और ट्रांसफ़ॉर्मर क्रोड के लिए उपयुक्त है; इस्पात (उच्च निग्राहिता) स्थायी चुंबकों के लिए; (4) शैथिल्य लूप का क्षेत्रफल प्रति चक्र प्रति एकांक आयतन ऊर्जा हानि है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-03",
+      "subject": "physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "Three point charges, each of $1\\,\\mu$C, are brought from infinity and placed at the vertices of an equilateral triangle of side 10 cm. Find the work done (in J). ($\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9$ N m² C⁻²)",
+        "hi": "प्रत्येक $1\\,\\mu$C के तीन बिंदु आवेशों को अनंत से लाकर 10 cm भुजा वाले एक समबाहु त्रिभुज के शीर्षों पर रखा जाता है। किया गया कार्य (J में) ज्ञात कीजिए। ($\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9$ N m² C⁻²)"
+      },
+      "options": [],
+      "correctAnswer": 0.27,
+      "solution": {
+        "en": "Work done = potential energy of the system = sum over all pairs. There are 3 pairs, each at distance 0.1 m: $U = 3 \\times \\frac{9 \\times 10^9 \\times (10^{-6})^2}{0.1} = 3 \\times 0.09 = 0.27$ J. Revision points: (1) bringing the first charge costs nothing (no field yet), the second costs $\\frac{kq^2}{r}$, the third $\\frac{2kq^2}{r}$ — total $\\frac{3kq^2}{r}$; (2) number of pairs for $n$ charges $= {}^nC_2$ (e.g. 6 for a square); (3) if one charge were $-1\\,\\mu$C, $U = \\frac{kq^2}{r}(1 - 1 - 1) = -0.09$ J — a negative $U$ means a bound system; (4) work needed to separate the charges back to infinity $= -U$.",
+        "hi": "किया गया कार्य = निकाय की स्थितिज ऊर्जा = सभी युग्मों का योग। 3 युग्म हैं, प्रत्येक 0.1 m दूरी पर: $U = 3 \\times \\frac{9 \\times 10^9 \\times (10^{-6})^2}{0.1} = 3 \\times 0.09 = 0.27$ J। पुनरावृत्ति बिंदु: (1) पहला आवेश लाने में कोई कार्य नहीं (अभी क्षेत्र नहीं), दूसरे में $\\frac{kq^2}{r}$, तीसरे में $\\frac{2kq^2}{r}$ — कुल $\\frac{3kq^2}{r}$; (2) $n$ आवेशों के लिए युग्मों की संख्या $= {}^nC_2$ (जैसे वर्ग के लिए 6); (3) यदि एक आवेश $-1\\,\\mu$C होता, तो $U = \\frac{kq^2}{r}(1 - 1 - 1) = -0.09$ J — ऋणात्मक $U$ का अर्थ बद्ध निकाय; (4) आवेशों को वापस अनंत तक अलग करने में आवश्यक कार्य $= -U$।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-04",
+      "subject": "chemistry",
+      "chapter": "Hydrocarbons",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "But-2-yne is hydrogenated with H₂ over Lindlar's catalyst (Pd on BaSO₄/CaCO₃, partially poisoned with quinoline). The main product is:",
+        "hi": "ब्यूट-2-आइन का लिंडलार उत्प्रेरक (BaSO₄/CaCO₃ पर Pd, क्विनोलीन से आंशिक रूप से विषाक्त) पर H₂ से हाइड्रोजनीकरण किया जाता है। मुख्य उत्पाद है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "trans-But-2-ene", "hi": "ट्रांस-ब्यूट-2-ईन"}},
+        {"id": "B", "text": {"en": "Butane", "hi": "ब्यूटेन"}},
+        {"id": "C", "text": {"en": "But-1-ene", "hi": "ब्यूट-1-ईन"}},
+        {"id": "D", "text": {"en": "cis-But-2-ene", "hi": "सिस-ब्यूट-2-ईन"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "Lindlar's catalyst is deliberately weakened, so it stops at the alkene stage. Both H atoms add from the catalyst surface to the same side of the triple bond (syn addition), giving the cis-alkene. Revision points: (1) Na in liquid NH₃ (dissolving-metal reduction) gives the trans-alkene instead; (2) ordinary Pd, Pt or Ni with excess H₂ goes all the way to butane; (3) cis-but-2-ene has a small dipole moment and a higher boiling point, while trans has a higher melting point (it packs better); (4) catalytic hydrogenation adds H₂ syn in general — it also converts vegetable oils into vanaspati.",
+        "hi": "लिंडलार उत्प्रेरक को जान-बूझकर दुर्बल किया जाता है, अतः यह ऐल्कीन अवस्था पर रुक जाता है। दोनों H परमाणु उत्प्रेरक सतह से त्रिआबंध की एक ही ओर जुड़ते हैं (सिन योग), जिससे सिस-ऐल्कीन बनती है। पुनरावृत्ति बिंदु: (1) द्रव NH₃ में Na (घुलती-धातु अपचयन) इसके स्थान पर ट्रांस-ऐल्कीन देता है; (2) अधिक H₂ के साथ सामान्य Pd, Pt या Ni पूरी तरह ब्यूटेन तक ले जाते हैं; (3) सिस-ब्यूट-2-ईन का छोटा द्विध्रुव आघूर्ण और उच्च क्वथनांक है, जबकि ट्रांस का गलनांक अधिक है (बेहतर संकुलन); (4) उत्प्रेरकी हाइड्रोजनीकरण सामान्यतः सिन योग है — यही वनस्पति तेलों को वनस्पति घी में बदलता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-05",
+      "subject": "chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The unit of the rate constant of a second-order reaction is:",
+        "hi": "द्वितीय कोटि की अभिक्रिया के वेग स्थिरांक का मात्रक है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "L mol⁻¹ s⁻¹", "hi": "L mol⁻¹ s⁻¹"}},
+        {"id": "B", "text": {"en": "s⁻¹", "hi": "s⁻¹"}},
+        {"id": "C", "text": {"en": "mol L⁻¹ s⁻¹", "hi": "mol L⁻¹ s⁻¹"}},
+        {"id": "D", "text": {"en": "L² mol⁻² s⁻¹", "hi": "L² mol⁻² s⁻¹"}}
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "Rate $= k[A]^2$, so $k = \\frac{\\text{rate}}{[A]^2} = \\frac{\\text{mol L}^{-1}\\text{ s}^{-1}}{(\\text{mol L}^{-1})^2} = \\text{L mol}^{-1}\\text{ s}^{-1}$. General rule for order $n$: unit of $k$ $= (\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$. Revision points: (1) zero order: mol L⁻¹ s⁻¹; first order: s⁻¹; third order: L² mol⁻² s⁻¹; (2) so the unit of $k$ tells you the order — a favourite quick question; (3) second-order half-life $t_{1/2} = \\frac{1}{k[A]_0}$ depends on the initial concentration; (4) order is found by experiment and can be fractional; molecularity is always a whole number.",
+        "hi": "वेग $= k[A]^2$, अतः $k = \\frac{\\text{rate}}{[A]^2} = \\frac{\\text{mol L}^{-1}\\text{ s}^{-1}}{(\\text{mol L}^{-1})^2} = \\text{L mol}^{-1}\\text{ s}^{-1}$। कोटि $n$ के लिए व्यापक नियम: $k$ का मात्रक $= (\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$। पुनरावृत्ति बिंदु: (1) शून्य कोटि: mol L⁻¹ s⁻¹; प्रथम कोटि: s⁻¹; तृतीय कोटि: L² mol⁻² s⁻¹; (2) अतः $k$ का मात्रक कोटि बता देता है — एक प्रिय त्वरित प्रश्न; (3) द्वितीय कोटि की अर्धायु $t_{1/2} = \\frac{1}{k[A]_0}$ प्रारंभिक सांद्रता पर निर्भर करती है; (4) कोटि प्रयोग से ज्ञात होती है और भिन्नात्मक हो सकती है; आण्विकता सदैव पूर्ण संख्या होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-06",
+      "subject": "chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "For the equilibrium PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) at 500 K, $K_c = 0.04$ mol/L. Find $K_p$ (in atm). (R = 0.0821 L atm K⁻¹ mol⁻¹)",
+        "hi": "500 K पर साम्य PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) के लिए $K_c = 0.04$ mol/L है। $K_p$ (atm में) ज्ञात कीजिए। (R = 0.0821 L atm K⁻¹ mol⁻¹)"
+      },
+      "options": [],
+      "correctAnswer": 1.642,
+      "solution": {
+        "en": "$K_p = K_c(RT)^{\\Delta n_g}$, with $\\Delta n_g = (1 + 1) - 1 = 1$. So $K_p = 0.04 \\times 0.0821 \\times 500 = 1.642$ atm. Revision points: (1) $\\Delta n_g = 0$ (e.g. H₂ + I₂ ⇌ 2HI) gives $K_p = K_c$; (2) for N₂ + 3H₂ ⇌ 2NH₃, $\\Delta n_g = -2$, so $K_p = K_c(RT)^{-2}$; (3) count only gaseous species — solids and pure liquids don't appear in $K$; (4) raising pressure pushes PCl₅ dissociation backward (towards fewer moles), but $K_p$ itself changes only with temperature.",
+        "hi": "$K_p = K_c(RT)^{\\Delta n_g}$, जहाँ $\\Delta n_g = (1 + 1) - 1 = 1$। अतः $K_p = 0.04 \\times 0.0821 \\times 500 = 1.642$ atm। पुनरावृत्ति बिंदु: (1) $\\Delta n_g = 0$ (जैसे H₂ + I₂ ⇌ 2HI) पर $K_p = K_c$; (2) N₂ + 3H₂ ⇌ 2NH₃ के लिए $\\Delta n_g = -2$, अतः $K_p = K_c(RT)^{-2}$; (3) केवल गैसीय स्पीशीज़ गिनें — ठोस और शुद्ध द्रव $K$ में नहीं आते; (4) दाब बढ़ाने से PCl₅ वियोजन पीछे (कम मोलों की ओर) जाता है, परंतु $K_p$ स्वयं केवल ताप से बदलता है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-07",
+      "subject": "maths",
+      "chapter": "Permutations and Combinations",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "How many three-digit numbers have all their digits different?",
+        "hi": "कितनी तीन अंकों वाली संख्याओं के सभी अंक भिन्न हैं?"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "720", "hi": "720"}},
+        {"id": "B", "text": {"en": "504", "hi": "504"}},
+        {"id": "C", "text": {"en": "648", "hi": "648"}},
+        {"id": "D", "text": {"en": "900", "hi": "900"}}
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "Hundreds place: 9 choices (1–9, not 0). Tens place: 9 (any digit except the one used, 0 now allowed). Units place: 8. Total $= 9 \\times 9 \\times 8 = 648$. Revision points: (1) all three-digit numbers: $9 \\times 10 \\times 10 = 900$; (2) so numbers with at least one repeated digit $= 900 - 648 = 252$; (3) the trap $10 \\times 9 \\times 8 = 720$ wrongly allows a leading 0; (4) handle the restricted position (here the first digit) first.",
+        "hi": "सैकड़े का स्थान: 9 विकल्प (1–9, 0 नहीं)। दहाई का स्थान: 9 (प्रयुक्त अंक को छोड़कर कोई भी, अब 0 की अनुमति)। इकाई का स्थान: 8। कुल $= 9 \\times 9 \\times 8 = 648$। पुनरावृत्ति बिंदु: (1) सभी तीन अंकों वाली संख्याएँ: $9 \\times 10 \\times 10 = 900$; (2) अतः कम से कम एक दोहराए गए अंक वाली संख्याएँ $= 900 - 648 = 252$; (3) जाल $10 \\times 9 \\times 8 = 720$ गलती से आगे 0 की अनुमति देता है; (4) प्रतिबंधित स्थान (यहाँ पहला अंक) पहले भरें।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-08",
+      "subject": "maths",
+      "chapter": "Continuity and Differentiability",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The function $f(x) = kx + 1$ for $x \\le \\pi$ and $f(x) = \\cos x$ for $x > \\pi$ is continuous at $x = \\pi$. The value of $k$ is:",
+        "hi": "फलन $f(x) = kx + 1$, $x \\le \\pi$ के लिए और $f(x) = \\cos x$, $x > \\pi$ के लिए, $x = \\pi$ पर संतत है। $k$ का मान है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "2/π", "hi": "2/π"}},
+        {"id": "B", "text": {"en": "−2/π", "hi": "−2/π"}},
+        {"id": "C", "text": {"en": "−1/π", "hi": "−1/π"}},
+        {"id": "D", "text": {"en": "0", "hi": "0"}}
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "For continuity, LHL = RHL = $f(\\pi)$. LHL $= f(\\pi) = k\\pi + 1$; RHL $= \\cos\\pi = -1$. So $k\\pi + 1 = -1 \\Rightarrow k = -\\frac{2}{\\pi}$. Revision points: (1) continuity needs all three: the limit from the left, from the right and the function value to be equal; (2) differentiability needs the left and right derivatives to match too: here LHD $= k = -\\frac{2}{\\pi}$ but RHD $= -\\sin\\pi = 0$, so $f$ is continuous but not differentiable at $\\pi$; (3) differentiable ⇒ continuous, but not conversely ($|x|$ at 0); (4) sums, products and compositions of continuous functions are continuous.",
+        "hi": "सांतत्य के लिए बायाँ सीमा = दायाँ सीमा = $f(\\pi)$। बायाँ सीमा $= f(\\pi) = k\\pi + 1$; दायाँ सीमा $= \\cos\\pi = -1$। अतः $k\\pi + 1 = -1 \\Rightarrow k = -\\frac{2}{\\pi}$। पुनरावृत्ति बिंदु: (1) सांतत्य के लिए तीनों बराबर होने चाहिए: बाएँ से सीमा, दाएँ से सीमा और फलन का मान; (2) अवकलनीयता के लिए बाएँ और दाएँ अवकलज भी बराबर होने चाहिए: यहाँ बायाँ अवकलज $= k = -\\frac{2}{\\pi}$ परंतु दायाँ $= -\\sin\\pi = 0$, अतः $f$, $\\pi$ पर संतत है परंतु अवकलनीय नहीं; (3) अवकलनीय ⇒ संतत, परंतु विलोम नहीं (0 पर $|x|$); (4) संतत फलनों के योग, गुणनफल और संयोजन संतत होते हैं।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-09",
+      "subject": "maths",
+      "chapter": "Differential Equations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The general solution of the differential equation $\\frac{dy}{dx} = e^{x - y}$ is:",
+        "hi": "अवकल समीकरण $\\frac{dy}{dx} = e^{x - y}$ का व्यापक हल है:"
+      },
+      "options": [
+        {"id": "A", "text": {"en": "eˣ + eʸ = C", "hi": "eˣ + eʸ = C"}},
+        {"id": "B", "text": {"en": "y = x + C", "hi": "y = x + C"}},
+        {"id": "C", "text": {"en": "e⁻ʸ = eˣ + C", "hi": "e⁻ʸ = eˣ + C"}},
+        {"id": "D", "text": {"en": "eʸ = eˣ + C", "hi": "eʸ = eˣ + C"}}
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "$e^{x - y} = \\frac{e^x}{e^y}$, so the variables separate: $e^y\\,dy = e^x\\,dx$. Integrating: $e^y = e^x + C$. Revision points: (1) the variable-separable method: get all $y$ terms with $dy$ and all $x$ terms with $dx$, then integrate both sides; (2) a particular solution uses a given condition, e.g. $y(0) = 0$ gives $C = 0$, so $y = x$; (3) for $\\frac{dy}{dx} = e^{x + y}$: $e^{-y}\\,dy = e^x\\,dx \\Rightarrow -e^{-y} = e^x + C$; (4) the number of arbitrary constants in a general solution equals the order of the equation.",
+        "hi": "$e^{x - y} = \\frac{e^x}{e^y}$, अतः चर पृथक हो जाते हैं: $e^y\\,dy = e^x\\,dx$। समाकलन: $e^y = e^x + C$। पुनरावृत्ति बिंदु: (1) चर-पृथक्करण विधि: सभी $y$ पद $dy$ के साथ और सभी $x$ पद $dx$ के साथ रखें, फिर दोनों ओर समाकलन करें; (2) विशिष्ट हल दिए गए प्रतिबंध से मिलता है, जैसे $y(0) = 0$ से $C = 0$, अतः $y = x$; (3) $\\frac{dy}{dx} = e^{x + y}$ के लिए: $e^{-y}\\,dy = e^x\\,dx \\Rightarrow -e^{-y} = e^x + C$; (4) व्यापक हल में स्वेच्छ अचरों की संख्या समीकरण की कोटि के बराबर होती है।"
+      }
+    },
+    {
+      "id": "dd-2026-12-31-10",
+      "subject": "maths",
+      "chapter": "Determinants",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "If $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$, find $|\\text{adj}(2A)|$.",
+        "hi": "यदि $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$ है, तो $|\\text{adj}(2A)|$ ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 20,
+      "solution": {
+        "en": "$|A| = 8 - 3 = 5$. For a 2×2 matrix $|kA| = k^2|A|$, so $|2A| = 4 \\times 5 = 20$. For an $n \\times n$ matrix $|\\text{adj}\\,B| = |B|^{n-1}$; with $n = 2$, $|\\text{adj}(2A)| = |2A| = 20$. Direct check: $2A = \\begin{bmatrix} 4 & 6 \\\\ 2 & 8 \\end{bmatrix}$, $\\text{adj}(2A) = \\begin{bmatrix} 8 & -6 \\\\ -2 & 4 \\end{bmatrix}$, determinant $32 - 12 = 20$ ✓. Revision points: (1) for a 2×2 matrix, adj swaps the diagonal entries and negates the off-diagonal ones; (2) traps: $|2A| \\neq 2|A|$, and $|\\text{adj}\\,B| = |B|$ only when $n = 2$; (3) for a 3×3 matrix with $|A| = 5$: $|\\text{adj}(2A)| = (8 \\times 5)^2 = 1600$; (4) $\\text{adj}(kA) = k^{n-1}\\,\\text{adj}\\,A$.",
+        "hi": "$|A| = 8 - 3 = 5$। 2×2 आव्यूह के लिए $|kA| = k^2|A|$, अतः $|2A| = 4 \\times 5 = 20$। $n \\times n$ आव्यूह के लिए $|\\text{adj}\\,B| = |B|^{n-1}$; $n = 2$ के साथ $|\\text{adj}(2A)| = |2A| = 20$। सीधी जाँच: $2A = \\begin{bmatrix} 4 & 6 \\\\ 2 & 8 \\end{bmatrix}$, $\\text{adj}(2A) = \\begin{bmatrix} 8 & -6 \\\\ -2 & 4 \\end{bmatrix}$, सारणिक $32 - 12 = 20$ ✓। पुनरावृत्ति बिंदु: (1) 2×2 आव्यूह के लिए adj विकर्ण प्रविष्टियों को बदलता है और विकर्णेतर को ऋणात्मक करता है; (2) जाल: $|2A| \\neq 2|A|$, और $|\\text{adj}\\,B| = |B|$ केवल $n = 2$ पर; (3) $|A| = 5$ वाले 3×3 आव्यूह के लिए: $|\\text{adj}(2A)| = (8 \\times 5)^2 = 1600$; (4) $\\text{adj}(kA) = k^{n-1}\\,\\text{adj}\\,A$।"
+      }
+    }
+  ]
+}
