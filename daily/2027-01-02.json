@@ -1,0 +1,378 @@
+{
+  "date": "2027-01-02",
+  "questions": [
+    {
+      "id": "dd-2027-01-02-01",
+      "subject": "physics",
+      "chapter": "Mechanical Properties of Solids",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "A steel wire of length 2 m and cross-sectional area 1 mm² is fixed at the top and a mass of 10 kg is hung from its lower end. If Young's modulus of steel is $Y = 2 \\times 10^{11}$ N/m² and g = 10 m/s², the extension of the wire is:",
+        "hi": "2 m लंबाई तथा 1 mm² अनुप्रस्थ काट क्षेत्रफल वाला एक स्टील का तार ऊपर से बँधा है और इसके निचले सिरे से 10 kg का द्रव्यमान लटकाया गया है। यदि स्टील का यंग प्रत्यास्थता गुणांक $Y = 2 \\times 10^{11}$ N/m² तथा g = 10 m/s² हो, तो तार में वृद्धि है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "0.5 mm",
+            "hi": "0.5 mm"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "1 mm",
+            "hi": "1 mm"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "2 mm",
+            "hi": "2 mm"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "0.1 mm",
+            "hi": "0.1 mm"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Force $F = mg = 10 \\times 10 = 100$ N. Area $A = 1$ mm² $= 10^{-6}$ m². Using $Y = \\frac{FL}{A\\,\\Delta L}$: $\\Delta L = \\frac{FL}{AY} = \\frac{100 \\times 2}{10^{-6} \\times 2 \\times 10^{11}} = \\frac{200}{2 \\times 10^{5}} = 10^{-3}$ m = 1 mm. Answer: (B). Revision points: (1) Stress $= F/A$, strain $= \\Delta L/L$, $Y$ = stress/strain. (2) 1 mm² $= 10^{-6}$ m² (not $10^{-3}$) — the most common unit trap. (3) $\\Delta L \\propto \\frac{L}{r^2}$ for the same load and material. (4) Elastic potential energy stored $= \\frac{1}{2}F\\,\\Delta L$.",
+        "hi": "बल $F = mg = 10 \\times 10 = 100$ N। क्षेत्रफल $A = 1$ mm² $= 10^{-6}$ m²। $Y = \\frac{FL}{A\\,\\Delta L}$ से: $\\Delta L = \\frac{FL}{AY} = \\frac{100 \\times 2}{10^{-6} \\times 2 \\times 10^{11}} = \\frac{200}{2 \\times 10^{5}} = 10^{-3}$ m = 1 mm। उत्तर: (B)। पुनरावृत्ति बिंदु: (1) प्रतिबल $= F/A$, विकृति $= \\Delta L/L$, $Y$ = प्रतिबल/विकृति। (2) 1 mm² $= 10^{-6}$ m² (न कि $10^{-3}$) — यह सबसे आम मात्रक त्रुटि है। (3) समान भार और पदार्थ के लिए $\\Delta L \\propto \\frac{L}{r^2}$। (4) संचित प्रत्यास्थ स्थितिज ऊर्जा $= \\frac{1}{2}F\\,\\Delta L$।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-02",
+      "subject": "physics",
+      "chapter": "Kinetic Theory",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The rms speed of oxygen ($O_2$) molecules at 127 °C is equal to the rms speed of hydrogen ($H_2$) molecules at a temperature of:",
+        "hi": "127 °C पर ऑक्सीजन ($O_2$) अणुओं की वर्ग-माध्य-मूल (rms) चाल, हाइड्रोजन ($H_2$) अणुओं की किस ताप पर rms चाल के बराबर है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "50 K",
+            "hi": "50 K"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "12.5 K",
+            "hi": "12.5 K"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "25 K",
+            "hi": "25 K"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "100 K",
+            "hi": "100 K"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$, so equal rms speeds require $\\frac{T_{H_2}}{M_{H_2}} = \\frac{T_{O_2}}{M_{O_2}}$. With $T_{O_2} = 127 + 273 = 400$ K, $M_{O_2} = 32$ g/mol and $M_{H_2} = 2$ g/mol: $T_{H_2} = 400 \\times \\frac{2}{32} = 25$ K. Answer: (C). Revision points: (1) Always convert °C to kelvin before using kinetic-theory formulas. (2) $v_{rms} : v_{avg} : v_{mp} = \\sqrt{3} : \\sqrt{8/\\pi} : \\sqrt{2}$. (3) Taking $M_{H_2} = 1$ (atomic mass) gives the wrong 12.5 K. (4) Average KE per molecule $= \\frac{3}{2}k_BT$, independent of the gas.",
+        "hi": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$, अतः समान rms चाल के लिए $\\frac{T_{H_2}}{M_{H_2}} = \\frac{T_{O_2}}{M_{O_2}}$। $T_{O_2} = 127 + 273 = 400$ K, $M_{O_2} = 32$ g/mol तथा $M_{H_2} = 2$ g/mol लेने पर: $T_{H_2} = 400 \\times \\frac{2}{32} = 25$ K। उत्तर: (C)। पुनरावृत्ति बिंदु: (1) अणुगति सिद्धांत के सूत्रों में सदैव °C को केल्विन में बदलें। (2) $v_{rms} : v_{avg} : v_{mp} = \\sqrt{3} : \\sqrt{8/\\pi} : \\sqrt{2}$। (3) $M_{H_2} = 1$ (परमाणु द्रव्यमान) लेने पर गलत उत्तर 12.5 K आता है। (4) प्रति अणु औसत गतिज ऊर्जा $= \\frac{3}{2}k_BT$, जो गैस पर निर्भर नहीं करती।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-03",
+      "subject": "physics",
+      "chapter": "Nuclei",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "A radioactive nucleus can decay simultaneously by two independent modes: α-decay with half-life 30 min and β-decay with half-life 60 min. Starting with a pure sample, find the time (in minutes) after which 75% of the original nuclei have decayed.",
+        "hi": "एक रेडियोऐक्टिव नाभिक एक साथ दो स्वतंत्र विधियों से क्षयित हो सकता है: 30 min अर्ध-आयु वाला α-क्षय तथा 60 min अर्ध-आयु वाला β-क्षय। शुद्ध नमूने से प्रारंभ करके वह समय (मिनट में) ज्ञात कीजिए जिसके पश्चात मूल नाभिकों का 75% क्षयित हो चुका हो।"
+      },
+      "options": [],
+      "correctAnswer": 40,
+      "solution": {
+        "en": "For parallel decay the decay constants add: $\\lambda = \\lambda_1 + \\lambda_2 = \\ln 2\\left(\\frac{1}{30} + \\frac{1}{60}\\right) = \\frac{\\ln 2}{20}$ per min. Hence effective half-life $T = 20$ min, i.e. $\\frac{1}{T} = \\frac{1}{T_1} + \\frac{1}{T_2}$. 75% decayed means $N = \\frac{N_0}{4} = N_0\\left(\\frac{1}{2}\\right)^2$, i.e. 2 half-lives: $t = 2 \\times 20 = 40$ min. Answer: 40. Revision points: (1) Parallel decay: $\\lambda_{eff} = \\lambda_1 + \\lambda_2$; half-lives combine like resistors in parallel. (2) $N = N_0 e^{-\\lambda t} = N_0 (1/2)^{t/T_{1/2}}$. (3) Mean life $\\tau = 1/\\lambda = T_{1/2}/\\ln 2 \\approx 1.44\\,T_{1/2}$. (4) Trap: adding half-lives (90 min) or averaging them (45 min) is wrong.",
+        "hi": "समानांतर क्षय में क्षय नियतांक जुड़ते हैं: $\\lambda = \\lambda_1 + \\lambda_2 = \\ln 2\\left(\\frac{1}{30} + \\frac{1}{60}\\right) = \\frac{\\ln 2}{20}$ प्रति min। अतः प्रभावी अर्ध-आयु $T = 20$ min, अर्थात $\\frac{1}{T} = \\frac{1}{T_1} + \\frac{1}{T_2}$। 75% क्षयित होने का अर्थ है $N = \\frac{N_0}{4} = N_0\\left(\\frac{1}{2}\\right)^2$, अर्थात 2 अर्ध-आयु: $t = 2 \\times 20 = 40$ min। उत्तर: 40। पुनरावृत्ति बिंदु: (1) समानांतर क्षय: $\\lambda_{eff} = \\lambda_1 + \\lambda_2$; अर्ध-आयु समांतर क्रम में जुड़े प्रतिरोधों की भाँति संयोजित होती हैं। (2) $N = N_0 e^{-\\lambda t} = N_0 (1/2)^{t/T_{1/2}}$। (3) माध्य आयु $\\tau = 1/\\lambda = T_{1/2}/\\ln 2 \\approx 1.44\\,T_{1/2}$। (4) त्रुटि: अर्ध-आयु को जोड़ना (90 min) या उनका औसत लेना (45 min) गलत है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-04",
+      "subject": "chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "Which of the following is a non-reducing sugar?",
+        "hi": "निम्नलिखित में से कौन-सी अनपचायी (non-reducing) शर्करा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Maltose",
+            "hi": "माल्टोस"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Lactose",
+            "hi": "लैक्टोस"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Glucose",
+            "hi": "ग्लूकोस"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Sucrose",
+            "hi": "सुक्रोस"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "A sugar is reducing if it has a free (hemiacetal/hemiketal) anomeric carbon that can open to an aldehyde/ketone and reduce Tollens'/Fehling's reagent. In sucrose, the glycosidic bond joins C1 of α-D-glucose and C2 of β-D-fructose, so both anomeric carbons are locked and sucrose is non-reducing. Maltose (C1–C4 link) and lactose (C1–C4 link) each retain one free anomeric carbon; glucose is a free aldose. Answer: (D). Revision points: (1) All monosaccharides are reducing sugars. (2) Sucrose is dextrorotatory but its hydrolysis gives a laevorotatory mixture — invert sugar. (3) Maltose = α-glucose + α-glucose; lactose = β-galactose + β-glucose. (4) Starch and cellulose are non-reducing polysaccharides.",
+        "hi": "कोई शर्करा अपचायी तब होती है जब उसमें मुक्त (हेमीऐसीटैल/हेमीकीटैल) ऐनोमरी कार्बन हो जो खुलकर ऐल्डिहाइड/कीटोन बना सके और टॉलेन/फेलिंग अभिकर्मक को अपचयित करे। सुक्रोस में ग्लाइकोसाइडी बंध α-D-ग्लूकोस के C1 तथा β-D-फ्रक्टोस के C2 को जोड़ता है, अतः दोनों ऐनोमरी कार्बन बंधे रहते हैं और सुक्रोस अनपचायी है। माल्टोस (C1–C4 बंध) तथा लैक्टोस (C1–C4 बंध) में एक मुक्त ऐनोमरी कार्बन रहता है; ग्लूकोस एक मुक्त ऐल्डोस है। उत्तर: (D)। पुनरावृत्ति बिंदु: (1) सभी मोनोसैकेराइड अपचायी शर्कराएँ हैं। (2) सुक्रोस दक्षिणध्रुवण घूर्णक है परंतु इसके जल-अपघटन से वामध्रुवण घूर्णक मिश्रण बनता है — अपवृत शर्करा (invert sugar)। (3) माल्टोस = α-ग्लूकोस + α-ग्लूकोस; लैक्टोस = β-गैलेक्टोस + β-ग्लूकोस। (4) स्टार्च और सेलुलोस अनपचायी पॉलिसैकेराइड हैं।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-05",
+      "subject": "chemistry",
+      "chapter": "d- and f-Block Elements",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The spin-only magnetic moment of a first-row transition metal ion $M^{2+}$ (free, gaseous ion) is 4.90 BM. The metal M is:",
+        "hi": "प्रथम संक्रमण श्रेणी के एक धातु आयन $M^{2+}$ (मुक्त, गैसीय आयन) का केवल-चक्रण चुंबकीय आघूर्ण 4.90 BM है। धातु M है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Fe",
+            "hi": "Fe"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Mn",
+            "hi": "Mn"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Co",
+            "hi": "Co"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Ni",
+            "hi": "Ni"
+          }
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": {
+        "en": "$\\mu = \\sqrt{n(n+2)}$ BM. $\\sqrt{n(n+2)} = 4.90 \\Rightarrow n(n+2) = 24 \\Rightarrow n = 4$ unpaired electrons, i.e. a $3d^4$ or $3d^6$ ion. Checking: $Fe^{2+}$ = $[Ar]3d^6$ → 4 unpaired → 4.90 BM ✓; $Mn^{2+}$ = $3d^5$ → 5.92 BM; $Co^{2+}$ = $3d^7$ → 3.87 BM; $Ni^{2+}$ = $3d^8$ → 2.83 BM. Answer: (A). Revision points: (1) $\\mu$ values: n = 1, 2, 3, 4, 5 → 1.73, 2.83, 3.87, 4.90, 5.92 BM. (2) For $M^{2+}$ of 3d metals, remove the 4s electrons first: $Fe^{2+}$ is $3d^6$, not $3d^4 4s^2$. (3) $Cr^{2+}$ ($3d^4$) would also give 4.90 BM — always check the options. (4) $Mn^{2+}$ and $Fe^{3+}$ ($3d^5$) have the maximum spin-only moment in the series.",
+        "hi": "$\\mu = \\sqrt{n(n+2)}$ BM। $\\sqrt{n(n+2)} = 4.90 \\Rightarrow n(n+2) = 24 \\Rightarrow n = 4$ अयुग्मित इलेक्ट्रॉन, अर्थात $3d^4$ या $3d^6$ आयन। जाँच: $Fe^{2+}$ = $[Ar]3d^6$ → 4 अयुग्मित → 4.90 BM ✓; $Mn^{2+}$ = $3d^5$ → 5.92 BM; $Co^{2+}$ = $3d^7$ → 3.87 BM; $Ni^{2+}$ = $3d^8$ → 2.83 BM। उत्तर: (A)। पुनरावृत्ति बिंदु: (1) $\\mu$ के मान: n = 1, 2, 3, 4, 5 → 1.73, 2.83, 3.87, 4.90, 5.92 BM। (2) 3d धातुओं के $M^{2+}$ के लिए पहले 4s इलेक्ट्रॉन हटाएँ: $Fe^{2+}$ का विन्यास $3d^6$ है, न कि $3d^4 4s^2$। (3) $Cr^{2+}$ ($3d^4$) का भी 4.90 BM होगा — विकल्प सदैव जाँचें। (4) श्रेणी में $Mn^{2+}$ और $Fe^{3+}$ ($3d^5$) का केवल-चक्रण आघूर्ण अधिकतम है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-06",
+      "subject": "chemistry",
+      "chapter": "Redox Reactions",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "What volume (in mL) of 0.1 M $KMnO_4$ solution is required in acidic medium to completely oxidise 50 mL of 0.15 M ferrous oxalate ($FeC_2O_4$) solution? (Fe²⁺ is oxidised to Fe³⁺ and $C_2O_4^{2-}$ to $CO_2$.)",
+        "hi": "अम्लीय माध्यम में 50 mL 0.15 M फेरस ऑक्सैलेट ($FeC_2O_4$) विलयन को पूर्णतः ऑक्सीकृत करने के लिए 0.1 M $KMnO_4$ विलयन का कितना आयतन (mL में) आवश्यक है? (Fe²⁺, Fe³⁺ में तथा $C_2O_4^{2-}$, $CO_2$ में ऑक्सीकृत होते हैं।)"
+      },
+      "options": [],
+      "correctAnswer": 45,
+      "solution": {
+        "en": "n-factor of $FeC_2O_4$: $Fe^{2+} \\to Fe^{3+}$ loses 1 e⁻ and $C_2O_4^{2-} \\to 2CO_2$ loses 2 e⁻, so n = 3. n-factor of $KMnO_4$ in acid: $MnO_4^- \\to Mn^{2+}$ (+7 → +2), n = 5. Equivalents are equal: $0.15 \\times 50 \\times 3 = 0.1 \\times 5 \\times V$ ⇒ $22.5 = 0.5\\,V$ ⇒ V = 45 mL. Answer: 45. Revision points: (1) At equivalence, $M_1 n_1 V_1 = M_2 n_2 V_2$. (2) n-factor of $KMnO_4$: 5 (acidic), 3 (neutral/weakly basic, → $MnO_2$), 1 (strongly basic, → $MnO_4^{2-}$). (3) Trap: taking n = 1 for ferrous oxalate (only Fe²⁺) gives 15 mL; both ions are oxidised. (4) Mole ratio form: 5 mol $FeC_2O_4$ react with 3 mol $KMnO_4$.",
+        "hi": "$FeC_2O_4$ का n-गुणांक: $Fe^{2+} \\to Fe^{3+}$ में 1 e⁻ तथा $C_2O_4^{2-} \\to 2CO_2$ में 2 e⁻ की हानि, अतः n = 3। अम्लीय माध्यम में $KMnO_4$ का n-गुणांक: $MnO_4^- \\to Mn^{2+}$ (+7 → +2), n = 5। तुल्यांक समान होते हैं: $0.15 \\times 50 \\times 3 = 0.1 \\times 5 \\times V$ ⇒ $22.5 = 0.5\\,V$ ⇒ V = 45 mL। उत्तर: 45। पुनरावृत्ति बिंदु: (1) तुल्यता बिंदु पर $M_1 n_1 V_1 = M_2 n_2 V_2$। (2) $KMnO_4$ का n-गुणांक: 5 (अम्लीय), 3 (उदासीन/दुर्बल क्षारीय, → $MnO_2$), 1 (प्रबल क्षारीय, → $MnO_4^{2-}$)। (3) त्रुटि: फेरस ऑक्सैलेट के लिए n = 1 (केवल Fe²⁺) लेने पर 15 mL आता है; दोनों आयन ऑक्सीकृत होते हैं। (4) मोल अनुपात रूप में: 5 mol $FeC_2O_4$, 3 mol $KMnO_4$ से अभिक्रिया करते हैं।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-07",
+      "subject": "maths",
+      "chapter": "Statistics",
+      "difficulty": "easy",
+      "type": "mcq",
+      "question": {
+        "en": "The variance of the observations 2, 4, 6, 8, 10 is:",
+        "hi": "प्रेक्षणों 2, 4, 6, 8, 10 का प्रसरण है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "10",
+            "hi": "10"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "8",
+            "hi": "8"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "6",
+            "hi": "6"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$2\\sqrt{2}$",
+            "hi": "$2\\sqrt{2}$"
+          }
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": {
+        "en": "Mean $\\bar{x} = \\frac{2+4+6+8+10}{5} = 6$. Deviations: −4, −2, 0, 2, 4; squares sum to $16+4+0+4+16 = 40$. Variance $\\sigma^2 = \\frac{40}{5} = 8$. Answer: (B). Revision points: (1) $\\sigma^2 = \\frac{1}{n}\\sum (x_i - \\bar{x})^2 = \\frac{1}{n}\\sum x_i^2 - \\bar{x}^2$ (check: $\\frac{220}{5} - 36 = 8$). (2) Dividing by $n-1$ (giving 10) is the sample variance, not the NCERT definition. (3) $2\\sqrt{2}$ is the standard deviation, not the variance. (4) Variance is unchanged by adding a constant and multiplied by $k^2$ when every value is multiplied by $k$.",
+        "hi": "माध्य $\\bar{x} = \\frac{2+4+6+8+10}{5} = 6$। विचलन: −4, −2, 0, 2, 4; इनके वर्गों का योग $16+4+0+4+16 = 40$। प्रसरण $\\sigma^2 = \\frac{40}{5} = 8$। उत्तर: (B)। पुनरावृत्ति बिंदु: (1) $\\sigma^2 = \\frac{1}{n}\\sum (x_i - \\bar{x})^2 = \\frac{1}{n}\\sum x_i^2 - \\bar{x}^2$ (जाँच: $\\frac{220}{5} - 36 = 8$)। (2) $n-1$ से भाग देना (उत्तर 10) प्रतिदर्श प्रसरण है, NCERT की परिभाषा नहीं। (3) $2\\sqrt{2}$ मानक विचलन है, प्रसरण नहीं। (4) प्रत्येक मान में अचर जोड़ने पर प्रसरण अपरिवर्तित रहता है तथा $k$ से गुणा करने पर $k^2$ गुना हो जाता है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-08",
+      "subject": "maths",
+      "chapter": "Relations and Functions",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "Let $A = \\{1, 2, 3, 4\\}$. The number of relations on $A$ that are both reflexive and symmetric is:",
+        "hi": "माना $A = \\{1, 2, 3, 4\\}$ है। $A$ पर उन संबंधों की संख्या जो स्वतुल्य तथा सममित दोनों हैं:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "$2^{10}$",
+            "hi": "$2^{10}$"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "$2^{12}$",
+            "hi": "$2^{12}$"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "$2^{6}$",
+            "hi": "$2^{6}$"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "$2^{4}$",
+            "hi": "$2^{4}$"
+          }
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": {
+        "en": "$A \\times A$ has 16 ordered pairs. Reflexivity forces all 4 diagonal pairs $(a, a)$ to be included — no choice. The remaining 12 off-diagonal pairs form $\\frac{12}{2} = 6$ unordered pairs $\\{(a,b),(b,a)\\}$; symmetry means each such pair is included or excluded together, giving 2 choices each. Total $= 2^6 = 64$. Answer: (C). Revision points: (1) For $|A| = n$: total relations $2^{n^2}$, reflexive $2^{n^2 - n}$ (here $2^{12}$). (2) Symmetric relations: $2^{n(n+1)/2}$ (here $2^{10}$). (3) Reflexive and symmetric: $2^{n(n-1)/2}$. (4) The smallest reflexive relation is the identity relation; the largest is $A \\times A$.",
+        "hi": "$A \\times A$ में 16 क्रमित युग्म हैं। स्वतुल्यता के कारण सभी 4 विकर्ण युग्म $(a, a)$ अनिवार्य रूप से सम्मिलित होंगे — कोई विकल्प नहीं। शेष 12 अविकर्ण युग्म $\\frac{12}{2} = 6$ अक्रमित जोड़े $\\{(a,b),(b,a)\\}$ बनाते हैं; सममितता का अर्थ है कि प्रत्येक जोड़ा साथ में सम्मिलित या बहिष्कृत होगा, अतः प्रत्येक के 2 विकल्प। कुल $= 2^6 = 64$। उत्तर: (C)। पुनरावृत्ति बिंदु: (1) $|A| = n$ के लिए: कुल संबंध $2^{n^2}$, स्वतुल्य संबंध $2^{n^2 - n}$ (यहाँ $2^{12}$)। (2) सममित संबंध: $2^{n(n+1)/2}$ (यहाँ $2^{10}$)। (3) स्वतुल्य तथा सममित: $2^{n(n-1)/2}$। (4) सबसे छोटा स्वतुल्य संबंध तत्समक संबंध है; सबसे बड़ा $A \\times A$ है।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-09",
+      "subject": "maths",
+      "chapter": "Binomial Theorem",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": {
+        "en": "The term independent of $x$ in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^9$ is:",
+        "hi": "$\\left(x^2 + \\frac{1}{x}\\right)^9$ के प्रसार में $x$ से स्वतंत्र पद है:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "126",
+            "hi": "126"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "36",
+            "hi": "36"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "56",
+            "hi": "56"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "84",
+            "hi": "84"
+          }
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": {
+        "en": "General term $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}\\left(\\frac{1}{x}\\right)^r = \\binom{9}{r}x^{18-3r}$. For the term independent of $x$: $18 - 3r = 0 \\Rightarrow r = 6$. So $T_7 = \\binom{9}{6} = \\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84$. Answer: (D). Revision points: (1) $T_{r+1} = \\binom{n}{r}a^{n-r}b^r$ — note it is the $(r+1)$th term. (2) For $\\left(x^p + \\frac{1}{x^q}\\right)^n$, the constant term has $r = \\frac{np}{p+q}$, which must be an integer. (3) $\\binom{n}{r} = \\binom{n}{n-r}$. (4) The usual slip is a wrong value of $r$ from a careless exponent equation: $r = 4$ or 5 gives 126, $r = 2$ or 7 gives 36 — always recheck the power of $x$.",
+        "hi": "व्यापक पद $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}\\left(\\frac{1}{x}\\right)^r = \\binom{9}{r}x^{18-3r}$। $x$ से स्वतंत्र पद के लिए: $18 - 3r = 0 \\Rightarrow r = 6$। अतः $T_7 = \\binom{9}{6} = \\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84$। उत्तर: (D)। पुनरावृत्ति बिंदु: (1) $T_{r+1} = \\binom{n}{r}a^{n-r}b^r$ — ध्यान दें कि यह $(r+1)$वाँ पद है। (2) $\\left(x^p + \\frac{1}{x^q}\\right)^n$ में अचर पद के लिए $r = \\frac{np}{p+q}$, जो पूर्णांक होना चाहिए। (3) $\\binom{n}{r} = \\binom{n}{n-r}$। (4) सामान्य त्रुटि असावधानी से बने घातांक समीकरण से $r$ का गलत मान है: $r = 4$ या 5 से 126, $r = 2$ या 7 से 36 आता है — $x$ की घात सदैव दोबारा जाँचें।"
+      }
+    },
+    {
+      "id": "dd-2027-01-02-10",
+      "subject": "maths",
+      "chapter": "Conic Sections",
+      "difficulty": "hard",
+      "type": "numerical",
+      "question": {
+        "en": "The tangent and the normal to the parabola $y^2 = 8x$ at the point $(2, 4)$ meet the x-axis at points T and N respectively. If P is the point $(2, 4)$, find the area (in square units) of triangle PTN.",
+        "hi": "परवलय $y^2 = 8x$ के बिंदु $(2, 4)$ पर स्पर्श रेखा तथा अभिलंब x-अक्ष को क्रमशः बिंदुओं T और N पर मिलते हैं। यदि P बिंदु $(2, 4)$ है, तो त्रिभुज PTN का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए।"
+      },
+      "options": [],
+      "correctAnswer": 16,
+      "solution": {
+        "en": "Here $4a = 8$, so $a = 2$. Tangent at $(x_1, y_1)$: $yy_1 = 2a(x + x_1)$ ⇒ $4y = 4(x + 2)$ ⇒ $y = x + 2$, slope 1. It meets the x-axis at T(−2, 0). Normal has slope −1: $y - 4 = -(x - 2)$ ⇒ $y = -x + 6$, meeting the x-axis at N(6, 0). Base TN $= 6 - (-2) = 8$, height = y-coordinate of P = 4. Area $= \\frac{1}{2} \\times 8 \\times 4 = 16$. Answer: 16. Revision points: (1) Tangent to $y^2 = 4ax$ at $(x_1, y_1)$: $yy_1 = 2a(x + x_1)$; it cuts the axis at $(-x_1, 0)$. (2) Normal at $(at^2, 2at)$: $y = -tx + 2at + at^3$; it cuts the axis at $(x_1 + 2a, 0)$ — subnormal is always $2a$. (3) Subtangent $= 2x_1$, so TN $= 2x_1 + 2a$. (4) Area of triangle PTN $= \\frac{1}{2}(2x_1 + 2a)|y_1|$.",
+        "hi": "यहाँ $4a = 8$, अतः $a = 2$। $(x_1, y_1)$ पर स्पर्श रेखा: $yy_1 = 2a(x + x_1)$ ⇒ $4y = 4(x + 2)$ ⇒ $y = x + 2$, ढाल 1। यह x-अक्ष को T(−2, 0) पर मिलती है। अभिलंब की ढाल −1: $y - 4 = -(x - 2)$ ⇒ $y = -x + 6$, जो x-अक्ष को N(6, 0) पर मिलता है। आधार TN $= 6 - (-2) = 8$, ऊँचाई = P का y-निर्देशांक = 4। क्षेत्रफल $= \\frac{1}{2} \\times 8 \\times 4 = 16$। उत्तर: 16। पुनरावृत्ति बिंदु: (1) $y^2 = 4ax$ के $(x_1, y_1)$ पर स्पर्श रेखा: $yy_1 = 2a(x + x_1)$; यह अक्ष को $(-x_1, 0)$ पर काटती है। (2) $(at^2, 2at)$ पर अभिलंब: $y = -tx + 2at + at^3$; यह अक्ष को $(x_1 + 2a, 0)$ पर काटता है — अधोलंब सदैव $2a$ होता है। (3) अधःस्पर्शी $= 2x_1$, अतः TN $= 2x_1 + 2a$। (4) त्रिभुज PTN का क्षेत्रफल $= \\frac{1}{2}(2x_1 + 2a)|y_1|$।"
+      }
+    }
+  ]
+}
